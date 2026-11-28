@@ -5,7 +5,7 @@ import { addBarChart } from '../add-chart.js'
     { label: '4', value: 5 },
     { label: '5', value: 9 },
     { label: '6', value: 10 },
-    { label: '8', value: 14 },
+    { label: '8', value: 15 },
     { label: '9', value: 1 },
     { label: '10', value: 1 },
     { label: '12', value: 1 },

@@ -9,8 +9,8 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Ville', value: 3, color: 'rgba(185, 121, 43, 1)' },
     { label: 'Crépuscule', value: 15, color: 'rgba(139, 91, 41, 1)' },
     { label: 'Nuit', value: 2, color: 'rgba(47, 27, 12, 1)' },
-    { label: 'Enfance et adolescence', value: 18, color: 'rgba(217, 185, 240, 1)' },
-    { label: 'Espoir', value: 5, color: 'rgba(203, 163, 232, 1)' },
+    { label: 'Enfance et adolescence', value: 19, color: 'rgba(217, 185, 240, 1)' },
+    { label: 'Espoir', value: 6, color: 'rgba(203, 163, 232, 1)' },
     { label: 'Création', value: 21, color: 'rgba(185, 140, 221, 1)' },
     { label: 'Foi', value: 2, color: 'rgba(166, 117, 209, 1)' },
     { label: 'Portraits', value: 7, color: 'rgba(146, 95, 195, 1)' },
@@ -26,14 +26,14 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Ciel', value: 24, color: 'rgba(36, 115, 173, 1)' },
     { label: 'Faune', value: 6, color: 'rgba(16, 74, 122, 1)' },
     { label: 'Climat', value: 28, color: 'rgb(10, 53, 91, 1)' },
-    { label: 'Musique et chant', value: 5, color: 'rgba(246, 194, 160, 1)' },
+    { label: 'Musique et chant', value: 6, color: 'rgba(246, 194, 160, 1)' },
     { label: 'Mouvement', value: 4, color: 'rgba(240, 164, 119, 1)' },
     { label: 'Sommeil', value: 1, color: 'rgba(213, 104, 49, 1)' },
     { label: 'Félinement vôtre', value: 36, color: 'rgba(161, 86, 28, 1)' },
     { label: 'Printemps', value: 16, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 25, color: 'rgba(130, 196, 108, 1)' },
     { label: 'Automne', value: 42, color: 'rgba(77, 150, 61, 1)' },
-    { label: 'Hiver', value: 7, color: 'rgba(27, 79, 8, 1)' },
+    { label: 'Hiver', value: 8, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('categories2026Pie', [data], { plugins: { title: { display: true, text: '2026' } } });
 })();
