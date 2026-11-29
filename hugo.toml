@@ -352,3 +352,4 @@ logo = { src = '/images/logo.svg?inlinecontent', layout = 'sidebar-row' }
         tag = 'tags'
         location = 'locations'
         symbolicDay = 'symbolicDays'
+        picture = 'pictures'
