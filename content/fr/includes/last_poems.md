@@ -2,6 +2,7 @@
 title = "Derniers poèmes ajoutés"
 +++
 
+[L'esprit de décembre, écrit le 14.11.2026](../seasons/36_trente_sixieme_saison/l_esprit_de_decembre)
 
 [Air d'automne, écrit le 14.11.2026](../seasons/36_trente_sixieme_saison/air_d_automne)
 
