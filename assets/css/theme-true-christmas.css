@@ -38,19 +38,3 @@
   --TOPBAR-LINK-color: #8b3040;
   --TOPBAR-LINK-HOVER-color: #346548;
 }
-
-@media screen {
-  /* Bandeau et plume originelle, recolorée sans écraser le fichier logo.svg. */
-  #R-header-wrapper {
-    position: relative;
-    background: radial-gradient(ellipse at 81% 10%, rgba(255,245,199,.07), transparent 60%),
-                linear-gradient(110deg, #123b2a, #28563d 70%, #1b4330);
-    border-bottom: 1px solid rgba(243,213,154,.18);
-  }
- 
-  /* SVG Relearn déjà affiché par « ?inlinecontent » dans hugo.toml. */
-  #R-logo svg,
-  #R-logo img[src*="logo.svg"] {
-    filter: brightness(0) saturate(100%) invert(79%) sepia(26%) saturate(754%) hue-rotate(351deg) brightness(94%) contrast(86%);
-  }
-}
