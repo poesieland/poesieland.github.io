@@ -5,7 +5,7 @@ date = 2001-05-20
 weight = 5
 categories = ["Jardin et paysage", "Eté"]
 tags = ["nature", "saisons", "2001", "alexandrin"]
-pictures = ["Le parc de Choisy à Paris 13e"]
+pictures = ["Paris, 4 avril 2004"]
 verseLength = 12
 locations = ["Paris"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
@@ -24,7 +24,7 @@ Un cercle de lumière et verdure alentour...
 
 Un couple de canards, luisant, lisse ses plumes
 
-Et je rêve à demain, descendre de ma tour
+Et je rêve à demain, descendre de ma tour[^1]
 
 Pour rire avec le vent, vers les cieux qui s'allument
 
@@ -37,4 +37,7 @@ A demain, parc d'été, je serai vive encor
 
 A petits pas flâneurs, je suis l'âme à l'ombrelle.
 
-{{< figure src="/images/au_parc_15_0.jpg" caption="Le parc de Choisy à Paris 13e" >}}
+
+[^1]: La Tour Rubis, de laquelle a été prise cette vue du parc de Choisy.
+
+{{< figure src="/images/au_parc_15_0.webp" caption="Paris, 4 avril 2004" >}}
