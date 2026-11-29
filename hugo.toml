@@ -92,11 +92,10 @@ logo = { src = '/images/logo.svg?inlinecontent', layout = 'sidebar-row' }
 # Change default color scheme with a variant one. Eg. can be "auto", "red", "blue", "green" or an array like [ "blue", "green" ].
 # themeVariant = [ "auto", "relearn-bright", "relearn-light", "relearn-dark", "learn", "neon", "blue", "green", "red" ]
 
-
 # Automatic variant by occasion
 [[params.themeVariant]]
   identifier = 'my-occasion'
-  name = 'Au fil du temps'
+  i18n = 'OverSeasons'
   script = 'themeVariantByOccasion'
 
   [params.themeVariant.params]
@@ -208,28 +207,28 @@ logo = { src = '/images/logo.svg?inlinecontent', layout = 'sidebar-row' }
 
 # Poesie
 [[params.themeVariant]]
-  name = 'Poesie'
+  i18n = 'OverSeasons'
   type = 'divider'
 
 [[params.themeVariant]]
   identifier = 'poesie-spring'
-  name = 'Printemps'
+  i18n = 'Spring'
 
 [[params.themeVariant]]
   identifier = 'poesie-easter'
-  name = 'Pâques'
+  i18n = 'Easter'
 
 [[params.themeVariant]]
   identifier = 'poesie-midsummer'
-  name = 'Saint-Jean'
+  i18n = 'Midsummer'
 
 [[params.themeVariant]]
   identifier = 'poesie-summer'
-  name = 'Été'
+  i18n = 'Summer'
 
 [[params.themeVariant]]
   identifier = 'poesie-autumn'
-  name = 'Automne'
+  i18n = 'Autumn'
 
 [[params.themeVariant]]
   identifier = 'poesie-halloween'
@@ -237,12 +236,15 @@ logo = { src = '/images/logo.svg?inlinecontent', layout = 'sidebar-row' }
 
 [[params.themeVariant]]
   identifier = 'poesie-winter'
-  name = 'Hiver'
+  i18n = 'Winter'
 
 [[params.themeVariant]]
   identifier = 'poesie-christmas'
-  name = 'Noël'
+  i18n = 'Christmas'
 
+[[params.themeVariant]]
+  identifier = 'true-christmas'
+  i18n = 'WarmChristmas'
 
 [params.relearn.dependencies]
   [params.relearn.dependencies.chartjs]

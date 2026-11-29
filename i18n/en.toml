@@ -1,0 +1,26 @@
+[OverSeasons]
+other = "Over seasons"
+
+[Spring]
+other = "Spring"
+
+[Easter]
+other = "Easter"
+
+[Midsummer]
+other = "Midsummer"
+
+[Summer]
+other = "Summer"
+
+[Autumn]
+other = "Autumn"
+
+[Winter]
+other = "Winter"
+
+[Christmas]
+other = "Christmas"
+
+[WarmChristmas]
+other = "Warm Christmas"

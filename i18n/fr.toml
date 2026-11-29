@@ -15,3 +15,30 @@ other = "Jour symbolique"
 
 [symbolicDays]
 other = "Jours symboliques"
+
+[OverSeasons]
+other = "Au fil des saisons"
+
+[Spring]
+other = "Printemps"
+
+[Easter]
+other = "Pâques"
+
+[Midsummer]
+other = "Saint-Jean"
+
+[Summer]
+other = "Été"
+
+[Autumn]
+other = "Automne"
+
+[Winter]
+other = "Hiver"
+
+[Christmas]
+other = "Noël"
+
+[WarmChristmas]
+other = "Noël chaleureux"
