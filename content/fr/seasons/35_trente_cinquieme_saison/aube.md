@@ -17,7 +17,7 @@ info: ""
 description: ""
 wordcloud: ""
 pictures:
-    - Le 27.08.2026
+    - "2026"
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -49,4 +49,4 @@ Ciel réceptacle
 
 De tant d'émoi.
 
-{{< figure src="/images/aube_35_0.jpg" title="Le 27.08.2026" >}}
+{{< figure src="/images/aube_35_0.jpg" title="2026" caption="Le 27 août" >}}

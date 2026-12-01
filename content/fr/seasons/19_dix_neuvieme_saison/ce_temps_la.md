@@ -6,7 +6,7 @@ weight = 10
 categories = [ "Enfance et adolescence" ]
 tags = [ "philosophie", "2024", "heptasyllabe" ]
 info = "Reprise du premier vers d'un [poème de de la sixième saison](../6_sixieme_saison/poussieres)"
-pictures = [ "Ma première découverte des tulipes", "Ma maison verte" ]
+pictures = [ "Il y a longtemps", "Il y a longtemps" ]
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Lorraine" ]
@@ -65,9 +65,9 @@ Le jour est bleu, rien ne presse,
 
 Ce temps-là à l'unisson.
 
-{{< figure src="/images/ce_temps_la_19_0.jpg" title="Ma première découverte des tulipes" >}}
+{{< figure src="/images/ce_temps_la_19_0.jpg" title="Il y a longtemps" caption="Ma première découverte des tulipes" >}}
 
-{{< figure src="/images/ce_temps_la_19_1.webp" title="Ma maison verte" >}}
+{{< figure src="/images/ce_temps_la_19_1.webp" title="Il y a longtemps" caption="Ma maison verte" >}}
 
 {{% callout style="primary" %}}
 Reprise du premier vers d'un [poème de de la sixième saison](../6_sixieme_saison/poussieres).

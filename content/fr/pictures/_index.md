@@ -1,6 +1,8 @@
 +++
 [params.pages]
-groupby = "date | format '2006'"
+display = "list"
+groupby = "linktitle"
+columns = 2
 +++
 
 {{< taxonomy-count "pictures" >}} poèmes sont illustrés.

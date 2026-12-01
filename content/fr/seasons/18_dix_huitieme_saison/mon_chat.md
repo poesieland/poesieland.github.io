@@ -5,7 +5,7 @@ date = 2023-11-03
 weight = 14
 categories = ["Portraits", "Félinement vôtre"]
 tags = ["philosophie", "attitudes", "2023", "hexasyllabe"]
-pictures = ["Mon chat, 3 septembre 2022"]
+pictures = ["2022"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -63,4 +63,4 @@ Un caractère unique,
 
 Je l'aime, heureux nos jours !
 
-{{< figure src="/images/mon_chat_18_0.jpg" title="Mon chat, 3 septembre 2022" >}}
+{{< figure src="/images/mon_chat_18_0.jpg" title="2022" title="Mon chat le 3 septembre 2022" >}}

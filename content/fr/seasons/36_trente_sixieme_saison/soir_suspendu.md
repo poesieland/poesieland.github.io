@@ -16,7 +16,7 @@ info: ""
 description: ""
 wordcloud: ""
 pictures:
-    - Le 04.10.2026
+    - "2026"
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -48,4 +48,4 @@ Ces moments suspendus, veilleurs,
 
 Tant de lumière captivante.
 
-{{< figure src="/images/soir_suspendu_36_0.webp" title="Le 04.10.2026" >}}
+{{< figure src="/images/soir_suspendu_36_0.webp" title="2026" caption="Le 4 octobre" >}}

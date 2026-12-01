@@ -6,7 +6,7 @@ weight = 4
 categories = ["Félinement vôtre"]
 tags = ["attitudes", "gare au chat", "2025", "pentasyllabe"]
 description = "Gare au 🐈 qui **marque** / Jardins et maison"
-pictures = ["Fripouille en juillet 2022, du temps où il ne se faisait pas rétamer par les jeunes matous du quartier comme maintenant"]
+pictures = ["2022"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -37,4 +37,4 @@ Quel stress et quel drame,
 
 Et le chat poursuit !
 
-{{< figure src="/images/le_chat_territorial_30_0.jpg" title="Fripouille en juillet 2022, du temps où il ne se faisait pas rétamer par les jeunes matous du quartier comme maintenant" >}}
+{{< figure src="/images/le_chat_territorial_30_0.jpg" title="2022" caption="Fripouille en juillet, du temps où il ne se faisait pas rétamer par les jeunes matous du quartier comme maintenant" >}}

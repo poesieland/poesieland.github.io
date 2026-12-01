@@ -12,7 +12,7 @@ tags = [
   "les mois",
   "avril"
 ]
-pictures = [ "Photo du 29.08.2004" ]
+pictures = [ "Les Mesneux, 2004" ]
 verseLength = 10
 locations = [ "Reims" ]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
@@ -46,4 +46,4 @@ Je pense à toi : le chant des vents aimables
 
 Déconcertant dans mon jardin mêlé.
 
-{{< figure src="/images/le_chant_des_vents_17_0.jpg" title="Photo du 29.08.2004" >}}
+{{< figure src="/images/le_chant_des_vents_17_0.jpg" title="Les Mesneux, 2004" caption="Le 29 août" >}}

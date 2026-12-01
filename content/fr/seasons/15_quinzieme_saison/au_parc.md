@@ -5,7 +5,7 @@ date = 2001-05-20
 weight = 5
 categories = ["Jardin et paysage", "Eté"]
 tags = ["nature", "saisons", "2001", "alexandrin"]
-pictures = ["Paris, 4 avril 2004"]
+pictures = ["Paris, 2004"]
 verseLength = 12
 locations = ["Paris"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
@@ -38,6 +38,6 @@ A demain, parc d'été, je serai vive encor
 A petits pas flâneurs, je suis l'âme à l'ombrelle.
 
 
-[^1]: La Tour Rubis, de laquelle a été prise cette vue du parc de Choisy.
+[^1]: La tour Rubis, de laquelle a été prise cette vue du parc de Choisy.
 
-{{< figure src="/images/au_parc_15_0.webp" title="Paris, 4 avril 2004" >}}
+{{< figure src="/images/au_parc_15_0.webp" title="Paris, 2004" caption="Le 4 avril" >}}

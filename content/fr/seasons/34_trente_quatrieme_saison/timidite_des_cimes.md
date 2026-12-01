@@ -17,7 +17,7 @@ info: ""
 description: ""
 wordcloud: ""
 pictures:
-    - Mont des Cats, 25.07.2024
+    - Mont des Cats, 2024
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -49,4 +49,4 @@ Aux cieux ouverts,
 
 Tous en cadences.
 
-{{< figure src="/images/timidite_des_cimes_34_0.jpg" title="Mont des Cats, 25.07.2024" >}}
+{{< figure src="/images/timidite_des_cimes_34_0.jpg" title="Mont des Cats, 2024" caption="Le 25 juillet" >}}

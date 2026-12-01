@@ -16,7 +16,7 @@ locations: []
 info: ""
 description: ""
 pictures:
-    - Ce soir-là... peu après 19h
+    - "2026"
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -75,4 +75,4 @@ En solitaire
 
 Astre flâneur.
 
-{{< figure src="/images/lune_nouvelle_32_0.jpg" title="Ce soir-là... peu après 19h" >}}
+{{< figure src="/images/lune_nouvelle_32_0.jpg" title="2026" caption="Ce soir-là... peu après 19h" >}}

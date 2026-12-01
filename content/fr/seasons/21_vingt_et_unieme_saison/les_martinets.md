@@ -5,7 +5,7 @@ date = 2024-07-08
 weight = 13
 categories = ["Faune", "Ciel"]
 tags = ["nature", "2024", "octosyllabe"]
-pictures = ["08.07.2024"]
+pictures = ["2024"]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -27,4 +27,4 @@ Noirs fuseaux volages champêtres
 
 En un instant éparpillés.
 
-{{< figure src="/images/les_martinets_21_0.jpg" title="08.07.2024" >}}
+{{< figure src="/images/les_martinets_21_0.jpg" title="2024" caption="Le 8 juillet" >}}

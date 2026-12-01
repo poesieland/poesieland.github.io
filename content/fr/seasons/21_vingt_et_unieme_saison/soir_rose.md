@@ -5,7 +5,7 @@ date = 2024-07-31
 weight = 28
 categories = [ "Crépuscule" ]
 tags = [ "ombres et lumières", "2024", "octosyllabe" ]
-pictures = [ "Mont des Cats - 31.07.2024" ]
+pictures = [ "Mont des Cats, 2024" ]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Mont des Cats" ]
@@ -37,4 +37,4 @@ Mauve, souffleront brises brèves
 
 Sur les terriers et sur les nids.
 
-{{< figure src="/images/soir_rose_21_0.jpg" title="Mont des Cats - 31.07.2024" >}}
+{{< figure src="/images/soir_rose_21_0.jpg" title="Mont des Cats, 2024" caption="Le 31 juillet" >}}

@@ -20,7 +20,7 @@ info: ""
 description: Le ciel est **uniforme**
 wordcloud: ""
 pictures:
-    - Le 04.07.2026
+    - "2026"
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -44,4 +44,4 @@ Infini, le bleu croque
 Rires des étés secs.
 
 
-{{< figure src="/images/bleu_33_0.jpg" title="Le 04.07.2026" >}}
+{{< figure src="/images/bleu_33_0.jpg" title="2026" caption="Le 4 juillet" >}}

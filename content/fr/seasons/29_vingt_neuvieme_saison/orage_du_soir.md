@@ -15,7 +15,7 @@ tags:
 locations: []
 info: ""
 pictures:
-    - Après l'orage ce 13.09.2025
+    - "2025"
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -47,4 +47,4 @@ Et comme une ode rose
 
 Soleil vient se coucher.
 
-{{< figure src="/images/orage_du_soir_29_0.jpg" title="Après l'orage ce 13.09.2025" >}}
+{{< figure src="/images/orage_du_soir_29_0.jpg" title="2025" caption="Après l'orage ce 13 septembre" >}}

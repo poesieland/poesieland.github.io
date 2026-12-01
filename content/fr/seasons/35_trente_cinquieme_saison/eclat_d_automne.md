@@ -18,7 +18,7 @@ info: ""
 description: ""
 wordcloud: ""
 pictures:
-    - Lavatère annuelle, 23.08.2026
+    - "2026"
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -59,4 +59,4 @@ Solitaire,
 
 Discret, là.
 
-{{< figure src="/images/eclat_d_automne_35_0.jpg" title="Lavatère annuelle, 23.08.2026" >}}
+{{< figure src="/images/eclat_d_automne_35_0.jpg" title="2026" caption="Lavatère annuelle, le 23 août" >}}

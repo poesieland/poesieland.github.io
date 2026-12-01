@@ -17,7 +17,7 @@ info: ""
 description: ""
 wordcloud: ""
 pictures:
-    - Moulin de Boeschepe, 22.07.2026
+    - Mont des Cats, 2026
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -49,4 +49,4 @@ L'été transperce
 
 A vol d'oiseau.
 
-{{< figure src="/images/l_ete_parfait_34_0.jpg" title="Moulin de Boeschepe, 22.07.2026" >}}
+{{< figure src="/images/l_ete_parfait_34_0.jpg" title="Mont des Cats, 2026" caption="Moulin de Boeschepe, le 22 juillet" >}}

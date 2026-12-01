@@ -19,7 +19,7 @@ info: ""
 description: ""
 wordcloud: ""
 pictures:
-    - Mont des Cats, 18.07.2026
+    - Mont des Cats, 2026
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -51,4 +51,4 @@ Le jour, le soir... puis une rixe :
 
 Soleil et vent s'en vont plonger.
 
-{{< figure src="/images/campagne_douce_34_0.jpg" title="Mont des Cats, 18.07.2026" >}}
+{{< figure src="/images/campagne_douce_34_0.jpg" title="Mont des Cats, 2026" caption="Le 18 juillet" >}}

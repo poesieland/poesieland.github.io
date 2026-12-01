@@ -5,7 +5,7 @@ date = 2025-09-02
 weight = 48
 categories = ["Félinement vôtre"]
 tags = ["attitudes", "refrain", "2025", "hexasyllabe"]
-pictures = ["Mon chat, 3 septembre 2022"]
+pictures = ["2022"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -63,4 +63,4 @@ D'un bond quand il accourt
 
 Et pour mon chat je chante !
 
-{{< figure src="/images/mon_chat_18_0.jpg" title="Mon chat, 3 septembre 2022" >}}
+{{< figure src="/images/mon_chat_18_0.jpg" title="2022" caption="Mon chat, le 3 septembre" >}}

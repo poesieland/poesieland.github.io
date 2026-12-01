@@ -5,7 +5,7 @@ date = 2024-03-19
 weight = 23
 categories = ["Printemps"]
 tags = ["saisons", "2024", "octosyllabe"]
-pictures = ["Dans mon quartier ce jour"]
+pictures = ["2024"]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -27,4 +27,4 @@ Trace aquarelle jolie, ah !
 
 Demain tant de tendresse fane !
 
-{{< figure src="/images/eveil_19_0.jpg" title="Dans mon quartier ce jour" >}}
+{{< figure src="/images/eveil_19_0.jpg" title="2024" caption="Dans mon quartier le 19 mars" >}}

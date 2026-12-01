@@ -13,7 +13,7 @@ tags = [
   "anniversaire"
 ]
 info = "Pour célébrer un joli anniversaire de ma maman"
-pictures = [ "Là où tu passas ta jeunesse (photo de 2005)" ]
+pictures = [ "Château de Ham-sous-Varsberg, 2005" ]
 poemType = "sonnet"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
@@ -50,7 +50,7 @@ De faire oublier l'avenir,
 
 C'est le juste compte, septante !
 
-{{< figure src="/images/la_cloche_17_0.jpg" title="Là où tu passas ta jeunesse (photo de 2005)" >}}
+{{< figure src="/images/la_cloche_17_0.jpg" title="Château de Ham-sous-Varsberg, 2005" caption="Là où tu passas ta jeunesse" >}}
 
 {{% callout style="primary" %}}
 Pour célébrer un joli anniversaire de ma maman.

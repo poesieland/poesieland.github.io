@@ -5,7 +5,7 @@ date = 2024-03-04
 weight = 17
 categories = ["Crépuscule", "Ciel"]
 tags = ["ombres et lumières", "nature", "2024", "tétrasyllabe"]
-pictures = ["Le 05.03.2024 à 18h23", "Le 05.03.2024 à 18h26"]
+pictures = ["2024", "2024"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -54,6 +54,6 @@ Rêves d'un monde
 
 Tout apaisé.
 
-{{< figure src="/images/le_soir_19_0.jpg" title="Le 05.03.2024 à 18h23" >}}
+{{< figure src="/images/le_soir_19_0.jpg" title="2024" caption="Le 05 mars à 18h23" >}}
 
-{{< figure src="/images/le_soir_19_1.jpg" title="Le 05.03.2024 à 18h26" >}}
+{{< figure src="/images/le_soir_19_1.jpg" title="2024" caption="Le 05 mars à 18h26" >}}

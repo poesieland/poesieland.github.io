@@ -6,7 +6,7 @@ weight = 19
 categories = ["Félinement vôtre"]
 tags = ["attitudes", "gare au chat", "2026", "pentasyllabe"]
 description = "Gare au 🐈 qui **chasse**, / Tapis, à l'affût"
-pictures = ["Près du métro, janvier 2026"]
+pictures = ["2026"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -46,4 +46,4 @@ Qui d'un coup de griffe
 
 Trucide, malheur !
 
-{{< figure src="/images/le_chat_chasseur_31_0.jpg" title="Près du métro, janvier 2026" >}}
+{{< figure src="/images/le_chat_chasseur_31_0.jpg" title="2026" caption="Près du métro, en janvier" >}}

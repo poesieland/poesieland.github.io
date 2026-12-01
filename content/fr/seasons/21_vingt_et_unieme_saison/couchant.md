@@ -6,7 +6,7 @@ weight = 48
 categories = ["Crépuscule"]
 tags = ["ombres et lumières", "refrain", "2024", "métrique variable", "pentasyllabe", "trisyllabe"]
 info = "Métrique variable : 5, 3"
-pictures = ["Le 01.09.2024"]
+pictures = ["2024"]
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -37,4 +37,4 @@ Moment qui dépasse,
 
 Attachant.
 
-{{< figure src="/images/couchant_21_0.jpg" title="Le 01.09.2024" >}}
+{{< figure src="/images/couchant_21_0.jpg" title="2024" caption="Le 1er septembre" >}}

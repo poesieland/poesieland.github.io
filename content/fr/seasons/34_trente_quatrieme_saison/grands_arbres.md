@@ -18,7 +18,7 @@ info: ""
 description: ""
 wordcloud: ""
 pictures:
-    - Mont des Cats, 17.07.2026
+    - Mont des Cats, 2026
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -50,4 +50,4 @@ Grands arbres, compères,
 
 Bercés, enchantés.
 
-{{< figure src="/images/grands_arbres_34_0.jpg" title="Mont des Cats, 17.07.2026" >}}
+{{< figure src="/images/grands_arbres_34_0.jpg" title="Mont des Cats, 2026" caption="Le 17 juillet" >}}

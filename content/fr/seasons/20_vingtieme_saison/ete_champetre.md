@@ -5,7 +5,7 @@ date = 2024-06-09
 weight = 30
 categories = [ "Jardin et paysage", "Eté" ]
 tags = [ "2024", "hexasyllabe", "nature", "saisons", "refrain" ]
-pictures = [ "Le 8 juin 2024" ]
+pictures = [ "Mont des Cats, 2024" ]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -36,4 +36,4 @@ Quand l'été vrai revient
 
 M'enchanter l'âme reine.
 
-{{< figure src="/images/ete_champetre_20_0.jpg" title="Le 8 juin 2024" >}}
+{{< figure src="/images/ete_champetre_20_0.jpg" title="Mont des Cats, 2024" caption="Le 8 juin" >}}

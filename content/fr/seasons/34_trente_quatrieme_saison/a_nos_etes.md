@@ -20,7 +20,7 @@ info: ""
 description: ""
 wordcloud: ""
 pictures:
-    - Mont des Cats, 15.07.2026
+    - Mont des Cats, 2026
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -61,4 +61,4 @@ Nos étés dans la brise,
 
 Ici, pour revenir.
 
-{{< figure src="/images/a_nos_etes_34_0.webp" title="Mont des Cats, 15.07.2026" >}}
+{{< figure src="/images/a_nos_etes_34_0.webp" title="Mont des Cats, 2026" caption="Le 15 juillet" >}}

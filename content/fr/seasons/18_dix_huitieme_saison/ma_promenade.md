@@ -5,7 +5,7 @@ date = 2023-12-27
 weight = 40
 categories = ["Jardin et paysage"]
 tags = ["nature", "2023", "octosyllabe"]
-pictures = ["Le Ravel, le 27.12.2023"]
+pictures = ["Le Ravel, 2023"]
 verseLength = 8
 locations = ["Charleroi"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
@@ -37,4 +37,4 @@ Comme dentelle au jour brun-gris,
 
 Se répondent et fiers cancanent.
 
-{{< figure src="/images/ma_promenade_18_0.jpg" title="Le Ravel, le 27.12.2023" >}}
+{{< figure src="/images/ma_promenade_18_0.jpg" title="Le Ravel, 2023" caption="Le 27 décembre" >}}

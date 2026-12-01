@@ -13,8 +13,8 @@ tags:
     - hendécasyllabe
 info: ""
 pictures:
-    - 17 décembre 2023
-    - Avec mon chien le 5 juillet 2022
+    - "2023"
+    - "2022"
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
@@ -39,6 +39,6 @@ Le présent simple sans fouillis automnal,
 
 Je fus et je suis, mes souvenirs s'effacent.
 
-{{< figure src="/images/present_simple_18_0.jpg" title="17 décembre 2023" >}}
+{{< figure src="/images/present_simple_18_0.jpg" title="2023" caption="Le 17 décembre" >}}
 
-{{< figure src="/images/present_simple_18_1.jpg" title="Avec mon chien le 5 juillet 2022" >}}
+{{< figure src="/images/present_simple_18_1.jpg" title="2022" caption="Le 5 juillet" >}}

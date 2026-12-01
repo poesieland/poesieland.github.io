@@ -13,6 +13,6 @@ J'ai aimé évoquer ces lieux dans mes poèmes.
 
 {{< figure src="/images/ville.jpg" title="Avenue d'Italie. Avril 2004" title="Ma photo préférée" >}}
 
-{{< figure src="/images/traversee_de_paris_35_0.jpg" title="Vue vers le nord depuis la place d'Italie, le 14.03.2004" caption="Au centre gauche, l'immense Panthéon. Sur la droite, si loin... la basilique du Sacré-Coeur (Montmartre). Cette vue est remarquable car elle couvre un grand nombre d'édifices religieux majeurs : à gauche du Panthéon : Saint-Sulpice, Saint-Germain-des-Prés, et à sa droite : Notre-Dame de Paris." >}}
+{{< figure src="/images/traversee_de_paris_35_0.jpg" title="Paris, 2004" caption="Vue vers le nord depuis la place d'Italie, le 14 mars. Au centre gauche, l'immense Panthéon. Sur la droite, si loin... la basilique du Sacré-Coeur (Montmartre). Cette vue est remarquable car elle couvre un grand nombre d'édifices religieux majeurs : à gauche du Panthéon : Saint-Sulpice, Saint-Germain-des-Prés, et à sa droite : Notre-Dame de Paris." >}}
 
-{{< figure src="/images/traversee_de_paris_35_1.jpg" title="Vue vers l'est depuis la place d'Italie, le 14.03.2004" caption=" Une vue à couper le souffle depuis l'appartement de ma voisine. De gauche à droite : la tour Montparnasse avec juste devant le dôme de l'Observatoire, la tour CIT, la tour Eiffel, la Défense (au fond), et le dôme doré de l'hôtel des Invalides." >}}
+{{< figure src="/images/traversee_de_paris_35_1.jpg" title="Paris, 2004" caption="Vue vers l'est depuis la place d'Italie, le 14 mars. Une vue à couper le souffle depuis l'appartement de ma voisine. De gauche à droite : la tour Montparnasse avec juste devant le dôme de l'Observatoire, la tour CIT, la tour Eiffel, la Défense (au fond), et le dôme doré de l'hôtel des Invalides." >}}

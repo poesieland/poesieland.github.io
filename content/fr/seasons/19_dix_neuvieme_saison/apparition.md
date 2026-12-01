@@ -5,7 +5,7 @@ date = 2024-03-03
 weight = 16
 categories = ["Ciel"]
 tags = ["nature", "2024", "alexandrin"]
-pictures = ["Arc-en-ciel en mai 2001"]
+pictures = ["Les Mesneux, 2001"]
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -27,4 +27,4 @@ Chaque bande à sa soeur en arpège fondant
 
 Dit qu'elle est la plus belle et se mire en sa glace.
 
-{{< figure src="/images/apparition_19_0.webp" title="Arc-en-ciel en mai 2001" >}}
+{{< figure src="/images/apparition_19_0.webp" title="Les Mesneux, 2001" caption="en mai" >}}

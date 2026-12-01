@@ -6,7 +6,7 @@ weight = 24
 categories = ["Aube", "Amitié"]
 tags = ["ombres et lumières", "amour", "2024", "tétrasyllabe", "le jour se lève"]
 info = ""
-pictures = ["Annecy ce matin-là", "Charleroi au même moment"]
+pictures = ["2024", "2024"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -46,6 +46,6 @@ Exprime envies,
 
 Tout notre amour.
 
-{{< figure src="/images/aube_partagee_22_0.jpg" title="Annecy ce matin-là" >}}
+{{< figure src="/images/aube_partagee_22_0.jpg" title="2024"  caption="Annecy ce matin-là" >}}
 
-{{< figure src="/images/aube_partagee_22_1.jpg" title="Charleroi au même moment" >}}
+{{< figure src="/images/aube_partagee_22_1.jpg" title="2024"  caption="Charleroi au même moment" >}}

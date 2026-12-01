@@ -5,7 +5,7 @@ date = 2024-08-02
 weight = 31
 categories = [ "Ciel", "Crépuscule" ]
 tags = [ "nature", "ombres et lumières", "2024", "pentasyllabe" ]
-pictures = [ "Mont des Cats - 02.08.2024" ]
+pictures = [ "Mont des Cats, 2024" ]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Mont des Cats" ]
@@ -46,4 +46,4 @@ Le soir au parfum
 
 Très doux tend son voile.
 
-{{< figure src="/images/le_soleil_s_endort_21_0.jpg" title="Mont des Cats - 02.08.2024" >}}
+{{< figure src="/images/le_soleil_s_endort_21_0.jpg" title="Mont des Cats, 2024" caption="Le 2 août" >}}
