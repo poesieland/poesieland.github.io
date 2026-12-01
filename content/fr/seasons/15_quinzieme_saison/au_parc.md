@@ -40,4 +40,4 @@ A petits pas flâneurs, je suis l'âme à l'ombrelle.
 
 [^1]: La Tour Rubis, de laquelle a été prise cette vue du parc de Choisy.
 
-{{< figure src="/images/au_parc_15_0.webp" caption="Paris, 4 avril 2004" >}}
+{{< figure src="/images/au_parc_15_0.webp" title="Paris, 4 avril 2004" >}}
