@@ -18,7 +18,7 @@
       "title": "season directory",
       "type": "string",
       "single": true,
-      "default": "n_enième_saison"
+      "default": "n_enieme_saison"
     },
     {
       "name": "poemFileName",

@@ -28,6 +28,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Climat', value: 10, color: 'rgb(10, 53, 91, 1)' },
     { label: 'Musique et chant', value: 3, color: 'rgba(246, 194, 160, 1)' },
     { label: 'Mouvement', value: 4, color: 'rgba(240, 164, 119, 1)' },
+    { label: 'Au contact', value: 1, color: 'rgba(232, 132, 77, 1)' },
     { label: 'Sommeil', value: 1, color: 'rgba(213, 104, 49, 1)' },
     { label: 'Félinement vôtre', value: 8, color: 'rgba(161, 86, 28, 1)' },
     { label: 'Printemps', value: 7, color: 'rgba(180, 217, 166, 1)' },

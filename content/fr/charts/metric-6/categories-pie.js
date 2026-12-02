@@ -32,11 +32,11 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Mouvement', value: 6, color: 'rgba(240, 164, 119, 1)' },
     { label: 'Au contact', value: 5, color: 'rgba(232, 132, 77, 1)' },
     { label: 'Sommeil', value: 2, color: 'rgba(213, 104, 49, 1)' },
-    { label: 'Félinement vôtre', value: 7, color: 'rgba(161, 86, 28, 1)' },
+    { label: 'Félinement vôtre', value: 8, color: 'rgba(161, 86, 28, 1)' },
     { label: 'Printemps', value: 19, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 29, color: 'rgba(130, 196, 108, 1)' },
     { label: 'Automne', value: 52, color: 'rgba(77, 150, 61, 1)' },
-    { label: 'Hiver', value: 34, color: 'rgba(27, 79, 8, 1)' },
+    { label: 'Hiver', value: 35, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('metric6Pie', [data], { plugins: { title: { display: true, text: '' } } });
 })();

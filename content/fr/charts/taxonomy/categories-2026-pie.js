@@ -28,12 +28,13 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Climat', value: 28, color: 'rgb(10, 53, 91, 1)' },
     { label: 'Musique et chant', value: 6, color: 'rgba(246, 194, 160, 1)' },
     { label: 'Mouvement', value: 4, color: 'rgba(240, 164, 119, 1)' },
+    { label: 'Au contact', value: 1, color: 'rgba(232, 132, 77, 1)' },
     { label: 'Sommeil', value: 1, color: 'rgba(213, 104, 49, 1)' },
-    { label: 'Félinement vôtre', value: 36, color: 'rgba(161, 86, 28, 1)' },
+    { label: 'Félinement vôtre', value: 37, color: 'rgba(161, 86, 28, 1)' },
     { label: 'Printemps', value: 16, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 25, color: 'rgba(130, 196, 108, 1)' },
     { label: 'Automne', value: 42, color: 'rgba(77, 150, 61, 1)' },
-    { label: 'Hiver', value: 9, color: 'rgba(27, 79, 8, 1)' },
+    { label: 'Hiver', value: 10, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('categories2026Pie', [data], { plugins: { title: { display: true, text: '2026' } } });
 })();

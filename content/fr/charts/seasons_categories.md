@@ -96,4 +96,9 @@ Sur cette page qui rassemble les inspirations des Saisons, figurent aussi la dur
 {{< chartjs id="season36Pie" width="50%" jsFile="../season-36/categories-pie.js" inline=true text="Un peu plus d'un mois et demi"/>}}
 </div>
 
+<div style="display:flex;justify-content:center;gap:20px;">
+{{< chartjs id="season37Pie" width="50%" jsFile="../season-37/categories-pie.js" inline=true text="En ce moment..."/>}}
+
+</div>
+
 </div>
