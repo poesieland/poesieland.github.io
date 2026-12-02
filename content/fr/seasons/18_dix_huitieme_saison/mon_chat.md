@@ -63,4 +63,4 @@ Un caractère unique,
 
 Je l'aime, heureux nos jours !
 
-{{< figure src="/images/mon_chat_18_0.jpg" title="2022" title="Mon chat le 3 septembre 2022" >}}
+{{< figure src="/images/mon_chat_18_0.jpg" title="2022" caption="Mon chat le 3 septembre 2022" >}}
