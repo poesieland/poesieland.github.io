@@ -18,7 +18,6 @@ description: ""
 wordcloud: ""
 pictures:
     - "Paris, 2004"
-    - "Paris, 2004"
 poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""

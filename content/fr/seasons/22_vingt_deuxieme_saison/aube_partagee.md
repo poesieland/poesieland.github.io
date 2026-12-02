@@ -6,7 +6,7 @@ weight = 24
 categories = ["Aube", "Amitié"]
 tags = ["ombres et lumières", "amour", "2024", "tétrasyllabe", "le jour se lève"]
 info = ""
-pictures = ["2024", "2024"]
+pictures = ["2024" ]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++

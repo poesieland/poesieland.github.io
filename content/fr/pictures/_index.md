@@ -1,7 +1,6 @@
 +++
 [params.pages]
 display = "list"
-groupby = "linktitle"
 columns = 2
 +++
 

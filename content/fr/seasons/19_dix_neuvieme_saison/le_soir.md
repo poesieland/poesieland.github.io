@@ -5,7 +5,7 @@ date = 2024-03-04
 weight = 17
 categories = ["Crépuscule", "Ciel"]
 tags = ["ombres et lumières", "nature", "2024", "tétrasyllabe"]
-pictures = ["2024", "2024"]
+pictures = ["2024" ]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++

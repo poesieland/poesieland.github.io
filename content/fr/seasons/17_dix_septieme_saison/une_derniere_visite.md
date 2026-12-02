@@ -6,12 +6,7 @@ weight = 23
 categories = [ "Temps", "Etre" ]
 tags = [ "philosophie", "2005", "alexandrin" ]
 info = "Souvenirs de Ham-sous-Varsberg"
-pictures = [
-  "Château de Ham-sous-Varsberg, 2005",
-  "Château de Ham-sous-Varsberg, 2005",
-  "Château de Ham-sous-Varsberg, 2005",
-  "Château de Ham-sous-Varsberg, 2005"
-]
+pictures = [ "Château de Ham-sous-Varsberg, 2005" ]
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Lorraine" ]
