@@ -1,7 +1,7 @@
 {
-  "description": "Insert a figure (picture) with caption",
+  "description": "Insert a figure (picture) with title (caption is optional)",
   "body": [
-    "{{< figure src=\"/images/[[&imageName]]\" caption=\"[[&imageCaption]]\" >}}"
+    "{{< figure src=\"/images/[[&imageName]]\" title=\"[[&imageTitle]]\" >}}"
   ],
   "fields": [
     {
@@ -12,8 +12,8 @@
       "default": "poem_id_0.jpg"
     },
     {
-      "name": "imageCaption",
-      "title": "Image caption",
+      "name": "imageTitle",
+      "title": "Image title",
       "type": "string",
       "single": true,
       "default": ""

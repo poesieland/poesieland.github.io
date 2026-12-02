@@ -15,7 +15,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Création', value: 126, color: 'rgba(185, 140, 221, 1)' },
     { label: 'Foi', value: 80, color: 'rgba(166, 117, 209, 1)' },
     { label: 'Portraits', value: 92, color: 'rgba(146, 95, 195, 1)' },
-    { label: 'Temps', value: 205, color: 'rgba(128, 80, 178, 1)' },
+    { label: 'Temps', value: 206, color: 'rgba(128, 80, 178, 1)' },
     { label: 'Condition humaine', value: 134, color: 'rgba(110, 66, 158, 1)' },
     { label: 'Apprentissage', value: 70, color: 'rgba(113, 59, 145, 1)' },
     { label: 'Révolte', value: 49, color: 'rgba(116, 54, 111, 1)' },
@@ -36,7 +36,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Printemps', value: 67, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 75, color: 'rgba(130, 196, 108, 1)' },
     { label: 'Automne', value: 186, color: 'rgba(77, 150, 61, 1)' },
-    { label: 'Hiver', value: 86, color: 'rgba(27, 79, 8, 1)' },
+    { label: 'Hiver', value: 87, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('categoriesPie', [data], { plugins: { title: { display: true, text: '' } } });
 })();
