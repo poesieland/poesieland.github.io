@@ -3,18 +3,18 @@ weight: 2
 title: Pansensoriel
 id: pansensoriel_37
 date: 2026-11-15
-verseLength: 4
+verseLength: 6
 divider: ""
 categories:
-    - Au contact
+    - Temps
 tags:
     - "2026"
-    - attitudes
-    - tétrasyllabe
+    - philosophie
+    - hexasyllabe
     - acrostiche
 locations: []
 symbolicDays: []
-info: ""
+info: "Clin d'œil au titre de cette nouvelle Saison"
 description: ""
 wordcloud: ""
 pictures: []
@@ -23,34 +23,34 @@ acrostiche: Pansensoriel
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Pansensoriel
+Présent pansensoriel
 
-Au gré du monde
+Allé tout à la ronde :
 
-Neuf, à la ronde,
+Naître, renaître au monde
 
-Si mémoriel.
-
- \
-Etreinte preste
-
-Ne sait, manant
-
-Si maintenant...
-
-Où va le geste ?
+Si vivant, mémoriel.
 
  \
-Reçois saison
+Est-ce une étreinte preste ?
 
-Ivre, la goûte,
+Nature ou ciel, manant,
 
-Elle, sans doute,
+Souffle de maintenant
 
-Libre, a raison.
+Offert, du temps le geste !
+
+ \
+Recevoir la saison
+
+Ivre, j'en bois et goûte
+
+Eclat vibrant sans doute
+
+Libéré sans raison.
 
 {{% callout style="primary" %}}
 Acrostiche : Pansensoriel.
 
-Clin d'oeil à cette nouvelle Saison.
+Clin d'oeil au titre de cette nouvelle Saison.
 {{% /callout %}}
