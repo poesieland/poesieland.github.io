@@ -2,6 +2,8 @@
 title = "Derniers poèmes ajoutés"
 +++
 
+[Sept ans, écrit le 15.11.2026](../seasons/37_trente_septieme_saison/sept_ans)
+
 [Pansensoriel, écrit le 15.11.2026](../seasons/37_trente_septieme_saison/pansensoriel)
 
 [Vers l'hiver II, écrit le 15.11.2026](../seasons/37_trente_septieme_saison/vers_l_hiver_ii)

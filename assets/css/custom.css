@@ -126,3 +126,7 @@ main.other-perspectives ul.pages-tree li::before {
   -webkit-font-smoothing: antialiased;
   font-size: 0.95em;
 }
+
+article .R-taxonomy.custom-locations ul > li ~ li::before {
+  content: ' ';
+}
