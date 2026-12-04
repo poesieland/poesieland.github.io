@@ -60,6 +60,6 @@ Demain plus ne feule !
 
 [^1]: Athéna a eu 14 ans en mars dernier.
 
-[^2]: âge estimé entre 3 et 4 ans en cet automne.
+[^2]: âge estimé 6 ans en cet automne.
 
 [^3]: Athéna, entourée depuis sa naissance par un à deux autres animaux, est esseulée depuis presque un an.
