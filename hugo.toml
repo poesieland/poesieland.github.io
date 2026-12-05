@@ -79,9 +79,6 @@ additionalContentLanguage = [ 'en' ]
 # If set to true, no index.html will be appended to prettyURLs; this will cause pages not
 # to be servable from the file system
 disableExplicitIndexURLs = false
-# For external links you can define how they are opened in your browser; this setting will only be applied to the content area but not the shortcut menu
-  [params.link]
-    externalTarget = '_blank'
 
 forceDefaultThemeVariant = true
 # themeVariantAuto = [ 'relearn-custom-light', 'relearn-dark' ]
@@ -92,6 +89,10 @@ logo = { src = '/images/logo.svg?inlinecontent', layout = 'sidebar-row' }
 
 # Change default color scheme with a variant one. Eg. can be "auto", "red", "blue", "green" or an array like [ "blue", "green" ].
 # themeVariant = [ "auto", "relearn-bright", "relearn-light", "relearn-dark", "learn", "neon", "blue", "green", "red" ]
+
+# For external links you can define how they are opened in your browser; this setting will only be applied to the content area but not the shortcut menu
+[params.link]
+  externalTarget = '_blank'
 
 # Automatic variant by occasion
 [[params.themeVariant]]
