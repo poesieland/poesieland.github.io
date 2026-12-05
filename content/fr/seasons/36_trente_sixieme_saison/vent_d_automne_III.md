@@ -18,7 +18,7 @@ tags:
 locations: []
 info: "Métrique variable : 5, 2."
 description: Maussade novembre
-wordcloud: mausade novembre
+wordcloud: maussade novembre
 pictures: []
 poemType: ""
 acrostiche: ""
