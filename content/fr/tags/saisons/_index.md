@@ -46,6 +46,8 @@ Ce mot-clé regroupe les catégories suivantes :
 *à la vingt-troisième saison*
 - [Conjuration](../../seasons/29_vingt_neuvieme_saison/conjuration)  
 *à la vingt-neuvième saison*
+- [Fin d'automne III](../../seasons/37_trente_septieme_saison/fin_d_automne_iii)  
+*à la trente-septième saison*
 
 **Hiver et printemps**
 - [Rêve bleu](../../seasons/24_vingt_quatrieme_saison/reve_bleu)  

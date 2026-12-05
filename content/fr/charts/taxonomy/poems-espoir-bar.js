@@ -5,7 +5,7 @@ import { addBarChart } from '../add-chart.js'
     { label: 'Tableaux (2) 1996', value: 3, color: 'rgba(203, 163, 232, 0.5)' },
     { label: 'Vivace (3) 1997', value: 3, color: 'rgba(203, 163, 232, 0.5)' },
     { label: 'Rêves (4) 1997', value: 3, color: 'rgba(203, 163, 232, 0.5)' },
-    { label: 'Espaces de vie (5) 1997-98', value: 2, color: 'rgba(203, 163, 232, 0.5)' },
+    { label: 'Espaces de vie (5) 1997-98', value: 3, color: 'rgba(203, 163, 232, 0.5)' },
     { label: 'Sur le chemin (6) 1998', value: 5, color: 'rgba(203, 163, 232, 0.5)' },
     { label: 'Croire (7) 1998', value: 3, color: 'rgba(203, 163, 232, 0.5)' },
     { label: 'Reflets perdus (8) 1998', value: 2, color: 'rgba(203, 163, 232, 0.5)' },
@@ -37,7 +37,7 @@ import { addBarChart } from '../add-chart.js'
     { label: 'A mi-chemin du paradis (34) 2026', value: 3, color: 'rgba(203, 163, 232, 0.5)' },
     { label: 'Un jour à la fois (35) 2026', value: 0, color: 'rgba(203, 163, 232, 0.5)' },
     { label: 'N\'attends pas (36) 2026', value: 1, color: 'rgba(203, 163, 232, 0.5)' },
-    { label: 'Pansensorielle (37) 2026', value: 0, color: 'rgba(203, 163, 232, 0.5)' },
+    { label: 'Pansensorielle (37) 2026', value: 1, color: 'rgba(203, 163, 232, 0.5)' },
   ];
     addBarChart('poems-espoirBar', ['Poèmes au fil des saisons'], [data], {scales: { y: { ticks: { stepSize: 1 } } }});
 })();

@@ -11,7 +11,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Crépuscule', value: 26, color: 'rgba(139, 91, 41, 1)' },
     { label: 'Nuit', value: 8, color: 'rgba(47, 27, 12, 1)' },
     { label: 'Enfance et adolescence', value: 16, color: 'rgba(217, 185, 240, 1)' },
-    { label: 'Espoir', value: 30, color: 'rgba(203, 163, 232, 1)' },
+    { label: 'Espoir', value: 31, color: 'rgba(203, 163, 232, 1)' },
     { label: 'Création', value: 29, color: 'rgba(185, 140, 221, 1)' },
     { label: 'Foi', value: 21, color: 'rgba(166, 117, 209, 1)' },
     { label: 'Portraits', value: 26, color: 'rgba(146, 95, 195, 1)' },
@@ -35,8 +35,8 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Félinement vôtre', value: 8, color: 'rgba(161, 86, 28, 1)' },
     { label: 'Printemps', value: 19, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 29, color: 'rgba(130, 196, 108, 1)' },
-    { label: 'Automne', value: 52, color: 'rgba(77, 150, 61, 1)' },
-    { label: 'Hiver', value: 35, color: 'rgba(27, 79, 8, 1)' },
+    { label: 'Automne', value: 53, color: 'rgba(77, 150, 61, 1)' },
+    { label: 'Hiver', value: 37, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('metric6Pie', [data], { plugins: { title: { display: true, text: '' } } });
 })();
