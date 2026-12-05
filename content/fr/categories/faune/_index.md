@@ -1,4 +1,3 @@
-
 Un joyeux bestiaire de créatures fascinantes, surtout des [chats](/search?search-by=chat). Cependant, ils ont fini par posséder leur propre catégorie : [Félinement vôtre](../félinement-vôtre). 😸
 
 Des [oiseaux](/search?search-by=oiseau) tels que [merle](/search?search-by=merle), [hirondelle](/search?search-by=hirondelle), [cygne](/search?search-by=cygne), [colombe](/search?search-by=colombe), [pic-vert](../../seasons/5_cinquieme_saison/le_pic_vert).

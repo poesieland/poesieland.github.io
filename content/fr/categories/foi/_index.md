@@ -1,5 +1,4 @@
 +++
-title = "Foi"
 date = 2025-05-13
 +++
 ## Avoir foi ou avoir la foi ?

@@ -1,4 +1,3 @@
-
 La saison que j'aime le plus évoquer en poésie, tout en lui préférant vivre le [printemps](../printemps/).
 
 Selon le temps qu'il fait, elle m'inspire... en mai, par antinomie, mais réellement fin août quand les jours raccourcissent et le [rentrée](../../tags/rentrée-scolaire/) approche, et jusque courant novembre, si le froid n'est pas là.

@@ -2,7 +2,7 @@ Ce moment magique où la nuit se change en jour.
 
 Je me suis rendue compte du peu d'occasions que j'ai eues de photographier l'aube, contrairement au [crépuscule](../crépuscule/). Très souvent au volant, alors je mémorise et j'écris.
 
-Mais cette fois-ci j'ai une jolie vision à vous proposer, ces quelques semaines de fin d'été sont prolixes en belles lumières matinales.
+Mais cette fois-ci j'ai une jolie vision à vous proposer, ces quelques semaines de fin d'été 2026 sont prolixes en belles lumières matinales.
 
 {{< figure src="/images/aube_35_0.jpg" title="27 août 2026" >}}
 

@@ -1,5 +1,4 @@
 +++
-title = "Climat"
 date = 2026-09-29
 +++
 

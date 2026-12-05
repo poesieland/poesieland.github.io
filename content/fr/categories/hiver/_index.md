@@ -1,4 +1,3 @@
-
 La saison qui m'inspire de fin octobre à début mars.
 
 {{< chartjs id="poemDay-hiverRadar" width="90%" jsFile="../../charts/taxonomy/poems-day-hiver-radar.js" />}}

@@ -4,11 +4,11 @@ title = "2025"
   breadcrumb = false
 +++
 
-L'année de mes 46 ans.
+L'année de mes 46 ans et du départ de mon cher [Fripouille](search?search-by=fripouille).
 
 En affinant les statistiques de ce site, j'ai identifié et relevé de nouveaux défis. Et ajouté encore plus de pages thématiques d'[humeurs du moment](../../thoughts/).
 
-L'année où j'ai le plus écrit tout en célébrant [l'automne](../../categories/automne/), [l'hiver](../../categories/hiver/), le [temps](../../categories/temps/), la [faune](../../categories/faune/), le [ciel](../../categories/ciel/).
+Ce fut aussi l'année où j'ai le plus écrit, en célébrant le [temps](../../categories/temps/), [l'automne](../../categories/automne/), les [chats](../../categories/félinement-vôtre/), [l'été](../../categories/eté/), le [crépuscule](../../categories/crépuscule/), le [ciel](../../categories/ciel/)...
 
 Mon année 2025 compta donc un record de 7 saisons poétiques et 242 jours créatifs !
 

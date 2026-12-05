@@ -1,5 +1,4 @@
-
-Plus forte que le [romantisme](../romantisme), la passion. Aussi bien exaltation charnelle que souffrance causée par l'amour.
+Plus intense que le [romantisme](../romantisme), la passion. Aussi bien exaltation charnelle que souffrance causée par l'amour.
 
 [Il n'y a pas d'amour heureux](http://www.unjourunpoeme.fr/poeme/il-ny-a-pas-damour-heureux) chantait Aragon.
 

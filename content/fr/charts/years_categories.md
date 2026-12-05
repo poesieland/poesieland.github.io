@@ -13,7 +13,7 @@ On y distingue certaines années ou périodes :
 - de [2007](../tags/2007/) à [2020](../tags/2020/) une traversée du désert de l'écriture car la vie avait pris le dessus sur un site initialement complexe à mettre à jour,
 - [2023](../tags/2023/) célébrant les [saisons](../tags/saisons/) et s'interrogeant sur le [climat](../categories/climat/),
 - [2024](../tags/2024/) mettant en avant les [saisons](../tags/saisons/), le [temps](../categories/temps/), le [ciel](../categories/ciel/), le [climat](../categories/climat/), le [crépuscule](../categories/crépuscule/),
-- [2025](../tags/2025/) inspiré par les [saisons](../tags/saisons/), le [temps](../categories/temps/), le [ciel](../categories/ciel/), le [crépuscule](../categories/crépuscule/),  [félinement vôtre](../categories/félinement-vôtre/).
+- [2025](../tags/2025/) inspiré par les [saisons](../tags/saisons/), le [temps](../categories/temps/), le [ciel](../categories/ciel/), le [crépuscule](../categories/crépuscule/),  le [ciel](../categories/ciel/), [félinement vôtre](../categories/félinement-vôtre/).
 
 <div style="display:flex;flex-direction:column;gap:20px;">
 

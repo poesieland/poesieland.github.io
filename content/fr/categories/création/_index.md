@@ -1,4 +1,3 @@
-
 La création artistique ainsi que la mythologie de la genèse.
 
 {{< chartjs id="poemDay-creationRadar" width="90%" jsFile="../../charts/taxonomy/poems-day-creation-radar.js" />}}

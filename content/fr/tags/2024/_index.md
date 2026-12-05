@@ -10,7 +10,7 @@ Je n'ai jamais autant écrit que cette année-là (5 saisons poétiques, 190 jou
 
 Surtout parce que la mise en ligne a été simplifiée. Cela m'a permis d'explorer plusieurs thèmes en profondeur, recherchant le souvenir et l'originalité.
 
-[Saisons](../saisons/), [temps](../../categories/temps/), [ciel](../../categories/ciel/) et [climat](../../categories/climat/) m'ont inspirée.
+Le [temps](../../categories/temps/), [l'automne](../../categories/automne/), le [crépuscule](../../categories/crépuscule/), la [foi](../../categories/foi/) et [climat](../../categories/climat/) m'ont inspirée.
 
 {{< chartjs id="categories2024Pie" width="90%" jsFile="../../charts/taxonomy/categories-2024-pie.js" />}}
 
