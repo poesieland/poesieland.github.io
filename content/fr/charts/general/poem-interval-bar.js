@@ -3,8 +3,8 @@ import { addBarChart } from '../add-chart.js'
   const data = [
     { label: 'Moins d\'un jour', value: 426, color: 'rgba(72, 149, 239, 1)' },
     { label: 'Un jour', value: 695, color: 'rgba(72, 149, 239, 0.9)' },
-    { label: '2j', value: 249, color: 'rgba(72, 149, 239, 0.7)' },
-    { label: '3j', value: 136, color: 'rgba(72, 149, 239, 0.7)' },
+    { label: '2j', value: 250, color: 'rgba(72, 149, 239, 0.7)' },
+    { label: '3j', value: 137, color: 'rgba(72, 149, 239, 0.7)' },
     { label: '4j', value: 88, color: 'rgba(72, 149, 239, 0.7)' },
     { label: '5j', value: 58, color: 'rgba(72, 149, 239, 0.7)' },
     { label: '6j', value: 26, color: 'rgba(72, 149, 239, 0.7)' },

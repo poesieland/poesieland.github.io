@@ -2,6 +2,8 @@ import { addBarChart } from '../add-chart.js'
 (async function () {
   const data = [
     { label: 'Moins d\'un jour', value: 2, color: 'rgba(72, 149, 239, 1)' },
+    { label: '2j', value: 1, color: 'rgba(72, 149, 239, 0.7)' },
+    { label: '3j', value: 1, color: 'rgba(72, 149, 239, 0.7)' },
   ];
     addBarChart('season37PoemIntervalBar', ['Fréquence'], [data], {scales: { y: { ticks: { stepSize: 1 } } }});
 })();

@@ -2,10 +2,10 @@ import { addPieChart } from '../add-chart.js'
 (async function () {
   const data = [
     { label: 'Lundi', value: 243, color: 'rgba(72, 149, 239, 0.3)' },
-    { label: 'Mardi', value: 247, color: 'rgba(72, 149, 239, 0.4)' },
+    { label: 'Mardi', value: 248, color: 'rgba(72, 149, 239, 0.4)' },
     { label: 'Mercredi', value: 244, color: 'rgba(72, 149, 239, 0.5)' },
     { label: 'Jeudi', value: 212, color: 'rgba(72, 149, 239, 0.6)' },
-    { label: 'Vendredi', value: 235, color: 'rgba(72, 149, 239, 0.7)' },
+    { label: 'Vendredi', value: 236, color: 'rgba(72, 149, 239, 0.7)' },
     { label: 'Samedi', value: 300, color: 'rgba(72, 149, 239, 0.8)' },
     { label: 'Dimanche', value: 338, color: 'rgba(72, 149, 239, 0.9)' },
   ];

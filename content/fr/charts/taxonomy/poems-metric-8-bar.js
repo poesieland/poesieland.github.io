@@ -37,7 +37,7 @@ import { addBarChart } from '../add-chart.js'
     { label: 'A mi-chemin du paradis (34) 2026', value: 12, color: 'rgba(72, 149, 239, 0.5)' },
     { label: 'Un jour à la fois (35) 2026', value: 10, color: 'rgba(72, 149, 239, 0.5)' },
     { label: 'N\'attends pas (36) 2026', value: 16, color: 'rgba(72, 149, 239, 0.5)' },
-    { label: 'Pansensorielle (37) 2026', value: 1, color: 'rgba(72, 149, 239, 0.5)' },
+    { label: 'Pansensorielle (37) 2026', value: 3, color: 'rgba(72, 149, 239, 0.5)' },
   ];
     addBarChart('poems-metric8Bar', ['Poèmes au fil des saisons'], [data], {scales: { y: { ticks: { stepSize: 1 } } }});
 })();

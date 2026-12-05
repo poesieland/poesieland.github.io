@@ -2,6 +2,10 @@
 title = "Derniers poèmes ajoutés"
 +++
 
+[Dors bien, écrit le 20.11.2026](../seasons/37_trente_septieme_saison/dors_bien)
+
+[Pluie automnale, écrit le 17.11.2026](../seasons/37_trente_septieme_saison/pluie_automnale)
+
 [Sept ans, écrit le 15.11.2026](../seasons/37_trente_septieme_saison/sept_ans)
 
 [Pansensoriel, écrit le 15.11.2026](../seasons/37_trente_septieme_saison/pansensoriel)

@@ -23,7 +23,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Neige', value: 33, color: 'rgba(195, 223, 243, 1)' },
     { label: 'Flore', value: 83, color: 'rgba(145, 195, 232, 1)' },
     { label: 'Jardin et paysage', value: 67, color: 'rgba(101, 166, 213, 1)' },
-    { label: 'Eau douce', value: 52, color: 'rgba(57, 137, 194, 1)' },
+    { label: 'Eau douce', value: 53, color: 'rgba(57, 137, 194, 1)' },
     { label: 'Ciel', value: 116, color: 'rgba(36, 115, 173, 1)' },
     { label: 'Mer', value: 29, color: 'rgba(21, 94, 150, 1)' },
     { label: 'Faune', value: 48, color: 'rgba(16, 74, 122, 1)' },
@@ -31,11 +31,11 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Musique et chant', value: 95, color: 'rgba(246, 194, 160, 1)' },
     { label: 'Mouvement', value: 32, color: 'rgba(240, 164, 119, 1)' },
     { label: 'Au contact', value: 20, color: 'rgba(232, 132, 77, 1)' },
-    { label: 'Sommeil', value: 17, color: 'rgba(213, 104, 49, 1)' },
+    { label: 'Sommeil', value: 18, color: 'rgba(213, 104, 49, 1)' },
     { label: 'Félinement vôtre', value: 73, color: 'rgba(161, 86, 28, 1)' },
     { label: 'Printemps', value: 67, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 75, color: 'rgba(130, 196, 108, 1)' },
-    { label: 'Automne', value: 186, color: 'rgba(77, 150, 61, 1)' },
+    { label: 'Automne', value: 187, color: 'rgba(77, 150, 61, 1)' },
     { label: 'Hiver', value: 88, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('categoriesPie', [data], { plugins: { title: { display: true, text: '' } } });
