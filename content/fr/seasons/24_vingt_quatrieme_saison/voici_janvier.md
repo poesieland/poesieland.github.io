@@ -17,6 +17,7 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Voici janvier pâle et frileux"
 wordcloud = "Voici janvier pâle frileux Voici janvier chien galeux Voici janvier frileux pâle"
+symbolicDays = [ "6 janvier : Épiphanie" ]
 +++
 
 Voici janvier pâle et frileux,
