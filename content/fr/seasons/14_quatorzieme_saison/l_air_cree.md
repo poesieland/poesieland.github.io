@@ -28,5 +28,5 @@ Reviendrez-vous, reviendrez-vous ?
 Essaime un air qui s'enamoure.
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : L'air / créé.
+Acrostiche croisé (lignes impaires puis paires) : L'air / créé.
 {{% /callout %}}

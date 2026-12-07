@@ -56,5 +56,5 @@ Et novembre en ombres mêlables
 Esquisse à son écheveau nu.
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : L'ombre de / novembre.
+Acrostiche croisé (lignes impaires puis paires) : L'ombre de / novembre.
 {{% /callout %}}

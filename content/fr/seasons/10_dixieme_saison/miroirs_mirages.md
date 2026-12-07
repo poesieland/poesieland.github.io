@@ -39,5 +39,5 @@ Sublimés mirages du monde
 Soumis au temps qui les féconde.
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : Miroirs / mirages.
+Acrostiche croisé (lignes impaires puis paires) : Miroirs / mirages.
 {{% /callout %}}

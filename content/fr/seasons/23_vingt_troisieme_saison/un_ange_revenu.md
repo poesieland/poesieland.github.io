@@ -3,11 +3,12 @@ title = "Un ange revenu"
 id = "un_ange_revenu_23"
 date = 2024-12-08
 weight = 12
-categories = ["Foi"]
-tags = ["philosophie", "2024", "acrostiche", "hexasyllabe"]
+categories = [ "Foi" ]
+tags = [ "philosophie", "2024", "acrostiche", "hexasyllabe" ]
 acrostiche = "Un ange revenu"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
+symbolicDays = [ "24 et 25 décembre : (Réveillon de) Noël" ]
 +++
 
 Un ange est revenu,

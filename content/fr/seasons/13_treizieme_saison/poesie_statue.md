@@ -37,5 +37,5 @@ Et rêve sans dormir, embrasse
 En ton cœur, statue, ô, ce vol...
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : Poésie / Statue.
+Acrostiche croisé (lignes impaires puis paires) : Poésie / Statue.
 {{% /callout %}}

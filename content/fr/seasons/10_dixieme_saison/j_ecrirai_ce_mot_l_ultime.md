@@ -66,5 +66,5 @@ Egalité, notre printemps ?
 {{% callout style="primary" %}}
 Inspiré par la comédie musicale "Notre-Dame de Paris".
 
-Acrostiche double (lignes paires et impaires) : J'écrirai ce / mot, l'ultime.
+Acrostiche croisé (lignes impaires puis paires) : J'écrirai ce / mot, l'ultime.
 {{% /callout %}}

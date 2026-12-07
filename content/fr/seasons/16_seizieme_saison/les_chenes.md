@@ -38,5 +38,5 @@ Souffle léger berce image,
 Noie éther, espoir, d'un ton.
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : Chênes / destin.
+Acrostiche croisé (lignes impaires puis paires) : Chênes / destin.
 {{% /callout %}}

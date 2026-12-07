@@ -51,5 +51,5 @@ Entends-tu les cloches d'or
 Sonner l'âme en leur accord ?
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : Cathédrale / de lumières.
+Acrostiche croisé (lignes impaires puis paires) : Cathédrale / de lumières.
 {{% /callout %}}

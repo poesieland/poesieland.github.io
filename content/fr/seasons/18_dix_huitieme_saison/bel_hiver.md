@@ -3,10 +3,11 @@ title = "Bel hiver"
 id = "bel_hiver_18"
 date = 2023-12-09
 weight = 35
-categories = ["Hiver", "Climat"]
-tags = ["saisons", "nature", "2023", "alexandrin", "noël"]
+categories = [ "Hiver", "Climat" ]
+tags = [ "saisons", "nature", "2023", "alexandrin", "noël" ]
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
+symbolicDays = [ "6 janvier : Épiphanie" ]
 +++
 
 Hiver, mon bel hiver, j'aime ta vacuité 

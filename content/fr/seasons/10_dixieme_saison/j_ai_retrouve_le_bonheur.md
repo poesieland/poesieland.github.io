@@ -55,5 +55,5 @@ Viens, car c'est toi que j'aimais,
 Envoûtant, qui me confondes !
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : J'ai retrouvé / le bonheur.
+Acrostiche croisé (lignes impaires puis paires) : J'ai retrouvé / le bonheur.
 {{% /callout %}}

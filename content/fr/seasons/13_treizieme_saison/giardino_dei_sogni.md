@@ -56,5 +56,5 @@ Imitent verts, et bleu, rose, marron.
 {{% callout style="primary" %}}
 "Jardin des songes" en italien.
 
-Acrostiche double (lignes paires et impaires) : giardino / dei sogni.
+Acrostiche croisé (lignes impaires puis paires) : giardino / dei sogni.
 {{% /callout %}}

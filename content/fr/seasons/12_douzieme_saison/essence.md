@@ -47,5 +47,5 @@ Et le rêve entrouvrit son sens, la quille,
 Etrave bleue au vent d'un cor.
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : A la place / un double.
+Acrostiche croisé (lignes impaires puis paires) : A la place / un double.
 {{% /callout %}}

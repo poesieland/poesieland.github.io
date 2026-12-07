@@ -37,5 +37,5 @@ Trouver le sens d'écrire
 Ensemble l'existé !
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : Passé / présent.
+Acrostiche croisé (lignes impaires puis paires) : Passé / présent.
 {{% /callout %}}

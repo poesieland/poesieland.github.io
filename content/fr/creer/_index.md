@@ -38,7 +38,7 @@ Plus tard, sous l'impulsion d'une professeur de français poète est venu l'int�
 
 [Vers mes acrostiches](../tags/acrostiche)
 
-[Vers mes acrostiches "doubles"](../tags/doubleacrostiche)
+[Vers mes acrostiches croisés](../tags/doubleacrostiche)
 
 Nous nous sommes également amusées à écrire des poèmes où les jeux de mots confinent à l'abstraction. A l'oreille, hormis les espaces et intonations, impossible de savoir quels mots précis constituent un vers de certains poèmes. [Mon poème le plus "extrêmiste"](../seasons/16_seizieme_saison/variations/). Cependant, nous n'avions pas le talent de celles et ceux qui ont su écrire des [holorimes](https://fr.wikipedia.org/wiki/Vers_holorimes).
 

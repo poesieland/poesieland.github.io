@@ -46,5 +46,5 @@ Déchire sa finesse aux insectes qui font
 Eperdus un radeau d'une brindille douce !
 
 {{% callout style="primary" %}}
-Acrostiche double (lignes paires et impaires) : Promenade / la pluie.
+Acrostiche croisé (lignes impaires puis paires) : Promenade / la pluie.
 {{% /callout %}}
