@@ -1,7 +1,7 @@
 +++
 title = "Poésieland"
 type = "home"
-date = 2026-10-03
+date = 2026-12-07
 +++
 
 Bienvenue au coeur de mon royaume poétique : mes oeuvres complètes en ligne regroupées en [Saisons](./seasons).
@@ -48,7 +48,11 @@ J'ai ensuite observé que j'arrivais à "rattraper" l'idée initiale au prix d'u
 
 Vingt ans après, ma démarche est plus analytique, j'arrive désormais à mémoriser le contexte de l'inspiration, composé des cinq sens et de la voix intérieure. Ecrire le poème prendra peut-être un peu plus de temps parce que je porte plus d'attention au choix des mots mais sera fidèle à l'inspiration initiale.
 
-Justement, en ce qui concerne ce choix des mots, il m'arrive de présélectionner des rimes tout en laissant venir l'idée d'un poème, y compris sa chute, puis, une fois prête, l'écrire...
+Justement, il m'arrive aussi de présélectionner des rimes tout en laissant venir l'idée d'un poème, y compris sa chute, puis, une fois prête, l'écrire...
+
+J'ai fait encore autre chose, laissé traîner un début de poème sur un papier pendant des jours, des semaines, tout en en écrivant d'autres, puis, un jour, l'ai fini d'une traite car l'idée était trouvée.
+
+Le principe est un peu le suivant : toute ébauche doit aboutir. A l'automne 2013, cependant, j'ai vécu un enfer, je n'arrivais pas à donner suite à un quatrain. Ce poème est donc resté [inachevé](./seasons/17_dix_septieme_saison/inacheve) comme son titre. Il a passé des années dans un tiroir, feuille volante abandonnée... (tout poème écrit en brouillon quelque part prend sa place et sa ponctuation définitive dans mes cahiers). J'en étais dégoûtée de la poésie.
 
 Le fait de retravailler sur ce site web après quinze ans sans y toucher m'a clairement fait redécouvrir des magnifiques poèmes pas encore numériques, et a ravivé la créativité. Une belle pensée circule sous énormément de formes et affirme : *la créativité, c'est comme un muscle, ça se cultive !*
 
