@@ -5,7 +5,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Amour platonique', value: 1, color: 'rgba(245, 143, 168, 1)' },
     { label: 'Romantisme', value: 1, color: 'rgba(232, 93, 125, 1)' },
     { label: 'Passion', value: 3, color: 'rgba(199, 44, 72, 1)' },
-    { label: 'Aube', value: 18, color: 'rgba(245, 193, 106, 1)' },
+    { label: 'Aube', value: 19, color: 'rgba(245, 193, 106, 1)' },
     { label: 'Lune', value: 2, color: 'rgba(229, 163, 60, 1)' },
     { label: 'Crépuscule', value: 22, color: 'rgba(139, 91, 41, 1)' },
     { label: 'Nuit', value: 3, color: 'rgba(47, 27, 12, 1)' },
@@ -33,7 +33,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Printemps', value: 7, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 7, color: 'rgba(130, 196, 108, 1)' },
     { label: 'Automne', value: 15, color: 'rgba(77, 150, 61, 1)' },
-    { label: 'Hiver', value: 7, color: 'rgba(27, 79, 8, 1)' },
+    { label: 'Hiver', value: 8, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('metric4Pie', [data], { plugins: { title: { display: true, text: '' } } });
 })();

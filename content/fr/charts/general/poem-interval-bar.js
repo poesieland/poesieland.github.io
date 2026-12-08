@@ -1,8 +1,8 @@
 import { addBarChart } from '../add-chart.js'
 (async function () {
   const data = [
-    { label: 'Moins d\'un jour', value: 427, color: 'rgba(72, 149, 239, 1)' },
-    { label: 'Un jour', value: 696, color: 'rgba(72, 149, 239, 0.9)' },
+    { label: 'Moins d\'un jour', value: 429, color: 'rgba(72, 149, 239, 1)' },
+    { label: 'Un jour', value: 699, color: 'rgba(72, 149, 239, 0.9)' },
     { label: '2j', value: 250, color: 'rgba(72, 149, 239, 0.7)' },
     { label: '3j', value: 137, color: 'rgba(72, 149, 239, 0.7)' },
     { label: '4j', value: 88, color: 'rgba(72, 149, 239, 0.7)' },

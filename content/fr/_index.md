@@ -1,7 +1,7 @@
 +++
 title = "Poésieland"
 type = "home"
-date = 2026-12-07
+date = 2026-12-08
 +++
 
 Bienvenue au coeur de mon royaume poétique : mes oeuvres complètes en ligne regroupées en [Saisons](./seasons).
@@ -22,17 +22,19 @@ Il y a actuellement {{< poem-pages-count "fr" >}} poèmes dans ma langue materne
 
 ## Pourquoi j'écris
 
-Au début de l'année [2024](./tags/2024/) j'ai picoré au hasard quelques réponses trouvées sur Google à ces questions : pourquoi écrire spécifiquement de la poésie ? Que devient-elle de nos jours ?
+Pourquoi écrire spécifiquement de la poésie ? Que devient-elle de nos jours ?
 
-En 1866 déjà, dans *La Poésie d'aujourd'hui* [^1], Constant Martha, moraliste français féru de morale antique, dénonçait les poètes qui écrivent en mode nombriliste, et qui, selon lui, négligent le rôle de transmettre un message, en plus des émotions. Honnêtement, plus personne n'irait écrire de pièce de théâtre versifiée : j'imagine que l'exercice est à la portée de peu de monde et j'avoue avoir réfléchi au sujet, découvert à l'école, pour en mesurer l'effort.
+Par exemple, se regarder le nombril, transmettre ses émotions, faire passer un message ?[^1]
+
+Plus personne n'irait écrire de pièce de théâtre versifiée : j'imagine que l'exercice est à la portée de peu de monde et j'avoue avoir réfléchi au sujet, découvert à l'école, pour en mesurer l'effort.
 
 Je pense que si les poètes ont choisi cette forme parmi les différents styles d'expression littéraire, c'est parce que, pour eux, le plus important, ce sont les émotions à exprimer, partager, faire éprouver au lecteur.
 
-Je souscris à l'affirmation que la poésie n'est pas vendeuse mais tout un chacun l'apprécie, surtout depuis que les réseaux sociaux ont pris une importance centrale dans nos modes de communication [^2]. Il existe d'ailleurs, via ceux-ci, une très bonne promotion de nos grands auteurs classiques du XIXe siècle (l'âge d'or de la poésie ?) qui ne néglige pas d'exposer le contexte historique.
+Je souscris à l'affirmation que la poésie n'est pas vendeuse mais tout un chacun l'apprécie, surtout depuis que les réseaux sociaux ont pris une importance centrale dans nos modes de communication[^2]. Il existe d'ailleurs, via ceux-ci, une très bonne promotion de nos grands auteurs classiques du XIXe siècle (l'âge d'or de la poésie ?) qui ne néglige pas d'exposer le contexte historique.
 
-Enfin, je me suis retrouvée dans cet article, décrivant *un être doué de sensibilité, vecteur d'une vision profonde et au plus proche de la vérité du monde qu'il observe.* [^3]
+Enfin, je me suis retrouvée dans cet article, décrivant *un être doué de sensibilité, vecteur d'une vision profonde et au plus proche de la vérité du monde qu'il observe.*[^3]
 
-[^1]: Article publié en 1866, [La Poésie d'aujourd'hui](https://fr.m.wikisource.org/wiki/La_Po%C3%A9sie_d%E2%80%99aujourd%E2%80%99hui), de Constant Martha.
+[^1]: En 1866, dans *La Poésie d'aujourd'hui*, Constant Martha, moraliste français féru de morale antique, dénonçait les poètes qui écrivent en mode nombriliste, et qui, selon lui, négligent le rôle de transmettre un message, en plus des émotions. Source : [La Poésie d'aujourd'hui](https://fr.m.wikisource.org/wiki/La_Po%C3%A9sie_d%E2%80%99aujourd%E2%80%99hui).
 
 [^2]: Podcast de 2016 menée par des journalistes littéraires, [Où est passée la poésie ?](https://www.radiofrance.fr/franceculture/podcasts/le-petit-salon/ou-est-passee-la-poesie-9246382).
 
@@ -40,23 +42,23 @@ Enfin, je me suis retrouvée dans cet article, décrivant *un être doué de sen
 
 ## Ecrire et partager
 
-Depuis des années, les sensations qui précèdent la naissance d'un poème ont rarement changé. Une intense émotion sous-tendue par une atmosphère diffuse, provoquée par la stimulation d'au moins un sens, avec l'impression que quelque chose d'unique et précieux est en germe et que je dois impérativement l'écrire pour le partager.
+Depuis des années, les sensations qui précèdent la naissance d'un poème ont rarement changé. Une intense émotion sous-tendue par une atmosphère diffuse, provoquée par la stimulation d'au moins un sens, avec l'impression que quelque chose d'unique et précieux est en germe et que je dois impérativement l'écrire.
 
-Dans ma jeunesse, s'il ne naissait pas "dans les temps", généralement quelques minutes avant que les sensations ne s'estompent, le poème ne naîtrait probablement jamais. La vie quotidienne non interruptible était alors quelque part l'ennemie de la fulgurance poétique.
+Dans ma jeunesse, s'il ne naissait pas "dans les temps", généralement quelques minutes avant que les sensations ne s'estompent, le poème ne naîtrait probablement jamais. La vie quotidienne non interruptible était à ce point l'ennemie de la fulgurance poétique.
 
-J'ai ensuite observé que j'arrivais à "rattraper" l'idée initiale au prix d'un effort de mémorisation de la sensation inspiratrice de départ, par nature indescriptible. Paradoxal ? Mais possible, cependant plus facile si je notais un vers, deux, un quatrain, pas plus !
+J'ai ensuite observé que j'arrivais à "rattraper" l'idée initiale au prix d'un effort de mémorisation de la sensation inspiratrice de départ, par nature indescriptible. Paradoxal ? Mais possible, cependant plus facile si je notais un vers, deux, un quatrain, mais pas plus !
 
-Vingt ans après, ma démarche est plus analytique, j'arrive désormais à mémoriser le contexte de l'inspiration, composé des cinq sens et de la voix intérieure. Ecrire le poème prendra peut-être un peu plus de temps parce que je porte plus d'attention au choix des mots mais sera fidèle à l'inspiration initiale.
+Vingt ans après, ma démarche est plus analytique, j'arrive désormais à mémoriser le contexte de l'inspiration, composé des cinq sens et de la voix intérieure.
 
-Justement, il m'arrive aussi de présélectionner des rimes tout en laissant venir l'idée d'un poème, y compris sa chute, puis, une fois prête, l'écrire...
+il m'arrive aussi de présélectionner des rimes tout en laissant venir l'idée d'un poème, y compris sa chute, puis, une fois prête, l'écrire...
+
+Si j'écris un poème "différé", cela prendra peut-être un peu plus de temps parce que je porte plus d'attention au choix des mots mais sera fidèle à l'inspiration initiale.
 
 J'ai fait encore autre chose, laissé traîner un début de poème sur un papier pendant des jours, des semaines, tout en en écrivant d'autres, puis, un jour, l'ai fini d'une traite car l'idée était trouvée.
 
-Le principe est un peu le suivant : toute ébauche doit aboutir. A l'automne 2013, cependant, j'ai vécu un enfer, je n'arrivais pas à donner suite à un quatrain. Ce poème est donc resté [inachevé](./seasons/17_dix_septieme_saison/inacheve) comme son titre. Il a passé des années dans un tiroir, feuille volante abandonnée... (tout poème écrit en brouillon quelque part prend sa place et sa ponctuation définitive dans mes cahiers). J'en étais dégoûtée de la poésie.
+Le principe est un peu le suivant : toute ébauche doit aboutir.
 
-Le fait de retravailler sur ce site web après quinze ans sans y toucher m'a clairement fait redécouvrir des magnifiques poèmes pas encore numériques, et a ravivé la créativité. Une belle pensée circule sous énormément de formes et affirme : *la créativité, c'est comme un muscle, ça se cultive !*
-
-De plus, le moteur de recherche intégré au site me permet de voir quel sujet je n'ai pas encore abordé.
+A l'automne 2013, cependant, j'ai vécu un enfer : je n'arrivais pas à donner suite à un quatrain. Ce poème est donc resté [inachevé](./seasons/17_dix_septieme_saison/inacheve) comme son titre. Il a passé des années dans un tiroir, feuille volante abandonnée... (tout poème écrit en brouillon quelque part prend sa place et sa ponctuation définitive dans mes cahiers, en améliorant potentiellement quelques mots au passage). J'en étais dégoûtée de la poésie.
 
 De temps à autre le processus de maturation prend plusieurs jours, ou plusieurs mois, et le résultat n'est pas prévisible, en terme de "beauté brute". Aussi, les mots finaux sont souvent différents de ceux pressentis... C'est dans ce cas plus une méditation qu'un "éclat".
 
@@ -71,6 +73,10 @@ Et côté photographie :
 [Photos et vidéos entre ciel et terre {{% icon icon="fa-brands fa-facebook" %}}](https://www.facebook.com/groups/declics)
 
 [Les plus belles photos de la région de Charleroi... paraît-il {{% icon icon="fa-brands fa-facebook" %}}](https://www.facebook.com/groups/annie.ggoffaux)
+
+Par ailleurs, le fait de retravailler sur ce site web après quinze ans sans y toucher m'a clairement fait redécouvrir des magnifiques poèmes pas encore numériques, et a ravivé la créativité. Une belle pensée circule sous énormément de formes et affirme : *la créativité, c'est comme un muscle, ça se cultive !*
+
+Le moteur de recherche intégré au site me permet même de voir quel sujet je n'ai pas encore abordé.
 
 ## Et comment naissent les poèmes ?
 

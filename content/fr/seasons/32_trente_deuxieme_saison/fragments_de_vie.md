@@ -20,7 +20,7 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-La vie emporte son manège, [^1]
+La vie emporte son manège,[^1]
 
 Ne lâche pas le tourniquet
 

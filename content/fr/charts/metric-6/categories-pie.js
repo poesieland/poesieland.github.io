@@ -8,7 +8,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Aube', value: 17, color: 'rgba(245, 193, 106, 1)' },
     { label: 'Lune', value: 10, color: 'rgba(229, 163, 60, 1)' },
     { label: 'Ville', value: 4, color: 'rgba(185, 121, 43, 1)' },
-    { label: 'Crépuscule', value: 26, color: 'rgba(139, 91, 41, 1)' },
+    { label: 'Crépuscule', value: 27, color: 'rgba(139, 91, 41, 1)' },
     { label: 'Nuit', value: 8, color: 'rgba(47, 27, 12, 1)' },
     { label: 'Enfance et adolescence', value: 16, color: 'rgba(217, 185, 240, 1)' },
     { label: 'Espoir', value: 31, color: 'rgba(203, 163, 232, 1)' },
@@ -35,7 +35,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Félinement vôtre', value: 8, color: 'rgba(161, 86, 28, 1)' },
     { label: 'Printemps', value: 19, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 29, color: 'rgba(130, 196, 108, 1)' },
-    { label: 'Automne', value: 53, color: 'rgba(77, 150, 61, 1)' },
+    { label: 'Automne', value: 54, color: 'rgba(77, 150, 61, 1)' },
     { label: 'Hiver', value: 37, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('metric6Pie', [data], { plugins: { title: { display: true, text: '' } } });

@@ -8,6 +8,6 @@ title = "Associations privilégiées"
 - [Climat](/categories/climat)
 - [Flore](/categories/flore)
 - [Automne](/categories/automne)
+- [Félinement vôtre](/categories/félinement-vôtre)
 - [Création](/categories/création)
 - [Révolte](/categories/révolte)
-- [Apprentissage](/categories/apprentissage)
