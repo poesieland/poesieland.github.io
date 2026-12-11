@@ -8,6 +8,7 @@ tags = [ "2024", "hexasyllabe", "nature", "saisons", "refrain" ]
 pictures = [ "Mont des Cats, 2024" ]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
+locations = [ "Mont des Cats" ]
 +++
 
 J'ai cueilli du bonheur

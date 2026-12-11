@@ -9,7 +9,7 @@ verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
 
-Heureux qui comme moi voyage par le verbe
+*Heureux qui comme* moi voyage par le verbe
 
 Et chaque mot subtil, raisonné, doux, acerbe
 

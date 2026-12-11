@@ -10,7 +10,7 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Qu'importe le flacon, pourvu qu'on ait l'ivresse"
 +++
 
-"Qu'importe le flacon, pourvu qu'on ait l'ivresse"
+*Qu'importe le flacon, pourvu qu'on ait l'ivresse*,
 
 Que nenni, sans terroir et sans mets c'est péché
 

@@ -3,11 +3,12 @@ title = "Au couchant"
 id = "au_couchant_21"
 date = 2024-07-29
 weight = 25
-categories = ["Crépuscule"]
-tags = ["ombres et lumières", "2024", "hexasyllabe"]
-pictures = ["Mont des Cats, 2024"]
+categories = [ "Crépuscule" ]
+tags = [ "ombres et lumières", "2024", "hexasyllabe" ]
+pictures = [ "Mont des Cats, 2024" ]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
+locations = [ "Mont des Cats" ]
 +++
 
 Cueillir un joyau brut

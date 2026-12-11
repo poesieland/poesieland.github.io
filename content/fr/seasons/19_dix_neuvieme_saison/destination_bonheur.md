@@ -35,4 +35,4 @@ Destination bonheur[^1],
 
 Venez, tout nous enchante !
 
-[^1]: Le titre de cette Saison...
+[^1]: Clin d'oeil au titre de cette Saison.

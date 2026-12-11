@@ -3,7 +3,7 @@ title = "Le soir est venu"
 id = "le_soir_est_venu_21"
 date = 2024-08-19
 weight = 39
-categories = [ "Crépuscule" ]
+categories = [ "Crépuscule", "Ville" ]
 tags = [
   "2024",
   "octosyllabe",

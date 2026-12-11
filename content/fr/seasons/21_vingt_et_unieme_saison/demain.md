@@ -3,8 +3,15 @@ title = "Demain"
 id = "demain_21"
 date = 2024-08-14
 weight = 34
-categories = ["Enfance et adolescence", "Temps"]
-tags = ["philosophie", "famille", "2024", "acrostiche", "octosyllabe", "demain"]
+categories = [ "Enfance et adolescence", "Temps", "Apprentissage" ]
+tags = [
+  "philosophie",
+  "famille",
+  "2024",
+  "acrostiche",
+  "octosyllabe",
+  "demain"
+]
 info = "Cette fois-ci le message s'adresse à mon fils et plus mon neveu..."
 acrostiche = "Demain nous serons"
 verseLength = 8

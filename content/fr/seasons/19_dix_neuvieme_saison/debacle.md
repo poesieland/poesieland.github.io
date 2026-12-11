@@ -10,10 +10,12 @@ tags = [
   "octosyllabe",
   "philosophie",
   "saisons",
-  "refrain"
+  "refrain",
+  "lair ou la chanson"
 ]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
+description = "Un petit air de Davis Hallyday..."
 +++
 
 Tu ne m'as pas laissé le temps

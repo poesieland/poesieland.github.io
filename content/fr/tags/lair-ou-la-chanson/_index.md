@@ -14,6 +14,7 @@ Liste alphabétique par nom propre, de tous les artistes qui m'ont inspirée par
 - Andrea Bocelli[^1]
 - Jacques Brel[^2]
 - Patrick Bruel
+- Francis Cabrel
 - Richard Cocciante
 - Céline Dion
 - Jacques Dutronc
