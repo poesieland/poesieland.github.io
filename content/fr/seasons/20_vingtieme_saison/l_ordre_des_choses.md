@@ -8,7 +8,7 @@ tags = [
   "2024",
   "hexasyllabe",
   "philosophie",
-  "il se pourrait quil pleuve"
+  "il se pourrait"
 ]
 info = ""
 verseLength = 6

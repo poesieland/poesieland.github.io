@@ -13,7 +13,7 @@ tags:
     - hexasyllabe
     - nature
     - saisons
-    - il se pourrait quil pleuve
+    - il se pourrait
 locations: []
 info: ""
 pictures: []

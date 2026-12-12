@@ -15,7 +15,7 @@ tags:
     - métrique variable
     - nature
     - saisons
-    - il se pourrait quil pleuve
+    - il se pourrait
 locations: []
 info: "Métrique variable : 6, 2."
 description: ""

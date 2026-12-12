@@ -11,7 +11,7 @@ categories:
 tags:
     - "2026"
     - hexasyllabe
-    - il se pourrait quil pleuve
+    - il se pourrait
     - refrain
     - saisons
     - ombres et lumières

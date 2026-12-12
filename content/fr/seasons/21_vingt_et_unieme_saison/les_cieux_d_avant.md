@@ -9,7 +9,7 @@ tags = [
   "hexasyllabe",
   "nature",
   "philosophie",
-  "il se pourrait quil pleuve"
+  "il se pourrait"
 ]
 info = ""
 verseLength = 6

@@ -12,7 +12,7 @@ tags:
     - "2026"
     - avril
     - hexasyllabe
-    - il se pourrait quil pleuve
+    - il se pourrait
     - nature
     - refrain
     - saisons

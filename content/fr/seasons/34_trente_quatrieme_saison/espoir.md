@@ -15,7 +15,7 @@ tags:
     - métrique variable
     - nature
     - philosophie
-    - il se pourrait quil pleuve
+    - il se pourrait
 locations:
     - Mont des Cats
 info: "Métrique variable : 6, 2."

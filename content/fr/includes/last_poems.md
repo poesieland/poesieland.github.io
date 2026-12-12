@@ -2,12 +2,14 @@
 title = "Derniers poèmes ajoutés"
 +++
 
-[Aube d'hiver II, écrit le 24.11.2026](../seasons/37_trente_septieme_saison/aube_d_hiver_ii)
+[Last seen, écrit le 27.11.2026](../../en/original_texts/2026/last_seen)
 
-[Crépuscule automnal, écrit le 23.11.2026](../seasons/37_trente_septieme_saison/crepuscule_automnal)
+[Rêve d'hiver, écrit le 27.11.2026](../seasons/37_trente_septieme_saison/reve_d_hiver)
 
-[Le choix du chat, écrit le 22.11.2026](../seasons/37_trente_septieme_saison/le_choix_du_chat)
+[Rupture II, écrit le 26.11.2026](../seasons/37_trente_septieme_saison/rupture_ii)
 
-[Rêve d'enfant II, écrit le 22.11.2026](../seasons/37_trente_septieme_saison/reve_d_enfant_ii)
+[L'adieu II, écrit le 25.11.2026](../seasons/37_trente_septieme_saison/l_adieu_ii)
 
-[Au temps, écrit le 21.11.2026](../seasons/37_trente_septieme_saison/au_temps)
+[Le loup, écrit le 25.11.2026](../seasons/37_trente_septieme_saison/le_loup)
+
+[Mon oncle, écrit le 24.11.2026](../seasons/37_trente_septieme_saison/mon_oncle)
