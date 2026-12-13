@@ -4,79 +4,81 @@ type = "home"
 date = 2026-12-13
 +++
 
-Welcome to my poetic kingdom, my online complete works, dispatched in "Seasons".
+Welcome to my poetic kingdom: my complete works online, organized into "Seasons".
 
 ## Poetry, in French but not only
 
-There are currently {{< poem-pages-count "fr" >}} [poems in French mother tongue](/?lang=fr) and {{< poem-pages-count "en" >}} [poems written in English](/original_texts). And a [single poem written in Italian](./original_texts/2001/shalom_veor).
+There are currently {{< poem-pages-count "fr" >}} [poems in my native French](/?lang=fr) and {{< poem-pages-count "en" >}} [poems written in English](/original_texts). There is also a [single poem written in Italian](./original_texts/2001/shalom_veor).
 
-I started expressing playing with words in French mother tongue around 1992, aged 13, then learned neoclassical versification in 1995 and this impacted my way of writing forever.
+I started playing with words in my native French around 1992, at the age of 13. In 1995, I discovered neoclassical versification, which has shaped my writing ever since.
 
-If you like "regular versified" poetry, head to the [French poems](/?lang=fr) and enjoy them helping yourself with [Google Translate](https://translate.google.com).
+If you enjoy traditional metrical poetry, head to the [French poems](/?lang=fr) and enjoy them with a little help from [Google Translate](https://translate.google.com).
 
-English language is another way of thinking and writing.
+Writing in English offers me a different way of thinking and expressing myself.
 
-In early 2000's I sometimes felt inspired enough to craft [poems in English](./original_texts), rather my mother tongue French. But the feelings are of the same kind, philosophy, a bit of tenderness, looking at my past.
+In the early 2000s, I occasionally felt inspired enough to write [poems in English](./original_texts), even though French is my native language. The feelings behind them are much the same: reflections, a little tenderness, and glimpses of my past.
 
-Between 2007 and 2023 I've gone through a rough patch with almost no writing. Then opened the new version of the website, put online all the never published poems, and started writing again. In French first.
+Between 2007 and 2023, I wrote almost nothing. Then I relaunched the website, published all the poems that had never been made available online, and started writing again, initially in French.
 
-In 2024, suddenly I wrote again one poem in English, thus enjoying finding out how I feel inspired in this case:
-- either pictures come first to mind and I feel like mentally walking into them and describe, leading to some prose but every word is carefully chosen. I often feel like writing a song;
-- or like in French words come with their sounding, rhythm, and despite I know nothing about versification rules I mimic French ones.
+Then, in 2024, I unexpectedly wrote another poem in English. It was a chance to discover how inspiration works for me in this language:
 
-I just read in October 2024 some online pages about English versification and it looks so different! A basic rule is about every syllable in French being an unit, and a verse has a certain amount of them, versus accented and unaccented syllables in English, where rhythm leads ans dictates completeness.
+- Sometimes images come to mind first. I feel as though I can mentally step into them and describe what I see. The result may be closer to prose, but every word is carefully chosen. I often feel as if I'm writing song lyrics.
+- Other times, just as in French, words come with their own sounds and rhythm. Although I know nothing about the rules of English versification, I find myself instinctively mimicking the French ones.
 
-## Why writing poetry?
+In October 2024, I read a few online articles about English versification and discovered just how different it is! In French, each syllable is generally treated as a unit, and a line is built around a fixed number of syllables. English poetry, on the other hand, relies more on stressed and unstressed syllables, with rhythm shaping the flow of a line.
 
-Writing poetry is not only having something to share through words, it's choosing a specific way of writing.
+## Why write poetry?
 
-It's more an emotion, a feeling, a specific story.
+Writing poetry is not just about having something to share through words; it is also about choosing a particular form of expression.
 
-[This French page](/creer?lang=fr) explains in detail how poems come to my mind and why I enjoy this kind of birth.
+For me, it is primarily about conveying an emotion, a feeling, or a particular story.
+
+[This page in French](/creer?lang=fr) explains in more detail how poems come to life in my mind and why I enjoy this creative process.
 
 ## French Seasons
 
-When you visit them, you may wonder why I divided my poetic art into [Seasons](/seasons?lang=fr). First, it was an arrangement of poems by blocks of 50, trying to have a nicer reading than just linear timeline. Until I wrote less, since April 2001, timeline leads yet. And it's fine.
+When browsing my [Seasons](/seasons?lang=fr), you may wonder why I divided my poetic work this way.
 
-The word Season isn't innocent, it's included in many idioms and proverbs. It lets me think of life flow, circular but going forward. Each coming year gives me renewed joys and feelings.
+Originally, it was simply a way of grouping poems into batches of 50, making them more enjoyable to read than in a straightforward chronological sequence. Since I began writing less frequently in April 2001, chronology has gradually taken over. And that's fine too.
 
-## Poetry roles
+The word "Season" was not chosen by chance. It appears in many idioms and proverbs and evokes the flow of life: cyclical, yet always moving forward. Each new year brings its own joys and emotions.
 
-Summarizing some thoughts I originally developed in French, poetry has many psychological roles:
+## What poetry can do
 
-- keep memories, in a subjective and vivid way. Like a fragmented but cherished autobiography you can discover through all my poems;
-- help thoughts and mental battles to achieve. Poetic way of writing sometimes helps better sharing intimate thoughts, also a way of understanding oneself;
-- be recognized by other people and leave a trace beyond own life;
-- awaken other people to their ability to express with artistic means. Internet is helpful;
-- have fun, playing with language. I especially like picking a first verse and writing something totally different after it.
+To sum up some thoughts I originally developed in French, I believe poetry serves several psychological purposes:
 
-I also love photography, another way of framing feelings and looking at world. It also helped me exploring again different subjects I thought were not new anymore.
+- **Preserve memories**, in a subjective and vivid way. My poems form a fragmented but cherished autobiography that you can gradually piece together as you explore them.
+- **Help bring thoughts and inner struggles to a resolution.** The poetic form sometimes makes it easier to share intimate thoughts, and can also be a way of understanding oneself.
+- **Seek recognition and leave a trace** beyond one's lifetime.
+- **Inspire others** to discover their own ability to express themselves through art. The Internet makes sharing easier than ever.
+- **Have fun with language.** I particularly enjoy taking an opening line and using it as the starting point for something completely different.
 
-World is a constant wonder.
+I also love photography, another way of framing feelings and looking at the world. It has also helped me revisit subjects I thought I had already explored enough.
 
-Have a great trip.
+The world is a constant source of wonder.
+
+Have a wonderful journey!
 
 For any feedback: [Facebook Page](https://www.facebook.com/profile.php?id=61584635947640) or [LinkedIn](https://www.linkedin.com/in/barbara-post-1b323714).
 
-**[Site's license](./about/#license)**
+[Site's licence](./about/#license)
 
 ## Last thought
 
-A contemporary poet, Evelina Jarosz Clark, wrote on August 4th, 2001:
+A contemporary poet, Evelina Jarosz Clark, wrote on August 4, 2001:
 
 > A poem is like a kiss.
-> \
+>
 > It begins
-> \
+>
 > In the heart,
-> \
+>
 > Quietly,
-> \
+>
 > Like a wish,
-> \
+>
 > And needs only
-> \
+>
 > One other
-> \
+>
 > To be complete.
-
