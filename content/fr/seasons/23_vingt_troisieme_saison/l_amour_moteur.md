@@ -4,9 +4,16 @@ id = "l_amour_moteur_23"
 date = 2024-12-15
 weight = 17
 categories = [ "Espoir" ]
-tags = [ "2024", "octosyllabe", "philosophie", "refrain" ]
+tags = [
+  "2024",
+  "octosyllabe",
+  "philosophie",
+  "refrain",
+  "lair ou la chanson"
+]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
+description = "\"On va s'aimer\"... Un petit air de Gilbert Montagné"
 +++
 
 Sans plus attendre on va s'aimer

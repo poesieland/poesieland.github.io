@@ -3,18 +3,17 @@ title = "L'amour guérit"
 id = "l_amour_guerit_23"
 date = 2024-11-22
 weight = 5
-categories = ["Amitié"]
-tags = ["amour", "2024", "hexasyllabe"]
+categories = [ "Amitié" ]
+tags = [ "amour", "2024", "hexasyllabe", "lair ou la chanson" ]
 info = """
-
 Parce qu'une [chanson de Céline Dion](https://www.google.com/search?q=pour+que+tu+m%27aimes+encore) ne quittait pas ma tête.
 """
-
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
+description = "D'après \"Pour que tu m'aimes encore\" (Céline Dion)."
 +++
 
-J'irai chercher ton coeur
+*J'irai chercher ton coeur*
 
 Au gré des aventures
 
@@ -25,7 +24,7 @@ Des regrets qui se turent.
  \
 Le temps d'une chanson
 
-J'irai chercher ton âme
+*J'irai chercher ton âme*
 
 Me dire à l'unisson :
 
