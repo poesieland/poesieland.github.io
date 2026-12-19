@@ -2,7 +2,7 @@
 title = "Trente-septième Saison : Pansensorielle"
 weight = 37
 type = "seasonIndex"
-description = "Depuis novembre 2026"
+description = "L'hiver, le temps... le ciel, enfance et adolescence. Depuis novembre 2026"
 +++
 
 {{% param "description" %}}

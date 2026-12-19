@@ -22,7 +22,7 @@ import { addBubbleChart } from '../add-chart.js'
     { x: 2, y: 9, r: 5.00, color: 'rgba(121, 248, 248, 1)' },
     { x: 11, y: 9, r: 6.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 10, y: 19, r: 3.3333333333333333333333333332, color: 'rgba(121, 248, 248, 1)' },
-    { x: 7, y: 23, r: 3.3333333333333333333333333332, color: 'rgba(121, 248, 248, 1)' },
+    { x: 7, y: 23, r: 5.00, color: 'rgba(121, 248, 248, 1)' },
     { x: 7, y: 30, r: 5.00, color: 'rgba(121, 248, 248, 1)' },
     { x: 22, y: 23, r: 3.3333333333333333333333333332, color: 'rgba(121, 248, 248, 1)' },
     { x: 9, y: 23, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
@@ -134,7 +134,7 @@ import { addBubbleChart } from '../add-chart.js'
     { x: 1, y: 11, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 11, y: 31, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 10, y: 15, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
-    { x: 33, y: 31, r: 6.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
+    { x: 34, y: 31, r: 6.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 3, y: 31, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 10, y: 11, r: 3.3333333333333333333333333332, color: 'rgba(121, 248, 248, 1)' },
     { x: 10, y: 28, r: 3.3333333333333333333333333332, color: 'rgba(121, 248, 248, 1)' },
@@ -178,7 +178,7 @@ import { addBubbleChart } from '../add-chart.js'
     { x: 5, y: 29, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 16, y: 28, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 17, y: 25, r: 5.00, color: 'rgba(121, 248, 248, 1)' },
-    { x: 18, y: 16, r: 5.00, color: 'rgba(121, 248, 248, 1)' },
+    { x: 18, y: 16, r: 6.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 2, y: 7, r: 5.00, color: 'rgba(121, 248, 248, 1)' },
     { x: 2, y: 3, r: 8.333333333333333333333333333, color: 'rgba(121, 248, 248, 1)' },
     { x: 16, y: 17, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
@@ -285,6 +285,7 @@ import { addBubbleChart } from '../add-chart.js'
     { x: 12, y: 11, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 6, y: 7, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
     { x: 13, y: 22, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
+    { x: 33, y: 30, r: 1.6666666666666666666666666668, color: 'rgba(121, 248, 248, 1)' },
 ],
 [
     { x: 6, y: 8, r: 5.8333333333333333333333333334, color: 'rgba(119, 181, 254, 1)' },
@@ -297,7 +298,6 @@ import { addBubbleChart } from '../add-chart.js'
     { x: 9, y: 21, r: 7.50, color: 'rgba(119, 181, 254, 1)' },
     { x: 13, y: 15, r: 5.8333333333333333333333333334, color: 'rgba(119, 181, 254, 1)' },
     { x: 6, y: 12, r: 5.0, color: 'rgba(119, 181, 254, 1)' },
-    { x: 5, y: 3, r: 9.166666666666666666666666667, color: 'rgba(119, 181, 254, 1)' },
     { x: 12, y: 16, r: 5.8333333333333333333333333334, color: 'rgba(119, 181, 254, 1)' },
     { x: 9, y: 11, r: 5.0, color: 'rgba(119, 181, 254, 1)' },
     { x: 7, y: 7, r: 7.50, color: 'rgba(119, 181, 254, 1)' },
@@ -329,6 +329,7 @@ import { addBubbleChart } from '../add-chart.js'
     { x: 2, y: 2, r: 8.125000000000000000000000000, color: 'rgba(0, 127, 255, 1)' },
     { x: 18, y: 26, r: 7.5, color: 'rgba(0, 127, 255, 1)' },
     { x: 3, y: 30, r: 7.5, color: 'rgba(0, 127, 255, 1)' },
+    { x: 5, y: 3, r: 7.5, color: 'rgba(0, 127, 255, 1)' },
     { x: 12, y: 30, r: 8.125000000000000000000000000, color: 'rgba(0, 127, 255, 1)' },
     { x: 7, y: 6, r: 8.125000000000000000000000000, color: 'rgba(0, 127, 255, 1)' },
     { x: 6, y: 16, r: 9.375, color: 'rgba(0, 127, 255, 1)' },
@@ -342,5 +343,5 @@ import { addBubbleChart } from '../add-chart.js'
     { x: 2, y: 4, r: 8.333333333333333333333333333, color: 'rgba(50, 122, 183, 1)' },
 ]
   ];
-  addBubbleChart('associatedCategories', ['Premier quart (taille fois 4)','Deuxième quart (taille fois 2)','Troisième quart (taille fois 1.5)','Quatrième quart'], data, {scales: { x: { ticks: { stepSize: 1, autoSkip: false, callback: function(value, index, ticks) { return ['Amitié','Amour platonique','Angoisse','Apprentissage','Au contact','Aube','Automne','Ciel','Climat','Création','Crépuscule','Eau douce','Enfance et adolescence','Espoir','Eté','Condition humaine','Faune','Félinement vôtre','Flore','Foi','Hiver','Jardin et paysage','Lune','Mer','Mouvement','Musique et chant','Neige','Nuit','Passion','Portraits','Printemps','Révolte','Romantisme','Temps'][index]; } } }, y: { ticks: { stepSize: 1, autoSkip: false, callback: function(value, index, ticks) { return ['Amour platonique','Aube','Automne','Ciel','Climat','Création','Crépuscule','Eau douce','Enfance et adolescence','Espoir','Eté','Condition humaine','Faune','Félinement vôtre','Flore','Foi','Hiver','Jardin et paysage','Lune','Mer','Mouvement','Musique et chant','Neige','Nuit','Passion','Portraits','Printemps','Révolte','Romantisme','Sommeil','Temps','Ville'][index]; } } } }});
+  addBubbleChart('associatedCategories', ['Premier quart (taille fois 4)','Deuxième quart (taille fois 2)','Troisième quart (taille fois 1.5)','Quatrième quart'], data, {scales: { x: { ticks: { stepSize: 1, autoSkip: false, callback: function(value, index, ticks) { return ['Amitié','Amour platonique','Angoisse','Apprentissage','Au contact','Aube','Automne','Ciel','Climat','Création','Crépuscule','Eau douce','Enfance et adolescence','Espoir','Eté','Condition humaine','Faune','Félinement vôtre','Flore','Foi','Hiver','Jardin et paysage','Lune','Mer','Mouvement','Musique et chant','Neige','Nuit','Passion','Portraits','Printemps','Révolte','Romantisme','Sommeil','Temps'][index]; } } }, y: { ticks: { stepSize: 1, autoSkip: false, callback: function(value, index, ticks) { return ['Amour platonique','Aube','Automne','Ciel','Climat','Création','Crépuscule','Eau douce','Enfance et adolescence','Espoir','Eté','Condition humaine','Faune','Félinement vôtre','Flore','Foi','Hiver','Jardin et paysage','Lune','Mer','Mouvement','Musique et chant','Neige','Nuit','Passion','Portraits','Printemps','Révolte','Romantisme','Sommeil','Temps','Ville'][index]; } } } }});
 })();

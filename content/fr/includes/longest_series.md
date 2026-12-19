@@ -13,6 +13,7 @@ title = "Les plus longues séries"
 - 13 jours :
   - Du 20.07.1998 au 01.08.1998 (22 poèmes)
   - Du 13.06.2025 au 25.06.2025 (18 poèmes)
+  - Du 20.11.2026 au 02.12.2026 (19 poèmes)
 - 10 jours :
   - Du 08.08.2025 au 17.08.2025 (19 poèmes)
   - Du 25.12.2025 au 03.01.2026 (20 poèmes)

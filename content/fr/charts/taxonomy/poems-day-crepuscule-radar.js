@@ -335,7 +335,7 @@ import { addRadarChart } from '../add-chart.js'
     { label: '', value: 0 },
     { label: '', value: 1 },
     { label: '', value: 0 },
-    { label: '', value: 1 },
+    { label: '', value: 2 },
     { label: 'Décembre', value: 0 },
     { label: '', value: 0 },
     { label: '', value: 0 },
@@ -368,5 +368,5 @@ import { addRadarChart } from '../add-chart.js'
     { label: '', value: 0 },
     { label: '', value: 0 },
   ];
-  addRadarChart('poemDay-crepusculeRadar', ['Mois les plus représentés : août, juin, mars, juillet'], [data], { backgroundColor: 'rgba(139, 91, 41, 0.5)', borderColor: 'rgba(139, 91, 41, 1)', pointBackgroundColor: 'rgba(139, 91, 41, 1)', pointBorderColor: '#fff', pointHoverBackgroundColor: '#fff', pointHoverBorderColor: 'rgb(54, 162, 235)', elements: { line: { borderWidth: 1  } }, scales: { r: { ticks: { stepSize: 1 } } } });
+  addRadarChart('poemDay-crepusculeRadar', ['Mois les plus représentés : août, juin, novembre, mars'], [data], { backgroundColor: 'rgba(139, 91, 41, 0.5)', borderColor: 'rgba(139, 91, 41, 1)', pointBackgroundColor: 'rgba(139, 91, 41, 1)', pointBorderColor: '#fff', pointHoverBackgroundColor: '#fff', pointHoverBorderColor: 'rgb(54, 162, 235)', elements: { line: { borderWidth: 1  } }, scales: { r: { ticks: { stepSize: 1 } } } });
 })();
