@@ -22,11 +22,11 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Quand sans ambage
+Quand sans ambages
 
 Le soir décroît
 
-Il enjambe âge
+Il enjambe âges
 
 Où l'on s'y croit.
 
