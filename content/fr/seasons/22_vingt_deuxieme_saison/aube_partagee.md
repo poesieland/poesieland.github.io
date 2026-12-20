@@ -46,6 +46,6 @@ Exprime envies,
 
 Tout notre amour.
 
-{{< figure src="/images/aube_partagee_22_0.jpg" title="2024"  caption="Annecy ce matin-là" >}}
+{{< figure src="/images/aube_partagee_22_0.webp" title="2024"  caption="Annecy ce matin-là" >}}
 
-{{< figure src="/images/aube_partagee_22_1.jpg" title="2024"  caption="Charleroi au même moment" >}}
+{{< figure src="/images/aube_partagee_22_1.webp" title="2024"  caption="Charleroi au même moment" >}}

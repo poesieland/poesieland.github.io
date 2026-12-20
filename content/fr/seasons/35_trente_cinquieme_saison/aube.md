@@ -49,4 +49,4 @@ Ciel réceptacle
 
 De tant d'émoi.
 
-{{< figure src="/images/aube_35_0.jpg" title="2026" caption="Le 27 août" >}}
+{{< figure src="/images/aube_35_0.webp" title="2026" caption="Le 27 août" >}}

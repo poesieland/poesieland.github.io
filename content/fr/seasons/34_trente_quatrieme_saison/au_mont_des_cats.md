@@ -50,4 +50,4 @@ De piété
 
 Lieu sensible.
 
-{{< figure src="/images/au_mont_des_cats_34_0.jpg" title="Mont des Cats, 2026" caption="Le 21 juillet" >}}
+{{< figure src="/images/au_mont_des_cats_34_0.webp" title="Mont des Cats, 2026" caption="Le 21 juillet" >}}

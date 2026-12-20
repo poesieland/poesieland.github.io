@@ -65,4 +65,4 @@ En balade,
 
 Généreux par bonté.
 
-{{< figure src="/images/automne_genereux_18_0.jpg" title="Le Ravel, 2023" caption="Le 3 novembre" >}}
+{{< figure src="/images/automne_genereux_18_0.webp" title="Le Ravel, 2023" caption="Le 3 novembre" >}}

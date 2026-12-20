@@ -44,4 +44,4 @@ Infini, le bleu croque
 Rires des étés secs.
 
 
-{{< figure src="/images/bleu_33_0.jpg" title="2026" caption="Le 4 juillet" >}}
+{{< figure src="/images/bleu_33_0.webp" title="2026" caption="Le 4 juillet" >}}
