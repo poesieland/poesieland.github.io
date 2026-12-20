@@ -3,13 +3,13 @@ title = "Chaque jour"
 id = "chaque_jour_25"
 date = 2025-03-18
 weight = 29
-categories = ["Passion"]
-tags = ["amour", "2025", "hexasyllabe"]
+categories = [ "Passion" ]
+tags = [ "amour", "2025", "hexasyllabe", "refrain" ]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
 
-Met ton coeur à ton aise
+Mets ton coeur à ton aise
 
 Et tes yeux dans les miens,
 
@@ -27,7 +27,7 @@ Sans toi ferait naufrage,
 Chaque jour est heureux !
 
  \
-Met ton rêve en balance
+Mets ton rêve en balance
 
 Et s'il fallait crier
 
@@ -36,7 +36,7 @@ Tout l'amour qui s'élance
 Renverse l'encrier !
 
  \
-Met ton coeur en lumière
+Mets ton coeur en lumière
 
 Chaque jour plus aimant
 

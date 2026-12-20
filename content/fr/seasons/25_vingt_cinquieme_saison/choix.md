@@ -5,7 +5,7 @@ date = 2025-03-05
 weight = 11
 categories = ["Apprentissage"]
 tags = ["philosophie", "2025", "octosyllabe"]
-info = "Vous avez reconnu la référence à [un oiseau voisin, évoqué par mon poète préféré](https://www.google.com/search?q=baudelaire+l%27albatros)"
+info = ""
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
@@ -21,7 +21,7 @@ Et dont on ne peut décrocher ?
  \
 Si le génie est camisole
 
-Comme Charles le goéland
+Comme Charles le goéland[^1]
 
 La neurodivergence isole
 
@@ -36,6 +36,4 @@ Cèdera t-il ? Cela nous mène
 
 A tant de choix, ainsi soit-il !
 
-{{% callout style="primary" %}}
-Vous avez reconnu la référence à [un oiseau voisin, évoqué par mon poète préféré](https://www.google.com/search?q=baudelaire+l%27albatros).
-{{% /callout %}}
+[^1]: [L'albatros, de Charles Baudelaire](https://www.google.com/search?q=baudelaire+l%27albatros).
