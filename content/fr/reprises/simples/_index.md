@@ -102,3 +102,5 @@ description = "Une seule reprise pour le moment"
 **A la trente-septième saison**
 - ["Un chat rit d'ombres mauves"](../../seasons/37_trente_septieme_saison/vers_l_hiver_ii)  
 *Depuis la quinzième saison*
+- ["Nativité, l'espoir du monde"](../../seasons/37_trente_septieme_saison/nativite_iii)  
+*Depuis la cinquième saison*

@@ -2,16 +2,12 @@
 title = "Derniers poèmes ajoutés"
 +++
 
-[Ciel de nuit, écrit le 04.12.2026](../seasons/37_trente_septieme_saison/ciel_de_nuit)
+[Six ans, écrit le 06.12.2026](../seasons/37_trente_septieme_saison/six_ans)
 
-[Capture, écrit le 04.12.2026](../seasons/37_trente_septieme_saison/capture)
+[C'est l'hiver II, écrit le 06.12.2026](../seasons/37_trente_septieme_saison/c_est_l_hiver_ii)
 
-[Mon premier né, écrit le 02.12.2026](../seasons/37_trente_septieme_saison/mon_premier_ne)
+[Portraits croisés, écrit le 05.12.2026](../seasons/37_trente_septieme_saison/portraits_croises)
 
-[Aube rose, écrit le 01.12.2026](../seasons/37_trente_septieme_saison/aube_rose)
+[Nativité, écrit le 05.12.2026](../seasons/37_trente_septieme_saison/nativite_iii)
 
-[Le temps touché, écrit le 30.11.2026](../seasons/37_trente_septieme_saison/le_temps_touche)
-
-[Au réveil, écrit le 29.11.2026](../seasons/37_trente_septieme_saison/au_reveil)
-
-[Givré, écrit le 28.11.2026](../seasons/37_trente_septieme_saison/givre)
+[Ciel gris d'hiver, écrit le 05.12.2026](../seasons/37_trente_septieme_saison/ciel_gris_d_hiver)

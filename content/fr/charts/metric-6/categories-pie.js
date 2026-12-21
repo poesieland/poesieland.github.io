@@ -24,7 +24,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Flore', value: 19, color: 'rgba(145, 195, 232, 1)' },
     { label: 'Jardin et paysage', value: 10, color: 'rgba(101, 166, 213, 1)' },
     { label: 'Eau douce', value: 19, color: 'rgba(57, 137, 194, 1)' },
-    { label: 'Ciel', value: 43, color: 'rgba(36, 115, 173, 1)' },
+    { label: 'Ciel', value: 44, color: 'rgba(36, 115, 173, 1)' },
     { label: 'Mer', value: 2, color: 'rgba(21, 94, 150, 1)' },
     { label: 'Faune', value: 13, color: 'rgba(16, 74, 122, 1)' },
     { label: 'Climat', value: 25, color: 'rgb(10, 53, 91, 1)' },
@@ -36,7 +36,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Printemps', value: 19, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 29, color: 'rgba(130, 196, 108, 1)' },
     { label: 'Automne', value: 54, color: 'rgba(77, 150, 61, 1)' },
-    { label: 'Hiver', value: 39, color: 'rgba(27, 79, 8, 1)' },
+    { label: 'Hiver', value: 41, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('metric6Pie', [data], { plugins: { title: { display: true, text: '' } } });
 })();

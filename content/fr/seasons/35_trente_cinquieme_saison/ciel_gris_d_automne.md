@@ -1,6 +1,6 @@
 ---
 weight: 37
-title: Ciel gris d automne
+title: Ciel gris d'automne
 id: ciel_gris_d_automne_35
 date: 2026-09-13
 verseLength: 8

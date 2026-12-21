@@ -3,8 +3,9 @@ import { addBarChart } from '../add-chart.js'
   const data = [
     { label: '4', value: 3 },
     { label: '5', value: 1 },
-    { label: '6', value: 12 },
-    { label: '8', value: 6 },
+    { label: '6', value: 14 },
+    { label: '7', value: 1 },
+    { label: '8', value: 8 },
     { label: '12', value: 1 },
     { label: '5, 7, 5', value: 1, color: 'rgba(72, 149, 239, 1)' },
   ];

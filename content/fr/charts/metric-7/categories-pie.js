@@ -9,7 +9,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Ville', value: 2, color: 'rgba(185, 121, 43, 1)' },
     { label: 'Crépuscule', value: 3, color: 'rgba(139, 91, 41, 1)' },
     { label: 'Nuit', value: 4, color: 'rgba(47, 27, 12, 1)' },
-    { label: 'Enfance et adolescence', value: 2, color: 'rgba(217, 185, 240, 1)' },
+    { label: 'Enfance et adolescence', value: 3, color: 'rgba(217, 185, 240, 1)' },
     { label: 'Espoir', value: 10, color: 'rgba(203, 163, 232, 1)' },
     { label: 'Création', value: 9, color: 'rgba(185, 140, 221, 1)' },
     { label: 'Foi', value: 8, color: 'rgba(166, 117, 209, 1)' },

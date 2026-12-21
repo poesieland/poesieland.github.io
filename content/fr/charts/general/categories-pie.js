@@ -10,10 +10,10 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Ville', value: 29, color: 'rgba(185, 121, 43, 1)' },
     { label: 'Crépuscule', value: 91, color: 'rgba(139, 91, 41, 1)' },
     { label: 'Nuit', value: 41, color: 'rgba(47, 27, 12, 1)' },
-    { label: 'Enfance et adolescence', value: 73, color: 'rgba(217, 185, 240, 1)' },
+    { label: 'Enfance et adolescence', value: 75, color: 'rgba(217, 185, 240, 1)' },
     { label: 'Espoir', value: 85, color: 'rgba(203, 163, 232, 1)' },
     { label: 'Création', value: 126, color: 'rgba(185, 140, 221, 1)' },
-    { label: 'Foi', value: 80, color: 'rgba(166, 117, 209, 1)' },
+    { label: 'Foi', value: 81, color: 'rgba(166, 117, 209, 1)' },
     { label: 'Portraits', value: 94, color: 'rgba(146, 95, 195, 1)' },
     { label: 'Temps', value: 210, color: 'rgba(128, 80, 178, 1)' },
     { label: 'Condition humaine', value: 135, color: 'rgba(110, 66, 158, 1)' },
@@ -24,7 +24,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Flore', value: 84, color: 'rgba(145, 195, 232, 1)' },
     { label: 'Jardin et paysage', value: 67, color: 'rgba(101, 166, 213, 1)' },
     { label: 'Eau douce', value: 53, color: 'rgba(57, 137, 194, 1)' },
-    { label: 'Ciel', value: 119, color: 'rgba(36, 115, 173, 1)' },
+    { label: 'Ciel', value: 120, color: 'rgba(36, 115, 173, 1)' },
     { label: 'Mer', value: 29, color: 'rgba(21, 94, 150, 1)' },
     { label: 'Faune', value: 48, color: 'rgba(16, 74, 122, 1)' },
     { label: 'Climat', value: 67, color: 'rgb(10, 53, 91, 1)' },
@@ -36,7 +36,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Printemps', value: 67, color: 'rgba(180, 217, 166, 1)' },
     { label: 'Eté', value: 75, color: 'rgba(130, 196, 108, 1)' },
     { label: 'Automne', value: 189, color: 'rgba(77, 150, 61, 1)' },
-    { label: 'Hiver', value: 94, color: 'rgba(27, 79, 8, 1)' },
+    { label: 'Hiver', value: 96, color: 'rgba(27, 79, 8, 1)' },
   ];
   addPieChart('categoriesPie', [data], { plugins: { title: { display: true, text: '' } } });
 })();

@@ -70,6 +70,8 @@ Certaines fois une mini-nouvelle.
 *à la trente-et-unième saison*
 - [Automne musicien](../seasons/36_trente_sixieme_saison/automne_musicien)  
 *à la trente-sixième saison*
+- [Six ans](../seasons/37_trente_septieme_saison/six_ans)  
+*à la trente-septième saison*
 
 ## Et même huit
 
