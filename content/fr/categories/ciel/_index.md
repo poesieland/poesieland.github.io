@@ -2,7 +2,7 @@ Espace fascinant où l'on peut trouver le [soleil](/search?search-by=soleil), le
 
 [La lune](../lune), quant à elle, dispose de sa propre catégorie.
 
-{{< figure src="/images/ciel.jpg" title="Août 2025" >}}
+{{< figure src="/images/ciel.webp" title="Juin 2026" >}}
 
 {{< chartjs id="poemDay-cielRadar" width="90%" jsFile="../../charts/taxonomy/poems-day-ciel-radar.js" />}}
 

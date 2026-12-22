@@ -1,10 +1,10 @@
 +++
 title = "A propos"
 weight = 10
-date = 2025-12-07
+date = 2026-12-22
 +++
 
-{{< figure src="/images/barbara_post_2026.jpg" title="L'auteur en 2026" >}}
+{{< figure src="/images/barbara_post_2026.webp" title="L'auteur en 2026" >}}
 
 ## Licence
 

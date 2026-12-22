@@ -65,7 +65,7 @@ Le jour est bleu, rien ne presse,
 
 Ce temps-là à l'unisson.
 
-{{< figure src="/images/ce_temps_la_19_0.jpg" title="Il y a longtemps" caption="Ma première découverte des tulipes" >}}
+{{< figure src="/images/ce_temps_la_19_0.webp" title="Il y a longtemps" caption="Ma première découverte des tulipes" >}}
 
 {{< figure src="/images/ce_temps_la_19_1.webp" title="Il y a longtemps" caption="Ma maison verte" >}}
 

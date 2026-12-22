@@ -48,4 +48,4 @@ Doux, le ciel sans trêve,
 
 Doux, ciel automnal.
 
-{{< figure src="/images/ciel_doux_35_0.jpg" title="2026" caption="Le 22 août" >}}
+{{< figure src="/images/ciel_doux_35_0.webp" title="2026" caption="Le 22 août" >}}
