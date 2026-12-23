@@ -6,4 +6,6 @@ Bizarrement je constate qu'imposer la première lettre de chaque vers libère pa
 
 Lire aussi [mes acrostiches croisés](../doubleacrostiche).
 
+L'ensemble des acrostiches ordinaires ou croisés : 
+
 {{< chartjs id="poems-acrosticheBar" width="90%" jsFile="../../charts/taxonomy/poems-acrostiche-bar.js" />}}

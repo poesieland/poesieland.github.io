@@ -11,4 +11,6 @@ Ici l'acrostiche croisé se lit d'abord sur les lignes impaires puis continue su
 
 Lire aussi [mes acrostiches](../acrostiche).
 
+L'ensemble des acrostiches ordinaires ou croisés : 
+
 {{< chartjs id="poems-acrosticheBar" width="90%" jsFile="../../charts/taxonomy/poems-acrostiche-bar.js" />}}

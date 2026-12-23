@@ -21,11 +21,13 @@ Ces jours de l'année où ma plume est restée au repos :
 
 ## Jours exubérants
 
-Et les jours où j'écris plus d'un poème ?
+J'ai constaté que les années fort créatives, un tiers des jours où j'écris comporte plus d'un poème.
+
+### Les jours où j'écris plus d'un poème
 
 {{< chartjs id="poemIntensityPie" width="60%" jsFile="../general/poem-intensity-pie.js" />}}
 
-Et quel jour de la semaine j'écris plus de deux poèmes ?
+### Quel jour de la semaine j'écris plus de deux poèmes ?
 
 {{< chartjs id="intenseDaysDayOfWeekPie" width="60%" jsFile="../general/intenseDays-dayofweek-pie.js" />}}
 

@@ -1,9 +1,9 @@
 import { addPieChart } from '../add-chart.js'
 (async function () {
   const data = [
-    { label: '1 poème', value: 1072, color: 'rgba(72, 149, 239, 0.5)' },
-    { label: '2 poèmes', value: 263, color: 'rgba(72, 149, 239, 0.6)' },
-    { label: '3 poèmes', value: 58, color: 'rgba(72, 149, 239, 0.7)' },
+    { label: '1 poème', value: 1075, color: 'rgba(72, 149, 239, 0.5)' },
+    { label: '2 poèmes', value: 262, color: 'rgba(72, 149, 239, 0.6)' },
+    { label: '3 poèmes', value: 59, color: 'rgba(72, 149, 239, 0.7)' },
     { label: '4 poèmes', value: 12, color: 'rgba(72, 149, 239, 0.8)' },
     { label: '5 poèmes', value: 4, color: 'rgba(72, 149, 239, 0.9)' },
     { label: '6 poèmes', value: 1, color: 'rgba(72, 149, 239, 1.0)' },

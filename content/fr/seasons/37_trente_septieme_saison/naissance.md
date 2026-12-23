@@ -1,5 +1,5 @@
 ---
-weight: 51
+weight: 31
 title: Naissance
 id: naissance_37
 date: 2026-12-07
@@ -13,7 +13,7 @@ tags:
     - hexasyllabe
 locations: []
 symbolicDays: []
-info: ""
+info: "A Emma"
 description: ""
 wordcloud: ""
 pictures: []
@@ -21,7 +21,6 @@ poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
-hidden: true
 ---
 Cette nuit sera froide
 
@@ -48,3 +47,7 @@ Une fille au couchant
 Fera chemin sur terre,
 
 Chaque pas attachant.
+
+{{% callout style="primary" %}}
+A Emma.
+{{% /callout %}}

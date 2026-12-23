@@ -11,6 +11,7 @@ tags:
     - "2025"
     - philosophie
     - octosyllabe
+    - citation
 locations: []
 info: Reprise de la jolie image *je me brûle à ma braise* d'un [poème de la deuxième saison](../2_deuxieme_saison/passion).
 pictures: []
@@ -18,6 +19,7 @@ poemType: ""
 acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
+description: ... l'espoir fait vivre
 ---
 Si l'innocence a ton visage
 
@@ -28,7 +30,7 @@ Si le reflet se fait présage
 Tourneras-tu le coin du mur ?
 
  \
-Si l'on dit que l'espoir fait vivre
+Si l'on dit que *l'espoir fait vivre*
 
 Aux souffles jamais terminaux,
 
