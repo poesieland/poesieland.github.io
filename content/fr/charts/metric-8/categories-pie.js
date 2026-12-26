@@ -14,7 +14,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Espoir', value: 21, color: 'rgba(203, 163, 232, 1)' },
     { label: 'Création', value: 33, color: 'rgba(185, 140, 221, 1)' },
     { label: 'Foi', value: 21, color: 'rgba(166, 117, 209, 1)' },
-    { label: 'Portraits', value: 27, color: 'rgba(146, 95, 195, 1)' },
+    { label: 'Portraits', value: 28, color: 'rgba(146, 95, 195, 1)' },
     { label: 'Temps', value: 79, color: 'rgba(128, 80, 178, 1)' },
     { label: 'Condition humaine', value: 40, color: 'rgba(110, 66, 158, 1)' },
     { label: 'Apprentissage', value: 25, color: 'rgba(113, 59, 145, 1)' },

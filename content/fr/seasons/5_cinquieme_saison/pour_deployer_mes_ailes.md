@@ -3,11 +3,12 @@ title = "Pour déployer mes ailes"
 id = "pour_deployer_mes_ailes_5"
 date = 1997-12-28
 weight = 36
-categories = ["Apprentissage"]
-tags = ["philosophie", "1997", "acrostiche", "hexasyllabe"]
+categories = [ "Apprentissage" ]
+tags = [ "philosophie", "1997", "acrostiche", "hexasyllabe" ]
 acrostiche = "Pour déployer mes ailes"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
+info = '{{% include "../../includes/deployer_mes_ailes" hidefirstheading %}}'
 +++
 
 Pour déployer mes ailes,
@@ -56,4 +57,6 @@ Survoler libertés.
 
 {{% callout style="primary" %}}
 Acrostiche : Pour déployer mes ailes.
+
+{{% include "../../includes/deployer_mes_ailes" hidefirstheading %}}
 {{% /callout %}}

@@ -18,6 +18,7 @@ Liste alphabétique par nom propre, de tous les artistes qui m'ont inspirée par
 - Richard Cocciante
 - Céline Dion
 - Jacques Dutronc
+- Liane Foly
 - Johnny Hallyday
 - [Mecano](https://fr.wikipedia.org/wiki/Mecano) (Ana Torroja)
 - Notre-Dame de Paris (comédie musicale)

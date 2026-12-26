@@ -14,7 +14,7 @@ tags:
     - philosophie
     - refrain
 locations: []
-info: Reprise détournée de l'idée [Pour déployer mes ailes](../5_cinquieme_saison/pour_deployer_mes_ailes)
+info: '{{% include "../../includes/deployer_mes_ailes" hidefirstheading %}}'
 description: ""
 pictures: []
 poemType: ""
@@ -58,5 +58,5 @@ Mon émerveillement,
 C'est un art nécessaire.
 
 {{% callout style="primary" %}}
-Reprise détournée de l'idée [Pour déployer mes ailes](../5_cinquieme_saison/pour_deployer_mes_ailes)
+{{% include "../../includes/deployer_mes_ailes" hidefirstheading %}}
 {{% /callout %}}

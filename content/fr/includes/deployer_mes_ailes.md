@@ -1,0 +1,3 @@
+Triptyque d'apprentissage...
+
+[De la cinquième Saison de mes dix-huit ans](../seasons/5_cinquieme_saison/pour_deployer_mes_ailes) à la [maturité de l'ancien ange](../seasons/37_trente_septieme_saison/l_ancien_ange) en passant par [une étape de questionnement](../seasons/32_trente_deuxieme_saison/mon_emerveillement).
