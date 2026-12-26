@@ -48,7 +48,7 @@ Résonnent les réponds !
  \
 Noël sonne clochette,
 
-Noël est plus vivent !
+Noël est plus vivant !
 
 Marchons vers un levant,
 
