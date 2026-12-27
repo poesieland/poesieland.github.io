@@ -59,4 +59,4 @@ Solitaire,
 
 Discret, là.
 
-{{< figure src="/images/eclat_d_automne_35_0.jpg" title="2026" caption="Lavatère annuelle, le 23 août" >}}
+{{< figure src="/images/eclat_d_automne_35_0.webp" title="2026" caption="Lavatère annuelle, le 23 août" >}}

@@ -37,4 +37,4 @@ Moment qui dépasse,
 
 Attachant.
 
-{{< figure src="/images/couchant_21_0.jpg" title="2024" caption="Le 1er septembre" >}}
+{{< figure src="/images/couchant_21_0.webp" title="2024" caption="Le 1er septembre" >}}
