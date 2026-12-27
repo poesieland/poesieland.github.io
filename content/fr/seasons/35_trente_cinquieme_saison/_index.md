@@ -10,7 +10,7 @@ Inspirants : l'automne, félinement vôtre. Egalement le ciel, l'apprentissage.
 Août-septembre 2026"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

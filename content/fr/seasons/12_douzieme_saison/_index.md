@@ -8,7 +8,7 @@ La musique et le chant s'expriment toujours en accords vifs, tempérés par la d
 De mai à juillet 1999"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

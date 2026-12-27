@@ -8,7 +8,7 @@ La saison en vedette : l'hiver. Aussi *félinement vôtre*, les chats occupent m
 De novembre 2025 à janvier 2026."""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

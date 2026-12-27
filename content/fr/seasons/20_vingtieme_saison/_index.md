@@ -8,7 +8,7 @@ Climat, été, portraits, crépuscule et eau douce sont les thèmes de cette sai
 D'avril à juin 2024"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

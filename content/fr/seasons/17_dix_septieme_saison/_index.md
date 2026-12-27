@@ -8,7 +8,7 @@ Cette si longue Saison, équilibrée philosophiquement, est aussi celle de mes S
 D'octobre 2004 à octobre 2023"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

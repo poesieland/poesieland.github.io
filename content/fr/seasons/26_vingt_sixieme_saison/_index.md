@@ -8,7 +8,7 @@ Eau douce, flore, être, temps...
 D'avril à juin 2025"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

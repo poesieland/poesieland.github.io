@@ -10,7 +10,7 @@ Rêveries philosophiques : le temps encore plus qu'à la Saison précédente. La
 Mars à avril 2026."""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

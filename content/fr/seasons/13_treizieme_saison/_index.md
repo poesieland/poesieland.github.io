@@ -8,7 +8,7 @@ D'un lieu de vie à l'autre... Découvrir Paris... Retrouver ses repères, la ph
 De juillet à novembre 1999"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

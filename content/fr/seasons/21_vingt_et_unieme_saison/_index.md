@@ -8,7 +8,7 @@ Une vraie fascination pour le soir. Aussi d'autres sujets : l'été, le temps, l
 De juin à septembre 2024"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

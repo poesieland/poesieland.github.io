@@ -8,7 +8,7 @@ La foi, exacerbée par la période jusqu'à Noël. L'hiver, le ciel... Aussi la 
 Novembre et décembre 2024"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

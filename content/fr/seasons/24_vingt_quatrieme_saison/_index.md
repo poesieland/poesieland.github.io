@@ -8,7 +8,7 @@ L'hiver, le ciel, le temps.
 De décembre 2024 à février 2025"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

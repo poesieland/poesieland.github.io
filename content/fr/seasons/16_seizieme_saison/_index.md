@@ -12,7 +12,7 @@ Heureusement, la vie n'est pas statique. Quitter Paris pour Bordeaux m'a fait re
 De mars 2002 à octobre 2004"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

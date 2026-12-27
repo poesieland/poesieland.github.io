@@ -8,7 +8,7 @@ Ces quelques mois presque exaltés philosophiquement, avant de connaître d'autr
 De janvier à mai 1997"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

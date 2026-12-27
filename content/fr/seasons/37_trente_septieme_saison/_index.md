@@ -5,7 +5,7 @@ type = "seasonIndex"
 description = "L'hiver, enfance et adolescence, le temps, le ciel. Depuis novembre 2026"
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

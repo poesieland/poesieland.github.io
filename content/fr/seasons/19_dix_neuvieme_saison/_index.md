@@ -8,7 +8,7 @@ Mis en avant : le printemps et le temps. Le climat encore présent.
 De janvier à avril 2024"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

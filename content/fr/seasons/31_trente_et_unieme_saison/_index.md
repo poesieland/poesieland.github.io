@@ -10,7 +10,7 @@ Lorsque j'ai choisi le titre de cette saison (toujours à l'avance, forcément),
 Janvier à mars 2026."""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

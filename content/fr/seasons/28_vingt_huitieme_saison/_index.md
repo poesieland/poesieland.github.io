@@ -8,7 +8,7 @@ L'automne en vedette... le temps. Une place pour l'apprentissage, le romantisme,
 De juillet à septembre 2025"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

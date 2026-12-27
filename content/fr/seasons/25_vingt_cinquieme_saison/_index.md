@@ -8,7 +8,7 @@ Quelques mois printaniers d'inspiration assez équilibrée et variée, avec le r
 De février à avril 2025"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

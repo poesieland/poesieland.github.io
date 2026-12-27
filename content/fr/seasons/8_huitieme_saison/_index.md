@@ -8,7 +8,7 @@ Tant de passion pour signer la fin d'un amour, beaucoup de poèmes de cette Sais
 De juillet à septembre 1998"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

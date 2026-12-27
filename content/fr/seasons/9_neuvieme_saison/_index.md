@@ -8,7 +8,7 @@ A la recherche de nouvelles inspirations, l'amour prenant bien moins de place. T
 De septembre à décembre 1998"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

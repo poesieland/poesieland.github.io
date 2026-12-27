@@ -8,7 +8,7 @@ La musique et le chant s'expriment, le temps s'évoque, la flore s'éveille. Une
 De mars à mai 1999"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

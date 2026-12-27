@@ -8,7 +8,7 @@ En cherchant sa voie, la philosophie interroge la condition humaine, la créatio
 De mars à juin 1998"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

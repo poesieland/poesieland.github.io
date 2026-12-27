@@ -10,7 +10,7 @@ Ce nouveau "moule" qu'est la versification exacerbe l'écriture pour laisser lib
 De 1994 à septembre 1996"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

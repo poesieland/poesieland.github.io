@@ -8,7 +8,7 @@ Rares, mais précieux, les moments de cette Saison très variée : le temps omni
 De novembre 1999 à mars 2001"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

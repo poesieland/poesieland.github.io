@@ -8,7 +8,7 @@ Par petites touches, l'inspiration guidée par l'automne puis l'hiver, l'envie d
 De septembre à décembre 1996"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

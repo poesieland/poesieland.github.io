@@ -12,7 +12,7 @@ Sujets qui tournent tant et plus : le climat, le temps, l'été,  l'angoisse.
 De juillet à août 2026"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

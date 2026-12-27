@@ -5,7 +5,7 @@ type = "seasonIndex"
 description = "Une injonction... Peut-être celle de contempler l'automne et de s'amuser... _félinement vôtre_. Aussi un soupçon de temps, de crépuscule et d'hiver. De septembre à novembre 2026"
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

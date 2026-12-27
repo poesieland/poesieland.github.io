@@ -8,7 +8,7 @@ La saison omniprésente : l'automne. Aussi le temps, l'aube, le crépuscule.
 De septembre à novembre 2025."""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

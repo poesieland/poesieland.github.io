@@ -8,7 +8,7 @@ Multiples bonheurs : passion, apprentissage, amour platonique, être... mais aus
 De septembre 1997 à mars 1998"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

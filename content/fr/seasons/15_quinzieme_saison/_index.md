@@ -10,7 +10,7 @@ Les poèmes qui la composent sont à présent dans l'ordre chronologique.
 D'avril à décembre 2001"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

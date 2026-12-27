@@ -10,7 +10,7 @@ Les inspirations : été, temps, climat, enfance et adolescence, ciel, printemps
 D'avril à juillet 2026."""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

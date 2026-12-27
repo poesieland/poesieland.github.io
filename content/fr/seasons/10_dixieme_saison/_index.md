@@ -8,7 +8,7 @@ Pensées oniriques ou plus réelles, cette Saison est riche de vie intérieure, 
 De janvier 1998 à mars 1999"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

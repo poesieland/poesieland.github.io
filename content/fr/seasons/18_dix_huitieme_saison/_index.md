@@ -10,7 +10,7 @@ Toujours tellement à raconter, de façon plus analytique, en se laissant porter
 D'octobre 2023 à janvier 2024"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

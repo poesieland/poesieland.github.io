@@ -5,4 +5,4 @@ type = "seasonIndex"
 description = "Plus tard"
 +++
 
-{{% param "description" %}}
+{{< description >}}

@@ -8,7 +8,7 @@ Mois obsédés où la création m'a envahie, sur fond d'art musical, de dispute 
 Juin et juillet 1998"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

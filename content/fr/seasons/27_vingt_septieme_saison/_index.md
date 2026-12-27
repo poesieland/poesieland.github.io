@@ -8,7 +8,7 @@ Qui dit rêves dit portraits, temps, être, été, crépuscule. Ainsi qu'une exp
 Juin et juillet 2025"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

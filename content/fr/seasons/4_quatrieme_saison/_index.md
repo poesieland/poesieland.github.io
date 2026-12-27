@@ -8,7 +8,7 @@ Quelques mois riches d'un essor romantique et passionné, la célébration de l'
 De mai à septembre 1997"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}

@@ -8,7 +8,7 @@ L'automne, l'angoisse, le ciel, ainsi que le temps et l'hiver.
 De septembre à novembre 2024"""
 +++
 
-{{% param "description" %}}
+{{< description >}}
 
 ---
 {{% pages %}}
