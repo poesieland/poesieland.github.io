@@ -12,9 +12,6 @@
   "frontMatter.taxonomy.seoContentLength": -1,
   "frontMatter.taxonomy.seoDescriptionLength": -1,
   "frontMatter.taxonomy.seoTitleLength": -1,
-  "frontMatter.extends": [
-    "./themes/hugo-theme-relearn/vscode-frontmatter/snippets.en.json"
-  ],
   "frontMatter.file.preserveCasing": true,
   "frontMatter.snippets.wrapper.enabled": false,
   "frontMatter.copilot.enabled": false,
