@@ -1,357 +1,343 @@
+
 baseURL = 'https://poesieland.github.io/'
 title = 'Poesieland'
-# Add it only if you keep the theme in the `themes` directory.
-# Remove it if you use the theme as a remote Hugo Module.
 theme = 'hugo-theme-relearn'
 defaultContentLanguage = 'fr'
 enableEmoji = true
 removePathAccents = false
-
 enableMissingTranslationPlaceholders = false
 titleCaseStyle = 'firstupper'
 
 [build]
-  [build.buildStats]
-    enable = false
-  [build.cleanDestinationDir]
-    enable = true
+noJSConfigInAssets = true
+
+[build.buildStats]
+enable = false
+
+[build.cleanDestinationDir]
+enable = true
 
 [params]
-# This controls whether submenus will be expanded (true), or collapsed (false) in the
-# menu; if no setting is given, the first menu level is set to false, all others to true;
-# this can be overridden in the pages frontmatter
 alwaysopen = false
-# Prefix URL to edit current page. Will display an "Edit' button on top right hand corner of every page.
-# Useful to give opportunity to people to create merge request for your doc.
-# See the config.toml file from this documentation site to have an example.
 editURL = ''
-# Author of the site, will be used in meta information
-author.name = 'Barbara Post'
-# Disable Display of Author’s Email
 hideAuthorEmail = true
-# Adjust the Timestamp Format
 dateFormat = ':date_full'
-# Shows a checkmark for visited pages on the menu
 showVisitedLinks = true
-# Disable search function. It will hide search bar
-search.disable = false
-# Disable search in hidden pages, otherwise they will be shown in search box
 disableSearchHiddenPages = false
-# Disables hidden pages from showing up in the sitemap and on Google (et all), otherwise they may be indexed by search engines
 disableSeoHiddenPages = false
-# Disables hidden pages from showing up on the tags page although the tag term will be displayed even if all pages are hidden
 disableTagHiddenPages = false
-# Javascript and CSS cache are automatically busted when new version of site is generated.
-# Set this to true to disable this behavior (some proxies don't handle well this optimization)
 disableAssetsBusting = false
-# Set this to true if you want to disable generation for generator version meta tags of hugo and the theme;
-# don't forget to also set Hugo's disableHugoGeneratorInject=true, otherwise it will generate a meta tag into your home page
 disableGeneratorVersion = false
-# Set this to true to disable copy-to-clipboard button for inline code.
 disableInlineCopyToClipBoard = true
-# A title for shortcuts in menu is set by default. Set this to true to disable it.
 disableShortcutsTitle = false
-# If set to false, a Home button will appear below the search bar on the menu.
-# It is redirecting to the landing page of the current language if specified. (Default is "/")
 disableLandingPageButton = true
-# When using mulitlingual website, disable the switch language button.
 disableLanguageSwitchingButton = false
-# Hide breadcrumbs in the header and only show the current page title
 disableBreadcrumb = false
 disableRootBreadcrumb = true
-# If set to true, hide table of contents menu in the header of all pages
 disableToc = false
-# If set to true, load the Mermaid module on every page regardless if a Mermaid shortcode or Mermaid codefence is present
-mermaid.force = false
-# If set to true, load the OpenAPI module on every page regardless if a Swagger shortcode is present
-openapi.force = false
-# Hide Next and Previous page buttons normally displayed full height beside content
 disableNextPrev = false
-# Order sections in menu by "weight" or "title". Default to "weight";
-# this can be overridden in the pages frontmatter
 ordersectionsby = 'weight'
-# Change the title separator. Default to "::".
 titleSeparator = '-'
-# If set to true, the menu in the sidebar will be displayed in a collapsible tree view. Although the functionality works with old browsers (IE11), the display of the expander icons is limited to modern browsers
 collapsibleMenu = false
-# If a single page can contain content in multiple languages, add those here
-additionalContentLanguage = [ 'en' ]
-# If set to true, no index.html will be appended to prettyURLs; this will cause pages not
-# to be servable from the file system
+additionalContentLanguage = ['en']
 disableExplicitIndexURLs = false
 
 forceDefaultThemeVariant = true
-# themeVariantAuto = [ 'relearn-custom-light', 'relearn-dark' ]
-#  If minify=true, further theme assets will be minified during build. If no value is set, the theme will avoid minification if you have started with hugo server and otherwise will minify.
+# themeVariantAuto = ['relearn-custom-light', 'relearn-dark']
 minify = true
-# sets the layout if logo and tiltle is present, inlineontent makes the svg colorable with css
 logo = { src = '/images/logo.svg?inlinecontent', layout = 'sidebar-row' }
 
-# Change default color scheme with a variant one. Eg. can be "auto", "red", "blue", "green" or an array like [ "blue", "green" ].
-# themeVariant = [ "auto", "relearn-bright", "relearn-light", "relearn-dark", "learn", "neon", "blue", "green", "red" ]
+# themeVariant = ['auto', 'relearn-bright', 'relearn-light', 'relearn-dark', 'learn', 'neon', 'blue', 'green', 'red']
 
-# For external links you can define how they are opened in your browser; this setting will only be applied to the content area but not the shortcut menu
+[params.author]
+name = 'Barbara Post'
+
+[params.search]
+disable = false
+
+[params.mermaid]
+force = false
+
+[params.openapi]
+force = false
+
 [params.link]
-  externalTarget = '_blank'
+externalTarget = '_blank'
 
 # Automatic variant by occasion
 [[params.themeVariant]]
-  identifier = 'my-occasion'
-  i18n = 'OverSeasons'
-  script = 'themeVariantByOccasion'
+identifier = 'my-occasion'
+i18n = 'OverSeasons'
+script = 'themeVariantByOccasion'
 
-  [params.themeVariant.params]
+[params.themeVariant.params]
 
-    # Christmas season
-    [[params.themeVariant.params.themeVariantByOccasionMappings]]
-      occasion = ['11-16', '12-31']
-      variant = 'true-christmas'
+# Christmas season
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+occasion = ['11-16', '12-26']
+variant = 'true-christmas'
 
-    # Easter
-    [[params.themeVariant.params.themeVariantByOccasionMappings]]
-      occasion = 'easter'
-      variant = 'poesie-easter'
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+occasion = ['12-27', '12-31']
+variant = 'poesie-christmas'
 
-    # Spring
-    [[params.themeVariant.params.themeVariantByOccasionMappings]]
-      occasion = ['03-01', '03-31']
-      variant = 'poesie-spring'
+# Easter
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+occasion = 'easter'
+variant = 'poesie-easter'
 
-    # Midsummer
-    [[params.themeVariant.params.themeVariantByOccasionMappings]]
-      occasion = '06-21'
-      variant = 'poesie-midsummer'
+# Spring
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+occasion = ['03-01', '03-31']
+variant = 'poesie-spring'
 
-    # Summer
-    [[params.themeVariant.params.themeVariantByOccasionMappings]]
-      occasion = ['07-01', '08-31']
-      variant = 'poesie-summer'
+# Midsummer
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+occasion = '06-21'
+variant = 'poesie-midsummer'
 
-    # Halloween
-    [[params.themeVariant.params.themeVariantByOccasionMappings]]
-      occasion = 'halloween'
-      variant = 'poesie-halloween'
+# Summer
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+occasion = ['07-01', '08-31']
+variant = 'poesie-summer'
 
-    # Autumn
-    [[params.themeVariant.params.themeVariantByOccasionMappings]]
-      occasion = ['09-01', '11-15']
-      variant = 'poesie-autumn'
-    
-    [[params.themeVariant.params.themeVariantByOccasionMappings]]
-      occasion = ['01-01', '02-28']
-      variant = 'poesie-winter'
+# Halloween
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+occasion = 'halloween'
+variant = 'poesie-halloween'
 
-    # Default
-    [[params.themeVariant.params.themeVariantByOccasionMappings]]
-      variant = 'relearn-auto'
+# Autumn
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+occasion = ['09-01', '11-15']
+variant = 'poesie-autumn'
+
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+occasion = ['01-01', '02-28']
+variant = 'poesie-winter'
+
+# Default
+[[params.themeVariant.params.themeVariantByOccasionMappings]]
+variant = 'relearn-auto'
 
 # Relearn
 [[params.themeVariant]]
-  name = 'Relearn'
-  type = 'divider'
+name = 'Relearn'
+type = 'divider'
 
 [[params.themeVariant]]
-  identifier = 'relearn-auto'
-  name = 'Relearn light/dark'
-  auto = ['relearn-custom-light', 'relearn-dark']
+identifier = 'relearn-auto'
+name = 'Relearn light/dark'
+auto = ['relearn-custom-light', 'relearn-dark']
 
 [[params.themeVariant]]
-  identifier = 'relearn-custom-light'
-  name = 'Relearn light'
+identifier = 'relearn-custom-light'
+name = 'Relearn light'
 
 [[params.themeVariant]]
-  identifier = 'relearn-dark'
-  name = 'Relearn dark'
+identifier = 'relearn-dark'
+name = 'Relearn dark'
 
 # Zen
 [[params.themeVariant]]
-  name = 'Zen'
-  type = 'divider'
+name = 'Zen'
+type = 'divider'
 
 [[params.themeVariant]]
-  identifier = 'zen-auto'
-  name = 'Zen light/dark'
-  auto = ['zen-custom-light', 'zen-dark']
+identifier = 'zen-auto'
+name = 'Zen light/dark'
+auto = ['zen-custom-light', 'zen-dark']
 
 [[params.themeVariant]]
-  identifier = 'zen-custom-light'
-  name = 'Zen light'
+identifier = 'zen-custom-light'
+name = 'Zen light'
 
 [[params.themeVariant]]
-  identifier = 'zen-dark'
-  name = 'Zen dark'
+identifier = 'zen-dark'
+name = 'Zen dark'
 
 # Neon
 [[params.themeVariant]]
-  name = 'Neon'
-  type = 'divider'
+name = 'Neon'
+type = 'divider'
 
 [[params.themeVariant]]
-  identifier = 'neon'
+identifier = 'neon'
 
 # Tome
 [[params.themeVariant]]
-  name = 'Tome'
-  type = 'divider'
+name = 'Tome'
+type = 'divider'
 
 [[params.themeVariant]]
-  identifier = 'tome-auto'
-  name = 'Tome light/dark'
-  auto = ['tome-light', 'tome-dark']
+identifier = 'tome-auto'
+name = 'Tome light/dark'
+auto = ['tome-light', 'tome-dark']
 
 [[params.themeVariant]]
-  identifier = 'tome-light'
-  name = 'Tome light'
+identifier = 'tome-light'
+name = 'Tome light'
 
 [[params.themeVariant]]
-  identifier = 'tome-dark'
-  name = 'Tome dark'
+identifier = 'tome-dark'
+name = 'Tome dark'
 
 # Poesie
 [[params.themeVariant]]
-  i18n = 'OverSeasons'
-  type = 'divider'
+i18n = 'OverSeasons'
+type = 'divider'
 
 [[params.themeVariant]]
-  identifier = 'poesie-spring'
-  i18n = 'Spring'
+identifier = 'poesie-spring'
+i18n = 'Spring'
 
 [[params.themeVariant]]
-  identifier = 'poesie-easter'
-  i18n = 'Easter'
+identifier = 'poesie-easter'
+i18n = 'Easter'
 
 [[params.themeVariant]]
-  identifier = 'poesie-midsummer'
-  i18n = 'Midsummer'
+identifier = 'poesie-midsummer'
+i18n = 'Midsummer'
 
 [[params.themeVariant]]
-  identifier = 'poesie-summer'
-  i18n = 'Summer'
+identifier = 'poesie-summer'
+i18n = 'Summer'
 
 [[params.themeVariant]]
-  identifier = 'poesie-autumn'
-  i18n = 'Autumn'
+identifier = 'poesie-autumn'
+i18n = 'Autumn'
 
 [[params.themeVariant]]
-  identifier = 'poesie-halloween'
-  name = 'Halloween'
+identifier = 'poesie-halloween'
+name = 'Halloween'
 
 [[params.themeVariant]]
-  identifier = 'poesie-winter'
-  i18n = 'Winter'
+identifier = 'poesie-winter'
+i18n = 'Winter'
 
 [[params.themeVariant]]
-  identifier = 'poesie-christmas'
-  i18n = 'Christmas'
+identifier = 'poesie-christmas'
+i18n = 'Christmas'
 
 [[params.themeVariant]]
-  identifier = 'true-christmas'
-  i18n = 'WarmChristmas'
+identifier = 'true-christmas'
+i18n = 'WarmChristmas'
 
-[params.relearn.dependencies]
-  [params.relearn.dependencies.chartjs]
-    name = 'Chartjs'
+[params.relearn.dependencies.chartjs]
+name = 'Chartjs'
 
 [params.imageEffects]
-  border = false
-  lightbox = false
-  shadow = true
+border = false
+lightbox = false
+shadow = true
 
 [outputs]
-  home = ['html']
-  page = ['html']
-  section = ['html']
-  taxonomy = ['html']
-  term = ['html']
+home = ['html']
+page = ['html']
+section = ['html']
+taxonomy = ['html']
+term = ['html']
 
-[Languages]
-    [Languages.en]
-        label = 'English'
-        locale = 'en-US'
-        contentDir = 'content/en'
-        title = 'Poesieland'
-        weight = 2
-        [languages.en.params]
-            landingPageName = "<i class='fas fa-home'></i> Home"
+[languages]
 
-        [[Languages.en.menu.shortcuts]]
-            name = '<i class="fas fa-fw fa-layer-group"></i> Categories'
-            url = '/categories'
-            weight = 50
-        [[Languages.en.menu.shortcuts]]
-            name = '<i class="fas fa-fw fa-search"></i> Freetext search'
-            url = '/search/index.html'
-            weight = 60
-        [[Languages.en.menu.shortcuts]]
-            name = '<i class="fas fa-fw fa-bullhorn"></i> Credits'
-            url = '/more/credits'
-            weight = 70
-        [[Languages.en.menu.shortcuts]]
-            name = '<i class="fa-brands fa-facebook"></i> Follow me on Facebook'
-            url = 'https://www.facebook.com/profile.php?id=61584635947640'
-            weight = 75
-        [[Languages.en.menu.shortcuts]]
-            name = '<i class="fa-brands fa-github"></i> Github'
-            url = 'https://github.com/postb99'
-            weight = 80
-        [[Languages.en.menu.shortcuts]]
-            name = '<i class="fa-brands fa-linkedin"></i> LinkedIn'
-            url = 'https://www.linkedin.com/in/barbara-post-1b323714'
-            weight = 90
+[languages.en]
+label = 'English'
+locale = 'en-US'
+contentDir = 'content/en'
+title = 'Poesieland'
+weight = 2
 
-    [Languages.fr]
-        label = 'Français'
-        locale = 'fr-FR'
-        contentDir = 'content/fr'
-        title = 'Poésieland'
-        weight = 1
-        [languages.fr.params]
-            landingPageName = '<i class="fas fa-home"></i> Accueil'
+[languages.en.params]
+landingPageName = "<i class='fas fa-home'></i> Home"
 
-        [[Languages.fr.menu.shortcuts]]
-            name = '<i class="fas fa-fw fa-tags"></i> Mots-clés'
-            url = '/tags'
-            weight = 40
-        [[Languages.fr.menu.shortcuts]]
-            name = '<i class="fas fa-fw fa-layer-group"></i> Catégories'
-            url = '/categories'
-            weight = 50
-        [[Languages.fr.menu.shortcuts]]
-            name = '<i class="fas fa-fw fa-search"></i> Recherche libre'
-            url = '/search/index.html'
-            weight = 60
-        [[Languages.fr.menu.shortcuts]]
-            name = '<i class="fa fas fa-feather-pointed"></i> Mes poèmes anglophones'
-            url = '../en/'
-            weight = 70
-        [[Languages.fr.menu.shortcuts]]
-            name = '<i class="fas fa-fw fa-bullhorn"></i> Crédits'
-            url = '/more/credits'
-            weight = 80
-        [[Languages.fr.menu.shortcuts]]
-            name = '<i class="fa-brands fa-facebook"></i> Me suivre sur Facebook'
-            url = 'https://www.facebook.com/profile.php?id=61584635947640'
-            weight = 85
-        [[Languages.fr.menu.shortcuts]]
-            name = '<i class="fa-brands fa-github"></i> Github'
-            url = 'https://github.com/postb99'
-            weight = 90
-        [[Languages.fr.menu.shortcuts]]
-            name = '<i class="fa-brands fa-linkedin"></i> LinkedIn'
-            url = 'https://www.linkedin.com/in/barbara-post-1b323714'
-            weight = 100
+[[languages.en.menu.shortcuts]]
+name = '<i class="fas fa-fw fa-layer-group"></i> Categories'
+url = '/categories'
+weight = 50
 
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.renderer]
-      unsafe = true
-    [markup.goldmark.parser]
-      [markup.goldmark.parser.attribute]
-      block=true
+[[languages.en.menu.shortcuts]]
+name = '<i class="fas fa-fw fa-search"></i> Freetext search'
+url = '/search/index.html'
+weight = 60
 
-      [taxonomies]
-        category = 'categories'
-        tag = 'tags'
-        location = 'locations'
-        symbolicDay = 'symbolicDays'
-        picture = 'pictures'
+[[languages.en.menu.shortcuts]]
+name = '<i class="fas fa-fw fa-bullhorn"></i> Credits'
+url = '/more/credits'
+weight = 70
+
+[[languages.en.menu.shortcuts]]
+name = '<i class="fa-brands fa-facebook"></i> Follow me on Facebook'
+url = 'https://www.facebook.com/profile.php?id=61584635947640'
+weight = 75
+
+[[languages.en.menu.shortcuts]]
+name = '<i class="fa-brands fa-github"></i> Github'
+url = 'https://github.com/postb99'
+weight = 80
+
+[[languages.en.menu.shortcuts]]
+name = '<i class="fa-brands fa-linkedin"></i> LinkedIn'
+url = 'https://www.linkedin.com/in/barbara-post-1b323714'
+weight = 90
+
+[languages.fr]
+label = 'Français'
+locale = 'fr-FR'
+contentDir = 'content/fr'
+title = 'Poésieland'
+weight = 1
+
+[languages.fr.params]
+landingPageName = '<i class="fas fa-home"></i> Accueil'
+
+[[languages.fr.menu.shortcuts]]
+name = '<i class="fas fa-fw fa-tags"></i> Mots-clés'
+url = '/tags'
+weight = 40
+
+[[languages.fr.menu.shortcuts]]
+name = '<i class="fas fa-fw fa-layer-group"></i> Catégories'
+url = '/categories'
+weight = 50
+
+[[languages.fr.menu.shortcuts]]
+name = '<i class="fas fa-fw fa-search"></i> Recherche libre'
+url = '/search/index.html'
+weight = 60
+
+[[languages.fr.menu.shortcuts]]
+name = '<i class="fa fas fa-feather-pointed"></i> Mes poèmes anglophones'
+url = '../en/'
+weight = 70
+
+[[languages.fr.menu.shortcuts]]
+name = '<i class="fas fa-fw fa-bullhorn"></i> Crédits'
+url = '/more/credits'
+weight = 80
+
+[[languages.fr.menu.shortcuts]]
+name = '<i class="fa-brands fa-facebook"></i> Me suivre sur Facebook'
+url = 'https://www.facebook.com/profile.php?id=61584635947640'
+weight = 85
+
+[[languages.fr.menu.shortcuts]]
+name = '<i class="fa-brands fa-github"></i> Github'
+url = 'https://github.com/postb99'
+weight = 90
+
+[[languages.fr.menu.shortcuts]]
+name = '<i class="fa-brands fa-linkedin"></i> LinkedIn'
+url = 'https://www.linkedin.com/in/barbara-post-1b323714'
+weight = 100
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.goldmark.parser.attribute]
+block = true
+
+[taxonomies]
+category = 'categories'
+tag = 'tags'
+location = 'locations'
+symbolicDay = 'symbolicDays'
+picture = 'pictures'
