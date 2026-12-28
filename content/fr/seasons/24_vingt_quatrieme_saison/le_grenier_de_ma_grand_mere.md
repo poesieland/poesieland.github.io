@@ -7,7 +7,7 @@ categories = [ "Enfance et adolescence" ]
 tags = [ "philosophie", "famille", "2025", "octosyllabe" ]
 verseLength = 8
 locations = [ "Lorraine" ]
-pictures = [ "2005" ]
+pictures = [ "Château de Ham-sous-Varsberg, 2005" ]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
 

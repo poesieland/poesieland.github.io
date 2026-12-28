@@ -16,7 +16,7 @@ import { addPieChart } from '../add-chart.js'
     { label: 'Portraits', value: 6, color: 'rgba(146, 95, 195, 1)' },
     { label: 'Temps', value: 7, color: 'rgba(128, 80, 178, 1)' },
     { label: 'Condition humaine', value: 13, color: 'rgba(110, 66, 158, 1)' },
-    { label: 'Apprentissage', value: 13, color: 'rgba(113, 59, 145, 1)' },
+    { label: 'Apprentissage', value: 15, color: 'rgba(113, 59, 145, 1)' },
     { label: 'Révolte', value: 5, color: 'rgba(116, 54, 111, 1)' },
     { label: 'Angoisse', value: 11, color: 'rgba(41, 35, 79, 1)' },
     { label: 'Neige', value: 6, color: 'rgba(195, 223, 243, 1)' },

@@ -60,18 +60,16 @@ Certaines fois une mini-nouvelle.
 *à la deuxième saison*
 - [La maison de famille](../seasons/18_dix_huitieme_saison/la_maison_de_famille)  
 *à la dix-huitième saison* 
-- [Le mot manquant](../seasons/18_dix_huitieme_saison/le_mot_manquant)  
-*à la dix-huitième saison* 
 - [La mariée rose](../seasons/21_vingt_et_unieme_saison/la_mariee_rose)  
 *à la vingt-et-unième saison*
 - [Nous](../seasons/31_trente_et_unieme_saison/nous)  
-*à la trente-et-unième saison*
-- [Les mots chassés](../seasons/31_trente_et_unieme_saison/les_mots_chasses)  
 *à la trente-et-unième saison*
 - [Automne musicien](../seasons/36_trente_sixieme_saison/automne_musicien)  
 *à la trente-sixième saison*
 - [Six ans](../seasons/37_trente_septieme_saison/six_ans)  
 *à la trente-septième saison*
+
+Ou bien c'est le mini-thème [les mots](../tags/les-mots/), plusieurs fois.
 
 ## Et même huit
 
@@ -80,12 +78,7 @@ La métrique variable est tentatrice...
 - [Rêve de l'arbre d'hiver](../seasons/31_trente_et_unieme_saison/reve_de_l_arbre_d_hiver)  
 *à la trente-et-unième saison*  
 
-Ou bien c'est le mini-thème [les mots](../tags/les-mots/)...
-
-- [Les mots puits](../seasons/33_trente_troisieme_saison/les_mots_puits)  
-*à la trente-troisième saison*
-- [Les mots poussière](../seasons/37_trente_septieme_saison/les_mots_poussiere)  
-*à la trente-septième saison* 
+Ou bien c'est encore le mini-thème [les mots](../tags/les-mots/), plusieurs fois.
 
 ## Données croisées : métrique, longueur du poème
 
