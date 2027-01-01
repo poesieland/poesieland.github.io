@@ -1,6 +1,6 @@
 +++
 title = "Reprises simples"
-description = "Une seule reprise pour le moment"
+description = "Une seule reprise... pour le moment"
 +++
 
 **A la dix-neuvième saison**

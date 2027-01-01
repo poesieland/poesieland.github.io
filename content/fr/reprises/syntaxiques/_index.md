@@ -2,9 +2,9 @@
 title = "Reprises syntaxiques"
 description = "Des mini-thèmes particuliers"
 +++
-Quand un petit groupe de mots inspire toujours dans un élan créatif de micro-thème, puis mini-thème...
+Quand un petit groupe de mots inspire dans un élan créatif pour devenir un mini-thème...
 
-- [Les mots](../../tags/les-mots/)
+- [Les mots](../../tags/les-mots/)  
 
   *Depuis la sixième saison*
 - [Les petits vieux](../../tags/les-petits-vieux/)
