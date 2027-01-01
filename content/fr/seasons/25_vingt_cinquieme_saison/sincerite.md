@@ -9,34 +9,20 @@ poemType = "sonnet"
 verseLength = 2
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Ecoute  
+Ton coeur  
+Vainqueur  
+Sans doute !  
 
-Ecoute
+Déboute  
+Moqueur  
+Le choeur  
+Sans route !  
 
-Ton coeur
+Entends  
+Le temps  
+De l'âme,  
 
-Vainqueur
-
-Sans doute !
-
- \
-Déboute
-
-Moqueur
-
-Le choeur
-
-Sans route !
-
- \
-Entends
-
-Le temps
-
-De l'âme,
-
- \
-Accords
-
-De flamme
-
-Au corps.
+Accords  
+De flamme  
+Au corps.  

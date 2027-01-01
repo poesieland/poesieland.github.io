@@ -20,19 +20,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Echo du vent d'avant
+Echo du vent d'avant  
+Qui brise emprise grise,  
+Echo savant devant  
+L'écot de crise éprise ;  
 
-Qui brise emprise grise,
-
-Echo savant devant
-
-L'écot de crise éprise ;
-
- \
-Echo railleur meilleur,
-
-Au pire je soupire,
-
-Echo d'ailleurs veilleur,
-
-Ecot d'empire inspire...
+Echo railleur meilleur,  
+Au pire je soupire,  
+Echo d'ailleurs veilleur,  
+Ecot d'empire inspire...  

@@ -10,38 +10,22 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Mois de mai fugitif"
 wordcloud = "Mois mai fugitif"
 +++
+En sa candeur native :  
+Printemps évanoui,  
+Volent vers l'autre rive  
+Les oiseaux, sans un bruit.  
 
-En sa candeur native :
+Puis comme tout s'éloigne  
+L'été s'installe et meurt,  
+L'immobile me gagne,  
+Ecrasant de pâleur.  
 
-Printemps évanoui,
+Ô ma saison trop courte,  
+Mon souvenir à vif  
+Reprend sa longue route,  
+Mois de mai fugitif...  
 
-Volent vers l'autre rive
-
-Les oiseaux, sans un bruit.
-
- \
-Puis comme tout s'éloigne
-
-L'été s'installe et meurt,
-
-L'immobile me gagne,
-
-Ecrasant de pâleur.
-
- \
-Ô ma saison trop courte,
-
-Mon souvenir à vif
-
-Reprend sa longue route,
-
-Mois de mai fugitif...
-
- \
-Vibratos dans le beige,
-
-Un visage soudain :
-
-Je t'aimais, t'aimerai-je
-
-A l'automne lointain ?
+Vibratos dans le beige,  
+Un visage soudain :  
+Je t'aimais, t'aimerai-je  
+A l'automne lointain ?  

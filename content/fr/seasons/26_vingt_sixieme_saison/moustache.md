@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-A cette époque était acquis
+A cette époque était acquis  
+Qu'homme bien né porte moustache,  
+Tel un brave prend le maquis  
+A cette parure on s'attache.  
 
-Qu'homme bien né porte moustache,
+Toujours souriant, si propret  
+Mon père beau comme une idole,  
+Au poil tout sage, il était prêt  
+A discourir en farandole.  
 
-Tel un brave prend le maquis
-
-A cette parure on s'attache.
-
- \
-Toujours souriant, si propret
-
-Mon père beau comme une idole,
-
-Au poil tout sage, il était prêt
-
-A discourir en farandole.
-
- \
-Près de la gare les catins
-
-Lancent : moustache, je t'embrasse !
-
-Galant dans les petits matins
-
-Il saluait dames de passe.
+Près de la gare les catins  
+Lancent : moustache, je t'embrasse !  
+Galant dans les petits matins  
+Il saluait dames de passe.  

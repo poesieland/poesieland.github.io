@@ -20,25 +20,18 @@ acrostiche: Mon coeur
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Mon coeur est libre de t'aimer
+Mon coeur est libre de t'aimer  
+Ou de chanter quand jouvencelle  
+Noceuse chanson d'un acmé  
+Conduit le souffle à la nacelle  
 
-Ou de chanter quand jouvencelle
-
-Noceuse chanson d'un acmé
-
-Conduit le souffle à la nacelle
-
- \
-Où s'envole le ciel câlin,
-
-Et l'air nouveau guide le charme,
-
-Un rire... Entends-tu cristallin
-
-Rêve d'amour venu sans arme.
+Où s'envole le ciel câlin,  
+Et l'air nouveau guide le charme,  
+Un rire... Entends-tu cristallin  
+Rêve d'amour venu sans arme.  
 
 {{% callout style="primary" %}}
-{{% include "../../includes/mon_coeur_est_libre" hidefirstheading %}}
+'{{% include "../../includes/mon_coeur_est_libre" hidefirstheading %}}'.
 
 Acrostiche : Mon coeur.
 {{% /callout %}}

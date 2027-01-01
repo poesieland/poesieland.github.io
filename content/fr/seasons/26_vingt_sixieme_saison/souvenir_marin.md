@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-A la mer
+A la mer  
+Une obole,  
+L'amour cher  
+Sans parole.  
 
-Une obole,
+Beau ni laid  
+D'un mouillage,  
+Là, galet,  
+Coquillage.  
 
-L'amour cher
-
-Sans parole.
-
- \
-Beau ni laid
-
-D'un mouillage,
-
-Là, galet,
-
-Coquillage.
-
- \
-Au zéphyr
-
-La marée
-
-D'un soupir
-
-Chamarrée.
+Au zéphyr  
+La marée  
+D'un soupir  
+Chamarrée.  

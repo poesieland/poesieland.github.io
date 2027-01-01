@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'arbre encore somnole
+L'arbre encore somnole  
+Puis comme un lévrier  
+Le printemps, ma parole,  
+Demain c'est février !  
 
-Puis comme un lévrier
+Attends, si tu bourgeonnes  
+Il reste un peu d'hiver,  
+Les frimas ne pardonnent  
+Trop tôt au tendre vert !  
 
-Le printemps, ma parole,
-
-Demain c'est février !
-
- \
-Attends, si tu bourgeonnes
-
-Il reste un peu d'hiver,
-
-Les frimas ne pardonnent
-
-Trop tôt au tendre vert !
-
- \
-Blottis comme des anges
-
-Les frissons d'un jour beau ;
-
-Nicheront les mésanges,
-
-Printemps met le turbo.
+Blottis comme des anges  
+Les frissons d'un jour beau ;  
+Nicheront les mésanges,  
+Printemps met le turbo.  

@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Premier oiseau s'envole
+Premier oiseau s'envole  
+Au jour incandescent,  
+Voici l'aube : parole  
+Tout doucement descend.  
 
-Au jour incandescent,
+Rumeur chasse murmures,  
+Le jour pousse la nuit,  
+Des ombres les sculptures  
+Se brisent, pâle ennui.  
 
-Voici l'aube : parole
-
-Tout doucement descend.
-
- \
-Rumeur chasse murmures,
-
-Le jour pousse la nuit,
-
-Des ombres les sculptures
-
-Se brisent, pâle ennui.
-
- \
-Premier oiseau révèle
-
-Immense l'oublié
-
-Ciel, l'aube nouvelle
-
-A mis son tablier.
+Premier oiseau révèle  
+Immense l'oublié  
+Ciel, l'aube nouvelle  
+A mis son tablier.  

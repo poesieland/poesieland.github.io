@@ -24,8 +24,6 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Bruit, brûlant tarmac
-
-Et moutonneuse cohue ;
-
-Drapeau d'un sumac.
+Bruit, brûlant tarmac  
+Et moutonneuse cohue ;  
+Drapeau d'un sumac.  

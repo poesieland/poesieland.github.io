@@ -20,26 +20,16 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Un an de plus"
 wordcloud = "mai an plus"
 +++
-
-Une fleur cueillie au jardin
-
-Nouvelle, embaume, baladin
-
-Annoncé, le jour qui vit naître
-
-Neuve émotion, l'air champêtre.
-
-Doucement en ce mois ravi
-
-Encor fragile, saison dit
-
-Pour toi le bonheur redécouvre
-
-L'âme bercée : un cœur s'entrouvre
-
-Unit le pétale au présent
-
-Sincère joie, un jour plaisant !
+Une fleur cueillie au jardin  
+Nouvelle, embaume, baladin  
+Annoncé, le jour qui vit naître  
+Neuve émotion, l'air champêtre.  
+Doucement en ce mois ravi  
+Encor fragile, saison dit  
+Pour toi le bonheur redécouvre  
+L'âme bercée : un cœur s'entrouvre  
+Unit le pétale au présent  
+Sincère joie, un jour plaisant !  
 
 {{% callout style="primary" %}}
 Acrostiche : Un an de plus.

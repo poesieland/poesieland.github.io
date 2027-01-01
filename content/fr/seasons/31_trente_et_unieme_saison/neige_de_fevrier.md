@@ -24,37 +24,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il se pourrait qu'il pleuve
+Il se pourrait qu'il pleuve  
+D'abord en petits grains  
+Mais je n'ai pas la preuve  
+Que ces si doux refrains  
 
-D'abord en petits grains
+Se transforment, arpège  
+En dix mille flocons !  
+Voici soudain qu'il neige,  
+Enserrant de cocons,  
 
-Mais je n'ai pas la preuve
+Bourrasques envolées,  
+Les oiseaux tout surpris.  
+En folles giboulées  
+Le bonheur est compris.  
 
-Que ces si doux refrains
-
- \
-Se transforment, arpège
-
-En dix mille flocons !
-
-Voici soudain qu'il neige,
-
-Enserrant de cocons,
-
- \
-Bourrasques envolées,
-
-Les oiseaux tout surpris.
-
-En folles giboulées
-
-Le bonheur est compris.
-
- \
-Pluie ou neige, qu'importe ?
-
-C'est si beau ! S'écrier
-
-Lorsque frappe à la porte
-
-Neige de février.
+Pluie ou neige, qu'importe ?  
+C'est si beau ! S'écrier  
+Lorsque frappe à la porte  
+Neige de février.  

@@ -24,37 +24,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-De bout en bout le monde brûle,
+De bout en bout le monde brûle,  
+L'homme du feu reste debout,  
+L'homme du feu reste incrédule,  
+Le monde brûle jusqu'au bout.  
 
-L'homme du feu reste debout,
+De bout en bout tout carbonise,  
+L'homme du feu reste pantois,  
+Et jusqu'au bout tout agonise,  
+Plus de refuges, plus de toits.  
 
-L'homme du feu reste incrédule,
+De bout en bout tout devient âcre,  
+Devant les feux, à coeur ouvert,  
+Ils pleurent, car voici le sacre  
+D'Armaggedon, plus rien n'est vert !  
 
-Le monde brûle jusqu'au bout.
-
- \
-De bout en bout tout carbonise,
-
-L'homme du feu reste pantois,
-
-Et jusqu'au bout tout agonise,
-
-Plus de refuges, plus de toits.
-
- \
-De bout en bout tout devient âcre,
-
-Devant les feux, à coeur ouvert,
-
-Ils pleurent, car voici le sacre
-
-D'Armaggedon, plus rien n'est vert !
-
- \
-De bout en bout ricane braise,
-
-Homme du feu, viens, tu repars !
-
-Le chaos désolé s'apaise
-
-Tout consumé de parts en parts.
+De bout en bout ricane braise,  
+Homme du feu, viens, tu repars !  
+Le chaos désolé s'apaise  
+Tout consumé de parts en parts.  

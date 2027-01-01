@@ -9,29 +9,17 @@ info = "Métrique variable : 2, 5"
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Maman,  
+Mon coeur s'illumine  
+Vraiment  
+De ta bonne mine,  
 
-Maman,
+Ici  
+Nous sommes complices  
+Et si  
+Nos paupières plissent  
 
-Mon coeur s'illumine
-
-Vraiment
-
-De ta bonne mine,
-
- \
-Ici
-
-Nous sommes complices
-
-Et si
-
-Nos paupières plissent
-
- \
-Rions
-
-En ce jour de fête,
-
-Lions
-
-Nos bonheurs en tête.
+Rions  
+En ce jour de fête,  
+Lions  
+Nos bonheurs en tête.  

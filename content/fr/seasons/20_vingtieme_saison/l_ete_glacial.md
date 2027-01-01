@@ -16,29 +16,17 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Est-ce un automne comme avant / Qui dans mon coeur se renouvelle ?"
 +++
+Est-ce un automne comme avant  
+Qui dans mon coeur se renouvelle ?  
+Il se lève bientôt le vent  
+Des souvenirs à tire d'aile.  
 
-Est-ce un automne comme avant
+Le matin frissonne, frisquet  
+En contrepoint de la ramure,  
+Lumineux ciel ! L'épais bosquet  
+Bruisse de vivace murmure  
 
-Qui dans mon coeur se renouvelle ?
-
-Il se lève bientôt le vent
-
-Des souvenirs à tire d'aile.
-
- \
-Le matin frissonne, frisquet
-
-En contrepoint de la ramure,
-
-Lumineux ciel ! L'épais bosquet
-
-Bruisse de vivace murmure
-
- \
-Qui se lamente et qui transit :
-
-Si même pas parcheminée
-
-Belle saison tremble et rancit
-
-Je rallume ma cheminée !
+Qui se lamente et qui transit :  
+Si même pas parcheminée  
+Belle saison tremble et rancit  
+Je rallume ma cheminée !  

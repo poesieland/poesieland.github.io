@@ -13,42 +13,22 @@ Reprise du premier vers d'un [poème de la même saison](../23_vingt_troisieme_s
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Tombe la neige en un silence  
+Ouaté,  
+Le grand sapin doucement flanche,  
+Doigté  
 
-Tombe la neige en un silence
+De la parure, une caresse  
+Ourlant  
+Le paysage, un air s'y presse  
+Pour lent  
 
-Ouaté,
+Redéfinir hiver sincère  
+Présent.  
+Tombe la neige, oh qu'elle enserre  
+Pesant  
 
-Le grand sapin doucement flanche,
-
-Doigté
-
- \
-De la parure, une caresse
-
-Ourlant
-
-Le paysage, un air s'y presse
-
-Pour lent
-
- \
-Redéfinir hiver sincère
-
-Présent.
-
-Tombe la neige, oh qu'elle enserre
-
-Pesant
-
- \
-Le poids du temps sur le vieux monde
-
-Priant,
-
-Tombe la neige autour en ronde,
-
-Riant !
-
-{{% callout style="primary" %}}
-Reprise du premier vers d'un [poème de la même saison](../23_vingt_troisieme_saison/chant_de_la_neige).
-{{% /callout %}}
+Le poids du temps sur le vieux monde  
+Priant,  
+Tombe la neige autour en ronde,  
+Riant !  

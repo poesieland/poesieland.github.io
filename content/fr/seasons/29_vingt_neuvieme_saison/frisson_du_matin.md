@@ -9,29 +9,17 @@ info = "Métrique variable : 5, 2."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le soleil se lève,  
+Discret,  
+Et c'est comme un rêve  
+Secret.  
 
-Le soleil se lève,
+Osé, tant de rose,  
+Douceur,  
+Sublime une pose,  
+Passeur.  
 
-Discret,
-
-Et c'est comme un rêve
-
-Secret.
-
- \
-Osé, tant de rose,
-
-Douceur,
-
-Sublime une pose,
-
-Passeur.
-
- \
-L'aube qui pardonne,
-
-Matin,
-
-D'un envoi frissonne,
-
-Destin.
+L'aube qui pardonne,  
+Matin,  
+D'un envoi frissonne,  
+Destin.  

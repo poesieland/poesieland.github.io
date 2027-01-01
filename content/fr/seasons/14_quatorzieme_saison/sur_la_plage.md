@@ -10,26 +10,16 @@ acrostiche = "Sur la plage"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Sur cette plage nos deux rires
-
-Unissent d'éclat qui s'attirent
-
-Reines, deux paumes, doucement
-
-Liées à notre cœur amant.
-
-Au-delà de tout espérable
-
-Partager quelques pas, le sable
-
-Lisse le temps, ciel bien-aimé ;
-
-Ailleurs se bercera l'acmé,
-
-Grisé du vent vif sur la grève,
-
-Etreinte avant de partir, brève.
+Sur cette plage nos deux rires  
+Unissent d'éclat qui s'attirent  
+Reines, deux paumes, doucement  
+Liées à notre cœur amant.  
+Au-delà de tout espérable  
+Partager quelques pas, le sable  
+Lisse le temps, ciel bien-aimé ;  
+Ailleurs se bercera l'acmé,  
+Grisé du vent vif sur la grève,  
+Etreinte avant de partir, brève.  
 
 {{% callout style="primary" %}}
 D'après un rêve.

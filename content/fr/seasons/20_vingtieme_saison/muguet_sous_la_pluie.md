@@ -11,29 +11,17 @@ description = "Les avrils et les mais / Beaux comme jeunes pâtres"
 wordcloud = "avrils mais beaux jeunes pâtres"
 symbolicDays = [ "1er mai : Fête du Travail" ]
 +++
+Il pleut sur mon muguet,  
+Dans le jardin babille  
+Un petit brin tout gai,  
+Une perle l'habille !  
 
-Il pleut sur mon muguet,
+Souvenirs que j'aimais  
+Batifolent, folâtres,  
+Les avrils et les mais  
+Beaux comme jeunes pâtres !  
 
-Dans le jardin babille
-
-Un petit brin tout gai,
-
-Une perle l'habille !
-
- \
-Souvenirs que j'aimais
-
-Batifolent, folâtres,
-
-Les avrils et les mais
-
-Beaux comme jeunes pâtres !
-
- \
-Il pleut sur ton parfum
-
-Muguet cet an précoce,
-
-Enivrement sans fin
-
-Capiteux et véloce !
+Il pleut sur ton parfum  
+Muguet cet an précoce,  
+Enivrement sans fin  
+Capiteux et véloce !  

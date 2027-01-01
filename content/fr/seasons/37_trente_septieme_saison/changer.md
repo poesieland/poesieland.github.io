@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Sans état d'âme
+Sans état d'âme  
+Demain je pars,  
+J'éteins la flamme,  
+Restes épars.  
 
-Demain je pars,
+Revient l'angoisse,  
+Violent moment,  
+Pourquoi la poisse,  
+Partir, vraiment ?  
 
-J'éteins la flamme,
+Demain m'emporte,  
+Tant d'incertain  
+Et puis, qu'importe,  
+C'est opportun.  
 
-Restes épars.
-
- \
-Revient l'angoisse,
-
-Violent moment,
-
-Pourquoi la poisse,
-
-Partir, vraiment ?
-
- \
-Demain m'emporte,
-
-Tant d'incertain
-
-Et puis, qu'importe,
-
-C'est opportun.
-
- \
-Il me démange
-
-De retenter,
-
-Le monde change
-
-A s'inventer.
+Il me démange  
+De retenter,  
+Le monde change  
+A s'inventer.  

@@ -25,8 +25,6 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Cheveux gris et blancs ;
-
-Elle marche dans l'automne
-
-Aux quarante écus.
+Cheveux gris et blancs ;  
+Elle marche dans l'automne  
+Aux quarante écus.  

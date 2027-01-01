@@ -16,39 +16,22 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Lorraine" ]
 +++
+Tous les vieux arbres ont des fleurs  
+Pour chuchoter leur espérance,  
+Immuables douces couleurs,  
+Une fin ressemble à l'enfance.  
 
-Tous les vieux arbres ont des fleurs
+Tous les vieux arbres ont des fruits  
+Minuscules billes mais belles,  
+Guêpes et bourdons pour seuls bruits,  
+Et poires, pommes, mirabelles !  
 
-Pour chuchoter leur espérance,
+Chaque vieil arbre s'était cru  
+Immortel sur cette colline,  
+Il n'est plus, le bouilleur de cru,  
+Un souffle doux chante et s'incline.  
 
-Immuables douces couleurs,
-
-Une fin ressemble à l'enfance.
-
- \
-Tous les vieux arbres ont des fruits
-
-Minuscules billes mais belles,
-
-Guêpes et bourdons pour seuls bruits,
-
-Et poires, pommes, mirabelles !
-
- \
-Chaque vieil arbre s'était cru
-
-Immortel sur cette colline,
-
-Il n'est plus, le bouilleur de cru,
-
-Un souffle doux chante et s'incline.
-
- \
-Chez ma grand-mère un vieux verger
-
-Fleurit encore aux heures blondes
-
-Quand les moutons sans plus berger
-
-S'interpellent et se répondent.
-
+Chez ma grand-mère un vieux verger  
+Fleurit encore aux heures blondes  
+Quand les moutons sans plus berger  
+S'interpellent et se répondent.  

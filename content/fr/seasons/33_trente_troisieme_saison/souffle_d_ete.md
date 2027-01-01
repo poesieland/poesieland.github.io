@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dans un courant d'air
+Dans un courant d'air  
+Qui revient sans trêve  
+Je n'en ai pas l'air,  
+Doucement je rêve.  
 
-Qui revient sans trêve
+C'est l'été, puissant  
+Souffle, une caresse,  
+C'est l'été, jouissant  
+Du présent sans cesse.  
 
-Je n'en ai pas l'air,
+Faîte, au diapason,  
+Vibrant par nature,  
+Ouverte maison,  
+L'été me capture.  
 
-Doucement je rêve.
-
- \
-C'est l'été, puissant
-
-Souffle, une caresse,
-
-C'est l'été, jouissant
-
-Du présent sans cesse.
-
- \
-Faîte, au diapason,
-
-Vibrant par nature,
-
-Ouverte maison,
-
-L'été me capture.
-
- \
-C'est l'été, joyeux,
-
-C'est l'été, volage,
-
-Souffle, camaïeux,
-
-Pas besoin de plage.
+C'est l'été, joyeux,  
+C'est l'été, volage,  
+Souffle, camaïeux,  
+Pas besoin de plage.  

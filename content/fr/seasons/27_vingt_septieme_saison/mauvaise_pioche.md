@@ -20,46 +20,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le monde est sourd
+Le monde est sourd  
+A l'invective  
+Des beaux discours  
+A la dérive.  
 
-A l'invective
+Tout de travers  
+Le monde brûle,  
+Prise à revers  
+La paix recule.  
 
-Des beaux discours
+Le monde est las,  
+Cherche une voie  
+Et les pieds plats  
+Tristesse envoie.  
 
-A la dérive.
+Le monde meurt  
+Dans la violence,  
+Partout clameur  
+S'élève et lance :  
 
- \
-Tout de travers
-
-Le monde brûle,
-
-Prise à revers
-
-La paix recule.
-
- \
-Le monde est las,
-
-Cherche une voie
-
-Et les pieds plats
-
-Tristesse envoie.
-
- \
-Le monde meurt
-
-Dans la violence,
-
-Partout clameur
-
-S'élève et lance :
-
- \
-Mais qu'espérer ?
-
-Le monde est moche
-
-A révérer
-
-Pantin fantoche !
+Mais qu'espérer ?  
+Le monde est moche  
+A révérer  
+Pantin fantoche !  

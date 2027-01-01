@@ -25,25 +25,16 @@ acrostiche: Nativité
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Nativité, l'espoir du monde
+Nativité, l'espoir du monde  
+Annonce un enfant qui revient,  
+Tressaillez de joie à la ronde !  
+Ineffable ce jour advient !  
 
-Annonce un enfant qui revient,
-
-Tressaillez de joie à la ronde !
-
-Ineffable ce jour advient !
-
- \
-Venez, suivez l'étoile, l'ange
-
-Incante au coeur le renouveau !
-
-Trouvez la paix, le monde change,
-
-Ecoutez message dévot !
+Venez, suivez l'étoile, l'ange  
+Incante au coeur le renouveau !  
+Trouvez la paix, le monde change,  
+Ecoutez message dévot !  
 
 {{% callout style="primary" %}}
 Acrostiche : Nativité.
-
-Reprise du premier vers d'un [poème de la cinquième saison](../5_cinquieme_saison/noel_est_amour).
 {{% /callout %}}

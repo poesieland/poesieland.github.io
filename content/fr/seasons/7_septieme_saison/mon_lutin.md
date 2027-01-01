@@ -9,22 +9,14 @@ acrostiche = "Mon lutin"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Mignon petit lutin
-
-Ouvre-moi ton butin :
-
-Nouvelle chansonnette
-
-Lancée en joie, en fête.
-
-Un cœur nouveau, vibrant,
-
-Troublé, grandi, me rend
-
-Ivre comme les feuilles :
-
-Nos rêves s'y recueillent.
+Mignon petit lutin  
+Ouvre-moi ton butin :  
+Nouvelle chansonnette  
+Lancée en joie, en fête.  
+Un cœur nouveau, vibrant,  
+Troublé, grandi, me rend  
+Ivre comme les feuilles :  
+Nos rêves s'y recueillent.  
 
 {{% callout style="primary" %}}
 Acrostiche : Mon lutin.

@@ -20,46 +20,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Elle était femme,
+Elle était femme,  
+Il était fort,  
+C'était son tort,  
+C'était son drame.  
 
-Il était fort,
+Coups pour casser,  
+Gifles qui volent  
+Puis ces paroles :  
+Viens m'embrasser !  
 
-C'était son tort,
+Sur le sentier  
+Elle était forte  
+Car prit la porte  
+D'un coeur entier.  
 
-C'était son drame.
+Elle était lasse  
+Mais conjugal  
+L'esprit du mal  
+N'a pas sa place !  
 
- \
-Coups pour casser,
-
-Gifles qui volent
-
-Puis ces paroles :
-
-Viens m'embrasser !
-
- \
-Sur le sentier
-
-Elle était forte
-
-Car prit la porte
-
-D'un coeur entier.
-
- \
-Elle était lasse
-
-Mais conjugal
-
-L'esprit du mal
-
-N'a pas sa place !
-
- \
-Elle rira,
-
-Oiseau rebelle,
-
-Elle était belle,
-
-Elle vivra !
+Elle rira,  
+Oiseau rebelle,  
+Elle était belle,  
+Elle vivra !  

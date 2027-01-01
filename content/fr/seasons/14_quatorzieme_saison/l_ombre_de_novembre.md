@@ -19,41 +19,25 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Novembre a mangé les couleurs"
 wordcloud = "Novembre mangé couleurs novembre ombres mêlables"
 +++
+Le ciel rosit le soir si pâle :  
+Novembre a mangé les couleurs  
+Où l'ombre plane sur la salle,  
+Où l'opéra s'achève en pleurs.  
 
-Le ciel rosit le soir si pâle :
+Me revoici marchant sans cesse  
+Victoire du temps sur l'ennui ;  
+Belle, la feuille me caresse  
+Et plus vite tombe la nuit.  
 
-Novembre a mangé les couleurs
+Rêveuse je n'ai plus de rêve  
+Murmures ancrés de douceur,  
+Eternelle, ma vie est brève ;  
+Béni l'automne comme sœur.  
 
-Où l'ombre plane sur la salle,
-
-Où l'opéra s'achève en pleurs.
-
- \
-Me revoici marchant sans cesse
-
-Victoire du temps sur l'ennui ;
-
-Belle, la feuille me caresse
-
-Et plus vite tombe la nuit.
-
- \
-Rêveuse je n'ai plus de rêve
-
-Murmures ancrés de douceur,
-
-Eternelle, ma vie est brève ;
-
-Béni l'automne comme sœur.
-
- \
-Dispersés, les éclats semblables
-
-Reforment un cœur inconnu ;
-
-Et novembre en ombres mêlables
-
-Esquisse à son écheveau nu.
+Dispersés, les éclats semblables  
+Reforment un cœur inconnu ;  
+Et novembre en ombres mêlables  
+Esquisse à son écheveau nu.  
 
 {{% callout style="primary" %}}
 Acrostiche croisé (lignes impaires puis paires) : L'ombre de / novembre.

@@ -9,41 +9,25 @@ acrostiche = "La fièvre de t'aimer"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La fièvre de t'aimer,  
+Ah ! Mon cœur qui s'ébrèche,  
+Folie et panne sèche :  
+Il n'ose la nommer.  
 
-La fièvre de t'aimer,
+Eveil d'amour, d'essence :  
+Violettes de tes seins,  
+Rires trop enfantins  
+En corsage garance.  
 
-Ah ! Mon cœur qui s'ébrèche,
+Des charmes oubliés  
+Explosent dans l'ivresse,  
+Tendre, douce caresse  
+Aux cœurs soudain liés.  
 
-Folie et panne sèche :
-
-Il n'ose la nommer.
-
- \
-Eveil d'amour, d'essence :
-
-Violettes de tes seins,
-
-Rires trop enfantins
-
-En corsage garance.
-
- \
-Des charmes oubliés
-
-Explosent dans l'ivresse,
-
-Tendre, douce caresse
-
-Aux cœurs soudain liés.
-
- \
-Illumine soirée :
-
-Merveilleux nouvel an !
-
-Et comme espoir l'élan
-
-Ravit l'âme moirée.
+Illumine soirée :  
+Merveilleux nouvel an !  
+Et comme espoir l'élan  
+Ravit l'âme moirée.  
 
 {{% callout style="primary" %}}
 Acrostiche : La fièvre de t'aimer.

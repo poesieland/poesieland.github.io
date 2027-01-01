@@ -23,23 +23,18 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le matin tranquille
+Le matin tranquille  
+D'un chuchotement  
+Quand la nuit tactile  
+Laisse firmament :  
 
-D'un chuchotement
-
-Quand la nuit tactile
-
-Laisse firmament :
-
- \
-La fraîcheur s'appose
-
-D'un souffle impoli,
-
-Plus rien ne s'oppose
-
-A sortir du lit.
+La fraîcheur s'appose  
+D'un souffle impoli,  
+Plus rien ne s'oppose  
+A sortir du lit.  
 
 {{% callout style="primary" %}}
 Avec la même sensation de douceur que dans [ce poème de la onzième saison](../11_onzieme_saison/le_midi_tranquille).
+
+{{% include "../../includes/la_nuit_faite_mer" hidefirstheading %}}.
 {{% /callout %}}

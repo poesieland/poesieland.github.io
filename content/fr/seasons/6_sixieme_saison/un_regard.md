@@ -18,23 +18,15 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Un soir de juin, je n'ai pas oublié"
 wordcloud = "soir juin oublié"
 +++
+Un soir de juin, je n'ai pas oublié :  
+Notre âme était saison resplendissante,  
+Rire ébauché comme une aube naissante  
+Et ce parfum de cœur déjà lié.  
 
-Un soir de juin, je n'ai pas oublié :
-
-Notre âme était saison resplendissante,
-
-Rire ébauché comme une aube naissante
-
-Et ce parfum de cœur déjà lié.
-
- \
-Grandi, profond, le souvenir s'élève
-
-A découvert : la prochaine amitié
-
-Reprend son vol en son espoir entier,
-
-Donne ses mains et le sens de ce rêve.
+Grandi, profond, le souvenir s'élève  
+A découvert : la prochaine amitié  
+Reprend son vol en son espoir entier,  
+Donne ses mains et le sens de ce rêve.  
 
 {{% callout style="primary" %}}
 Acrostiche : Un regard.

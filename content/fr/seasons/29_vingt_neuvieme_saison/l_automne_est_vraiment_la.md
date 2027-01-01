@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Virevolte
+Virevolte  
+Joliment  
+Désinvolte ;  
+Joli, ment  
 
-Joliment
+Doux, l'automne :  
+Frappe au coeur,  
+D'où l'eau tonne ?  
+Frappe en choeur,  
 
-Désinvolte ;
+Chercher noises :  
+Sève part  
+Aux framboises.  
+Vrai départ,  
 
-Joli, ment
-
- \
-Doux, l'automne :
-
-Frappe au coeur,
-
-D'où l'eau tonne ?
-
-Frappe en choeur,
-
- \
-Chercher noises :
-
-Sève part
-
-Aux framboises.
-
-Vrai départ,
-
- \
-Flamboyance,
-
-Tant d'éclat,
-
-Sans voyance :
-
-Il est là !
+Flamboyance,  
+Tant d'éclat,  
+Sans voyance :  
+Il est là !  

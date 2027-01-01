@@ -9,18 +9,12 @@ acrostiche = "Pleurs"
 verseLength = 9
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Pleurer comme une petite fille
-
-Laisse un jeu pour suivre sa famille,
-
-Etrangère au départ tout d'un coup ;
-
-Une larme a glissé dans son cou.
-
-Regard bleu dans l'innocence même
-
-Sous la peur que personne ne l'aime.
+Pleurer comme une petite fille  
+Laisse un jeu pour suivre sa famille,  
+Etrangère au départ tout d'un coup ;  
+Une larme a glissé dans son cou.  
+Regard bleu dans l'innocence même  
+Sous la peur que personne ne l'aime.  
 
 {{% callout style="primary" %}}
 Acrostiche : Pleurs.

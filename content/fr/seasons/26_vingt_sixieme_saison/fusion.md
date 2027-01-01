@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Garde ton innocence,
+Garde ton innocence,  
+Rêve un monde meilleur,  
+Du jour de ta naissance  
+Au dernier jour veilleur.  
 
-Rêve un monde meilleur,
+Un lendemain de pluies  
+Le ciel est fabuleux,  
+Les couleurs se ressuient  
+En jolis gris et bleus.  
 
-Du jour de ta naissance
-
-Au dernier jour veilleur.
-
- \
-Un lendemain de pluies
-
-Le ciel est fabuleux,
-
-Les couleurs se ressuient
-
-En jolis gris et bleus.
-
- \
-Et si tout t'émerveille
-
-Mais que tu te sens seul
-
-Mère nature veille,
-
-Dors sur l'herbe, linceul.
+Et si tout t'émerveille  
+Mais que tu te sens seul  
+Mère nature veille,  
+Dors sur l'herbe, linceul.  

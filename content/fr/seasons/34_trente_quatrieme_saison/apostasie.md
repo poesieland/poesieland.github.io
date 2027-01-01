@@ -23,55 +23,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Pour qui voudrais-tu bien sonner,
+Pour qui voudrais-tu bien sonner,  
+Eglise ?  
+La foi de ceux qui vont mener  
+S'enlise,  
 
-Eglise ?
+On se moque de leurs sermons  
+Trop mornes,  
+On ricane comme démons  
+Aux cornes  
 
-La foi de ceux qui vont mener
+Rouges comme le sang jaillit  
+En guerre,  
+Mais aujourd'hui tout a failli !  
+Naguère  
 
-S'enlise,
+Sous le vitrail béni lançait  
+"Je t'aime",  
+Eternité qui se dansait  
+En thème...  
 
- \
-On se moque de leurs sermons
+Voici l'âge de l'apostat  
+Sans rire,  
+Qui ne croit plus à ton état,  
+Soupire,  
 
-Trop mornes,
-
-On ricane comme démons
-
-Aux cornes
-
- \
-Rouges comme le sang jaillit
-
-En guerre,
-
-Mais aujourd'hui tout a failli !
-
-Naguère
-
- \
-Sous le vitrail béni lançait
-
-"Je t'aime",
-
-Eternité qui se dansait
-
-En thème...
-
- \
-Voici l'âge de l'apostat
-
-Sans rire,
-
-Qui ne croit plus à ton état,
-
-Soupire,
-
- \
-Et puis s'en va comme est venu
-
-Peut-être
-
-Le prophète, enfant presque nu
-
-A naître...
+Et puis s'en va comme est venu  
+Peut-être  
+Le prophète, enfant presque nu  
+A naître...  

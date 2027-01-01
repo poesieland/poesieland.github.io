@@ -9,56 +9,32 @@ info = "Métrique variable : 2, 7"
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La Terre  
+Egrène son chapelet,  
+Misère  
+Cachée, ouvre ton volet !  
 
-La Terre
+La rive  
+N'a plus phare à son chenal,  
+Dérive  
+D'un monde hideux et banal.  
 
-Egrène son chapelet,
+Gerçure,  
+Tout glisse et puis se détruit,  
+Peu sûre  
+Une espérance en la nuit.  
 
-Misère
+La vie,  
+Ombre ou lumière épanchant,  
+Envie  
+De redresser le penchant.  
 
-Cachée, ouvre ton volet !
+Planète  
+De notre espèce un tombeau ?  
+S'apprête  
+A faire mentir corbeau.  
 
- \
-La rive
-
-N'a plus phare à son chenal,
-
-Dérive
-
-D'un monde hideux et banal.
-
- \
-Gerçure,
-
-Tout glisse et puis se détruit,
-
-Peu sûre
-
-Une espérance en la nuit.
-
- \
-La vie,
-
-Ombre ou lumière épanchant,
-
-Envie
-
-De redresser le penchant.
-
- \
-Planète
-
-De notre espèce un tombeau ?
-
-S'apprête
-
-A faire mentir corbeau.
-
- \
-Si belle
-
-Nous relancerons ton coeur,
-
-Coupelle
-
-D'un sacrifice vainqueur.
+Si belle  
+Nous relancerons ton coeur,  
+Coupelle  
+D'un sacrifice vainqueur.  

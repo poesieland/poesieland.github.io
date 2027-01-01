@@ -18,9 +18,6 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 poemType = "haïku"
 locations = [ "Bordeaux" ]
 +++
-
-Au bord de l'asphalte
-
-Lancés, les troncs verts et noirs.
-
-Que veulent-ils fuir ?
+Au bord de l'asphalte  
+Lancés, les troncs verts et noirs.  
+Que veulent-ils fuir ?  

@@ -19,19 +19,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'hiver tamise
+L'hiver tamise  
+Chaque reflet,  
+Saison n'est grise,  
+Ce temps n'est laid.  
 
-Chaque reflet,
-
-Saison n'est grise,
-
-Ce temps n'est laid.
-
- \
-Nu, sans plus rêve
-
-L'arbre glacé,
-
-L'hiver est trêve
-
-Sans se lasser.
+Nu, sans plus rêve  
+L'arbre glacé,  
+L'hiver est trêve  
+Sans se lasser.  

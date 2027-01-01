@@ -8,29 +8,17 @@ tags = ["attitudes", "philosophie", "2025", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+A toute volée  
+Célébrez bonheur,  
+La note envolée  
+Au bras du sonneur !  
 
-A toute volée
+Quand les cloches vibrent  
+Sol la mi ré do  
+Elles sont si libres  
+Tel Quasimodo !  
 
-Célébrez bonheur,
-
-La note envolée
-
-Au bras du sonneur !
-
- \
-Quand les cloches vibrent
-
-Sol la mi ré do
-
-Elles sont si libres
-
-Tel Quasimodo !
-
- \
-Sonnez les annonces,
-
-Sonnez le tocsin,
-
-Jamais ne renoncent
-
-Cloches en essaim !
+Sonnez les annonces,  
+Sonnez le tocsin,  
+Jamais ne renoncent  
+Cloches en essaim !  

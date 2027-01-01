@@ -9,23 +9,15 @@ acrostiche = "Quelques flocons..."
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Quelques flocons tombés puis de plus en plus vite  
+Unissent leur spirale et leur silence blanc...  
+Emportés, les cristaux d'un souffle qui gravite  
+Laissent sur le sol noir auréoles d'argent.  
 
-Quelques flocons tombés puis de plus en plus vite
-
-Unissent leur spirale et leur silence blanc...
-
-Emportés, les cristaux d'un souffle qui gravite
-
-Laissent sur le sol noir auréoles d'argent.
-
- \
-Quelques fleurs ont grandi, ne se sont pas éteintes,
-
-Un céleste visage emporte leurs ébats
-
-Et sans bruit disparaît la nuance des teintes,
-
-Sur mon carreau le ciel se fait neige ici-bas.
+Quelques fleurs ont grandi, ne se sont pas éteintes,  
+Un céleste visage emporte leurs ébats  
+Et sans bruit disparaît la nuance des teintes,  
+Sur mon carreau le ciel se fait neige ici-bas.  
 
 {{% callout style="primary" %}}
 Acrostiche : Quelques flocons...

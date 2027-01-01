@@ -14,29 +14,17 @@ verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 info = ""
 +++
+Le temps qui nous reste  
+Décroît sans détour  
+Comme un cheval leste  
+Gagne à chaque tour.  
 
-Le temps qui nous reste
+Le temps qui nous guide  
+D'un rythme distant  
+Nous pousse et nous bride  
+Dit le coeur battant !  
 
-Décroît sans détour
-
-Comme un cheval leste
-
-Gagne à chaque tour.
-
- \
-Le temps qui nous guide
-
-D'un rythme distant
-
-Nous pousse et nous bride
-
-Dit le coeur battant !
-
- \
-Chaque jour affable
-
-Vivons le présent,
-
-C'est inexorable :
-
-Chaque jour grisant.
+Chaque jour affable  
+Vivons le présent,  
+C'est inexorable :  
+Chaque jour grisant.  

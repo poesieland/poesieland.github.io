@@ -9,47 +9,27 @@ info = ""
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le jour se lève,  
+Il est glorieux,  
+Et ce grand rêve  
+Emplit mes yeux.  
 
-Le jour se lève,
+Le rose pâle  
+A fui le ciel,  
+Caresse opale,  
+Douceur de miel.  
 
-Il est glorieux,
+Sans une ride  
+Le blanc cassé  
+Du désert vide  
+A trépassé.  
 
-Et ce grand rêve
+Comme une étoile  
+Bientôt la nuit,  
+Et sous ce voile  
+Le sable luit.  
 
-Emplit mes yeux.
-
- \
-Le rose pâle
-
-A fui le ciel,
-
-Caresse opale,
-
-Douceur de miel.
-
- \
-Sans une ride
-
-Le blanc cassé
-
-Du désert vide
-
-A trépassé.
-
- \
-Comme une étoile
-
-Bientôt la nuit,
-
-Et sous ce voile
-
-Le sable luit.
-
- \
-Loin de la fête
-
-Au fond du cœur
-
-Le temps s'arrête
-
-Pour mon bonheur.
+Loin de la fête  
+Au fond du cœur  
+Le temps s'arrête  
+Pour mon bonheur.  

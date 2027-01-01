@@ -22,41 +22,26 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Pour déployer mes ailes
+Pour déployer mes ailes  
+Je m'évade au matin,  
+Les lumières sont belles  
+Au printemps de satin.  
 
-Je m'évade au matin,
+Je suis adolescente,  
+Temps de félicité,  
+Bien avant la descente,  
+Il s'approche, l'été.  
 
-Les lumières sont belles
+Sont-ce des ailes d'ange ?  
+L'avenir s'éveillant  
+Avant que tout ne change  
+Du monde bienveillant.  
 
-Au printemps de satin.
-
- \
-Je suis adolescente,
-
-Temps de félicité,
-
-Bien avant la descente,
-
-Il s'approche, l'été.
-
- \
-Sont-ce des ailes d'ange ?
-
-L'avenir s'éveillant
-
-Avant que tout ne change
-
-Du monde bienveillant.
-
- \
-Je ne suis plus ailée,
-
-Sur la terre je vais,
-
-Chaleureuse, fêlée,
-
-Pour chasser coeur mauvais.
+Je ne suis plus ailée,  
+Sur la terre je vais,  
+Chaleureuse, fêlée,  
+Pour chasser coeur mauvais.  
 
 {{% callout style="primary" %}}
-{{% include "../../includes/deployer_mes_ailes" hidefirstheading %}}
+'{{% include "../../includes/deployer_mes_ailes" hidefirstheading %}}'.
 {{% /callout %}}

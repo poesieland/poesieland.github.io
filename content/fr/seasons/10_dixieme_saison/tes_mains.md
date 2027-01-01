@@ -9,22 +9,14 @@ acrostiche = "Tes mains"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Tes mains qui prennent, qui déposent,
-
-Esquissent le souffle des choses.
-
-Sauront-elles redessiner,
-
-Mains sculptures, m'imaginer ?
-
-Alors le mystère colore,
-
-Intime, un échange à s'éclore...
-
-Nus en ta paume dévoilés
-
-Signes et destins envolés.
+Tes mains qui prennent, qui déposent,  
+Esquissent le souffle des choses.  
+Sauront-elles redessiner,  
+Mains sculptures, m'imaginer ?  
+Alors le mystère colore,  
+Intime, un échange à s'éclore...  
+Nus en ta paume dévoilés  
+Signes et destins envolés.  
 
 {{% callout style="primary" %}}
 Acrostiche : Tes mains.

@@ -9,56 +9,32 @@ info = "Métrique variable : 2, 5."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Pourquoi  
+Ni fleur ni couronne ?  
+A quoi  
+L'absence frissonne ?  
 
-Pourquoi
+Car moi  
+Je veux que s'exprime  
+Emoi  
+D'un langage prime.  
 
-Ni fleur ni couronne ?
+Carmin  
+Elle réconforte  
+Demain  
+Ma rose ; elle est forte.  
 
-A quoi
+Ainsi  
+Quand s'élève l'âme  
+Merci  
+Pétale s'enflamme.  
 
-L'absence frissonne ?
+Jeté  
+Puis qui virevolte  
+Prêté  
+Comme une révolte,  
 
- \
-Car moi
-
-Je veux que s'exprime
-
-Emoi
-
-D'un langage prime.
-
- \
-Carmin
-
-Elle réconforte
-
-Demain
-
-Ma rose ; elle est forte.
-
- \
-Ainsi
-
-Quand s'élève l'âme
-
-Merci
-
-Pétale s'enflamme.
-
- \
-Jeté
-
-Puis qui virevolte
-
-Prêté
-
-Comme une révolte,
-
- \
-La fleur
-
-Juste intemporelle,
-
-Douleur
-
-Pour toi, pour lui, elle.
+La fleur  
+Juste intemporelle,  
+Douleur  
+Pour toi, pour lui, elle.  

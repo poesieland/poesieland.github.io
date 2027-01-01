@@ -21,37 +21,22 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "21 décembre : Solstice d'hiver"
 ---
-Souris, dès demain
+Souris, dès demain  
+Chaque jour rallonge,  
+Donne-moi ta main,  
+Ce n'est pas un songe.  
 
-Chaque jour rallonge,
+Solstice est passé,  
+S'ouvre une charnière,  
+L'hiver s'est placé,  
+Parade dernière.  
 
-Donne-moi ta main,
+Comme bat un coeur  
+Cours, l'âme nouvelle  
+Au soleil vainqueur  
+S'élance, plus belle.  
 
-Ce n'est pas un songe.
-
- \
-Solstice est passé,
-
-S'ouvre une charnière,
-
-L'hiver s'est placé,
-
-Parade dernière.
-
- \
-Comme bat un coeur
-
-Cours, l'âme nouvelle
-
-Au soleil vainqueur
-
-S'élance, plus belle.
-
- \
-Souris, sous le gui
-
-Nous chanterons : ivre
-
-Un jour alangui
-
-De l'ombre délivre.
+Souris, sous le gui  
+Nous chanterons : ivre  
+Un jour alangui  
+De l'ombre délivre.  

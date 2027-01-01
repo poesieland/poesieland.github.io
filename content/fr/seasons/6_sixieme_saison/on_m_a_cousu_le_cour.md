@@ -9,41 +9,25 @@ acrostiche = "On m'a cousu le cœur"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+On m'a cousu les lèvres,  
+Noué jusqu'à la voix,  
+Mince trame d'émois  
+Aiguillés de mes fièvres !  
 
-On m'a cousu les lèvres,
+Comme un pendule vient  
+Oscillent les paroles :  
+Ultimes sons s'envolent,  
+Silence les retient.  
 
-Noué jusqu'à la voix,
+Un berceau de reproches  
+Laisse place au remord  
+Et je cherche l'accord,  
+Ces mots qui nous rapprochent.  
 
-Mince trame d'émois
-
-Aiguillés de mes fièvres !
-
- \
-Comme un pendule vient
-
-Oscillent les paroles :
-
-Ultimes sons s'envolent,
-
-Silence les retient.
-
- \
-Un berceau de reproches
-
-Laisse place au remord
-
-Et je cherche l'accord,
-
-Ces mots qui nous rapprochent.
-
- \
-On m'a cousu le cœur,
-
-Enfin je me délivre ;
-
-Un murmure de vivre
-
-Ravit l'espoir vainqueur !
+On m'a cousu le cœur,  
+Enfin je me délivre ;  
+Un murmure de vivre  
+Ravit l'espoir vainqueur !  
 
 {{% callout style="primary" %}}
 Acrostiche : On m'a cousu le cœur.

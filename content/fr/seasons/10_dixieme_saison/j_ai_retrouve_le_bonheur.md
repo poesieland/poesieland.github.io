@@ -9,50 +9,30 @@ doubleAcrostiche = "J'ai retrouvé | le bonheur"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+J'ai retrouvé le bonheur,  
+L'avais-je oublié sans dire  
+Autrefois céleste cœur  
+Etreint seul d'un doux sourire  
 
-J'ai retrouvé le bonheur,
+Il est revenu, le ciel  
+Bercé d'immense tendresse,  
+Rêvé comme l'essentiel  
+Ose souffler sa caresse...  
 
-L'avais-je oublié sans dire
+Et par-delà le regard  
+Nu d'une âme qui s'envole  
+Troublant, mais jamais trop tard  
+Hante le monde frivole...  
 
-Autrefois céleste cœur
+Rêver le nocturne chant  
+Evadé du temps céleste  
+Offert, quand la main touchant  
+Un visage, dit : je reste.  
 
-Etreint seul d'un doux sourire
-
- \
-Il est revenu, le ciel
-
-Bercé d'immense tendresse,
-
-Rêvé comme l'essentiel
-
-Ose souffler sa caresse...
-
- \
-Et par-delà le regard
-
-Nu d'une âme qui s'envole
-
-Troublant, mais jamais trop tard
-
-Hante le monde frivole...
-
- \
-Rêver le nocturne chant
-
-Evadé du temps céleste
-
-Offert, quand la main touchant
-
-Un visage, dit : je reste.
-
- \
-Une seconde, à jamais
-
-Rire, aimer, créer nos mondes,
-
-Viens, car c'est toi que j'aimais,
-
-Envoûtant, qui me confondes !
+Une seconde, à jamais  
+Rire, aimer, créer nos mondes,  
+Viens, car c'est toi que j'aimais,  
+Envoûtant, qui me confondes !  
 
 {{% callout style="primary" %}}
 Acrostiche croisé (lignes impaires puis paires) : J'ai retrouvé / le bonheur.

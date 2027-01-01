@@ -23,46 +23,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les petits vieux se meurent,
+Les petits vieux se meurent,  
+Chaque jour un de moins,  
+Les petits vieux demeurent,  
+Debouts, les seuls témoins.  
 
-Chaque jour un de moins,
+Les petits vieux soupirent,  
+Leurs jours étaient heureux,  
+"Mon fils, tes jours sont pires  
+Et ce monde véreux !"  
 
-Les petits vieux demeurent,
+Petit vieux, s'enjolive  
+Ton rêve projeté !  
+Pastel et vert olive,  
+Idéal, ton été !  
 
-Debouts, les seuls témoins.
+Les petits vieux se taisent,  
+On les dirait passifs,  
+Les petits vieux s'apaisent  
+En des récits poussifs.  
 
- \
-Les petits vieux soupirent,
-
-Leurs jours étaient heureux,
-
-"Mon fils, tes jours sont pires
-
-Et ce monde véreux !"
-
- \
-Petit vieux, s'enjolive
-
-Ton rêve projeté !
-
-Pastel et vert olive,
-
-Idéal, ton été !
-
- \
-Les petits vieux se taisent,
-
-On les dirait passifs,
-
-Les petits vieux s'apaisent
-
-En des récits poussifs.
-
- \
-Petits vieux, la mémoire,
-
-Un coeur à partager,
-
-Petits vieux, un grimoire,
-
-Le monde a tant changé.
+Petits vieux, la mémoire,  
+Un coeur à partager,  
+Petits vieux, un grimoire,  
+Le monde a tant changé.  

@@ -24,30 +24,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Estival
+Estival  
+Sans relâche,  
+Mont puis val,  
+Le temps lâche.  
 
-Sans relâche,
+Es-tu prêt ?  
+En silence  
+La forêt,  
+Là, s'élance.  
 
-Mont puis val,
-
-Le temps lâche.
-
- \
-Es-tu prêt ?
-
-En silence
-
-La forêt,
-
-Là, s'élance.
-
- \
-Coeur d'été,
-
-Intangible,
-
-De piété
-
-Lieu sensible.
+Coeur d'été,  
+Intangible,  
+De piété  
+Lieu sensible.  
 
 {{< figure src="/images/au_mont_des_cats_34_0.webp" title="Mont des Cats, 2026" caption="Le 21 juillet" >}}

@@ -8,29 +8,17 @@ tags = ["attitudes", "refrain", "2025", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Danse avec les étoiles,  
+Petit chat, leur éclat  
+Joue un peu, c'est bien toi ? Les  
+Souvenirs sont tous là.  
 
-Danse avec les étoiles,
+Danse avec les lumières  
+Et s'il manque un moteur  
+Pour bercer les chaumières  
+C'en était toi l'auteur.  
 
-Petit chat, leur éclat
-
-Joue un peu, c'est bien toi ? Les
-
-Souvenirs sont tous là.
-
- \
-Danse avec les lumières
-
-Et s'il manque un moteur
-
-Pour bercer les chaumières
-
-C'en était toi l'auteur.
-
- \
-Danse, douce aux oreilles
-
-Présence, un corps câlin,
-
-Au pays des merveilles
-
-Danse, petit félin !
+Danse, douce aux oreilles  
+Présence, un corps câlin,  
+Au pays des merveilles  
+Danse, petit félin !  

@@ -9,32 +9,20 @@ acrostiche = "Au-delà : voyage"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Au-delà des mirages  
+Une foi dicte au cœur  
+Désir en fols voyages  
+Etreints dans leur candeur.  
 
-Au-delà des mirages
+L'immense dôme abrite  
+Ardente vie, autel  
+Vertige de pastel  
+Ornant la pierre écrite.  
 
-Une foi dicte au cœur
-
-Désir en fols voyages
-
-Etreints dans leur candeur.
-
- \
-L'immense dôme abrite
-
-Ardente vie, autel
-
-Vertige de pastel
-
-Ornant la pierre écrite.
-
- \
-Y lirons-nous, grandi
-
-Avenir en passage ?
-
-Glace sans tain, l'image
-
-Embrassée entendit...
+Y lirons-nous, grandi  
+Avenir en passage ?  
+Glace sans tain, l'image  
+Embrassée entendit...  
 
 {{% callout style="primary" %}}
 Acrostiche : Au-delà : voyage.

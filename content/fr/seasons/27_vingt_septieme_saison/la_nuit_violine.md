@@ -22,31 +22,20 @@ acrostiche: Cueillir, nuit
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Cueillir la nuit violine
+Cueillir la nuit violine  
+Unissant coeurs à corps,  
+Elle se fait câline,  
+Intimes ses accords.  
 
-Unissant coeurs à corps,
+La nuit violine cueille  
+Lents violons vainqueurs,  
+Intime mille-feuille  
+Riche de cors à choeurs.  
 
-Elle se fait câline,
-
-Intimes ses accords.
-
- \
-La nuit violine cueille
-
-Lents violons vainqueurs,
-
-Intime mille-feuille
-
-Riche de cors à choeurs.
-
- \
-Noble, l'orgue s'empresse,
-
-Unit soupir et cri,
-
-Intime se redresse,
-
-Tendre note s'écrit.
+Noble, l'orgue s'empresse,  
+Unit soupir et cri,  
+Intime se redresse,  
+Tendre note s'écrit.  
 
 {{% callout style="primary" %}}
 Reprise de *Cueillir la nuit violine* d'un [poème de la cinquième saison](../5_cinquieme_saison/sept_couleurs).

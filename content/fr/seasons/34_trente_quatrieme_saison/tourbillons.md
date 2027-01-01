@@ -28,28 +28,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Reviendra t-il comme un songe
+Reviendra t-il comme un songe  
+L'automne, dans ses langueurs,  
+Août d'une balafre plonge  
+De gris-bleus tout en largeurs :  
 
-L'automne, dans ses langueurs,
+Des matins qui n'osent veille,  
+Des soirs vite s'enfuyant,  
+Puis mon coeur las s'émerveille  
+Car demain sera bruyant  
 
-Août d'une balafre plonge
-
-De gris-bleus tout en largeurs :
-
- \
-Des matins qui n'osent veille,
-
-Des soirs vite s'enfuyant,
-
-Puis mon coeur las s'émerveille
-
-Car demain sera bruyant
-
- \
-Et comme on ouvre une écluse
-
-Août emporte ses chaleurs,
-
-La saison sera percluse
-
-Aux tourbillons bleus haleurs.
+Et comme on ouvre une écluse  
+Août emporte ses chaleurs,  
+La saison sera percluse  
+Aux tourbillons bleus haleurs.  

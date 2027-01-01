@@ -23,37 +23,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Neuf mois, c'est quand l'intime
+Neuf mois, c'est quand l'intime  
+Eclora d'un enfant,  
+Un être qui s'anime  
+Et son rêve pourfend.  
 
-Eclora d'un enfant,
+Neuf mois, c'est une somme,  
+Tout juste trois saisons,  
+Forgent-elles un homme,  
+Egrenant leurs raisons...  
 
-Un être qui s'anime
+Neuf mois, tant de poussière,  
+Un délai de bilan,  
+Neuf mois, c'est la lumière  
+Revenue à pas lent.  
 
-Et son rêve pourfend.
-
- \
-Neuf mois, c'est une somme,
-
-Tout juste trois saisons,
-
-Forgent-elles un homme,
-
-Egrenant leurs raisons...
-
- \
-Neuf mois, tant de poussière,
-
-Un délai de bilan,
-
-Neuf mois, c'est la lumière
-
-Revenue à pas lent.
-
- \
-Neuf mois, c'est un passage,
-
-Un retour à rebours,
-
-Comme on avance, sage,
-
-Sans somptueux discours.
+Neuf mois, c'est un passage,  
+Un retour à rebours,  
+Comme on avance, sage,  
+Sans somptueux discours.  

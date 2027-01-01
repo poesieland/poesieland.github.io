@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'hiver aux membres lourds
+L'hiver aux membres lourds  
+Comme traînard dimanche  
+Aux nuages balourds  
+Du soleil gris par chance  
 
-Comme traînard dimanche
+Tire un calme songeur :  
+Nature est dans l'attente.  
+Passe ! Pas tapageur,  
+Eteinte âme démente,  
 
-Aux nuages balourds
+Hiver presque fini.  
+Toute ombre dévorée,  
+Voici retour au nid,  
+Reconstruit à l'orée  
 
-Du soleil gris par chance
-
- \
-Tire un calme songeur :
-
-Nature est dans l'attente.
-
-Passe ! Pas tapageur,
-
-Eteinte âme démente,
-
- \
-Hiver presque fini.
-
-Toute ombre dévorée,
-
-Voici retour au nid,
-
-Reconstruit à l'orée
-
- \
-Du printemps, puis chaleur
-
-Bercera bec avide.
-
-Oublié sans douleur
-
-L'adieu de l'hiver vide.
+Du printemps, puis chaleur  
+Bercera bec avide.  
+Oublié sans douleur  
+L'adieu de l'hiver vide.  

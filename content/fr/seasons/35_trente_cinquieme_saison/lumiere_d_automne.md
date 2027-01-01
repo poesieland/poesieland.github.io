@@ -22,33 +22,20 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Lorsque l'ombre dorée
+Lorsque l'ombre dorée  
+Glisse sur le matin  
+C'est l'arbre qui déteint  
+Sa fausse mort dorée,  
 
-Glisse sur le matin
+C'est l'amour à l'orée  
+De l'automne sans tain,  
+Lumière satin,  
+Si vibrante, adorée.  
 
-C'est l'arbre qui déteint
+Puis le jour rira tant  
+D'un souffle culbutant  
+Pour raviver l'antienne,  
 
-Sa fausse mort dorée,
-
- \
-C'est l'amour à l'orée
-
-De l'automne sans tain,
-
-Lumière satin,
-
-Si vibrante, adorée.
-
- \
-Puis le jour rira tant
-
-D'un souffle culbutant
-
-Pour raviver l'antienne,
-
- \
-Viens, ce grand rêve à nu
-
-Met nos mains dans la sienne,
-
-L'automne est revenu.
+Viens, ce grand rêve à nu  
+Met nos mains dans la sienne,  
+L'automne est revenu.  

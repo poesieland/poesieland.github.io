@@ -26,32 +26,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Comme le ciel au fond du coeur
+Comme le ciel au fond du coeur  
+Dira peut-être un autre rêve,  
+Comme le ciel au temps vainqueur  
+Pose sur ton souvenir trève ;  
 
-Dira peut-être un autre rêve,
+Comme le ciel un jour d'hiver  
+A renversé son faux palace,  
+La saison qui n'aime le vert  
+Soupire misère, se lasse ;  
 
-Comme le ciel au temps vainqueur
-
-Pose sur ton souvenir trève ;
-
- \
-Comme le ciel un jour d'hiver
-
-A renversé son faux palace,
-
-La saison qui n'aime le vert
-
-Soupire misère, se lasse ;
-
- \
-Comme le ciel brise l'étau
-
-C'est le mouron qui se termine,
-
-Comme printemps sera bientôt,
-
-Te retrouver au ciel culmine.
-
-{{% callout style="primary" %}}
-Reprise (presque) du premier vers d'un [poème de la trente-deuxième saison](../32_trente_deuxieme_saison/comme_le_ciel).
-{{% /callout %}}
+Comme le ciel brise l'étau  
+C'est le mouron qui se termine,  
+Comme printemps sera bientôt,  
+Te retrouver au ciel culmine.  

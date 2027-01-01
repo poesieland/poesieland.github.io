@@ -10,30 +10,17 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Est-ce un automne au jour traînant / Qui dans mon coeur se renouvelle ?"
 +++
+Est-ce un automne au jour traînant  
+Qui dans mon coeur se renouvelle ?  
+Le matin frais, c'en est gênant  
+Puis la tiédeur monte et révèle  
 
-Est-ce un automne au jour traînant
+Que de partir l'été n'est prêt.  
+Mais l'arbre change de parure,  
+Par touches berce son apprêt,  
+Et s'épaissira la fourrure !  
 
-Qui dans mon coeur se renouvelle ?
-
-Le matin frais, c'en est gênant
-
-Puis la tiédeur monte et révèle
-
- \
-Que de partir l'été n'est prêt.
-
-Mais l'arbre change de parure,
-
-Par touches berce son apprêt,
-
-Et s'épaissira la fourrure !
-
- \
-Est-ce un automne, vice-roi
-
-Qui voudrait lancer sa comptine ?
-
-Il se prépare, arme charroi
-
-Pour se fondre dans la routine.
-
+Est-ce un automne, vice-roi  
+Qui voudrait lancer sa comptine ?  
+Il se prépare, arme charroi  
+Pour se fondre dans la routine.  

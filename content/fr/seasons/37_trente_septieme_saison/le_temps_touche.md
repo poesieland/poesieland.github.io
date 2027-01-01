@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Quand sans ambages
+Quand sans ambages  
+Le soir décroît  
+Il enjambe âges  
+Où l'on s'y croit.  
 
-Le soir décroît
+Tout au fond bée  
+Soleil impair,  
+La nuit tombée  
+Comme on s'y perd.  
 
-Il enjambe âges
+Est-il un rêve  
+Ce doux couchant  
+Qui pose trêve  
+Au temps touchant ?  
 
-Où l'on s'y croit.
-
- \
-Tout au fond bée
-
-Soleil impair,
-
-La nuit tombée
-
-Comme on s'y perd.
-
- \
-Est-il un rêve
-
-Ce doux couchant
-
-Qui pose trêve
-
-Au temps touchant ?
-
- \
-Couleur divine,
-
-Le jour fauché,
-
-Vague câline
-
-Du temps touché.
+Couleur divine,  
+Le jour fauché,  
+Vague câline  
+Du temps touché.  

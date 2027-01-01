@@ -8,29 +8,17 @@ tags = ["ombres et lumières", "philosophie", "2024", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Au soir doré  
+L'ombre s'allonge,  
+Chant dévoré  
+Fragile, plonge.  
 
-Au soir doré
+Au soir chaland  
+Belle lumière,  
+Un calme lent  
+Sur ma chaumière.  
 
-L'ombre s'allonge,
-
-Chant dévoré
-
-Fragile, plonge.
-
- \
-Au soir chaland
-
-Belle lumière,
-
-Un calme lent
-
-Sur ma chaumière.
-
- \
-Au soir donné
-
-L'immense espace
-
-Pour pardonner
-
-Au temps qui passe.
+Au soir donné  
+L'immense espace  
+Pour pardonner  
+Au temps qui passe.  

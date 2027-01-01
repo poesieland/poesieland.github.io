@@ -9,32 +9,20 @@ acrostiche = "Le sable, la vie"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le sable qu'on a ramassé  
+Etait de la cendre d'étoile :  
+Serti, le monde se dévoile,  
+Aspire le vent du passé.  
 
-Le sable qu'on a ramassé
+Berçant le cœur d'anciennes dunes  
+Légendes chantent leurs versants  
+Eternels aux songes brisants...  
+Là-bas pâles tournent deux lunes.  
 
-Etait de la cendre d'étoile :
-
-Serti, le monde se dévoile,
-
-Aspire le vent du passé.
-
- \
-Berçant le cœur d'anciennes dunes
-
-Légendes chantent leurs versants
-
-Eternels aux songes brisants...
-
-Là-bas pâles tournent deux lunes.
-
- \
-Attendre l'infini désert,
-
-Vertige où le cœur se repose
-
-Ivre d'aimer en chaque chose
-
-Emporté, le sable disert.
+Attendre l'infini désert,  
+Vertige où le cœur se repose  
+Ivre d'aimer en chaque chose  
+Emporté, le sable disert.  
 
 {{% callout style="primary" %}}
 Acrostiche : Le sable, la vie.

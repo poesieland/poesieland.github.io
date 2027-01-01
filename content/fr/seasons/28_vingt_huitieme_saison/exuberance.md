@@ -14,37 +14,22 @@ tags:
 description: A coeur vaillant rien d'impossible
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-*A coeur vaillant*
+*A coeur vaillant*  
+*Rien d'impossible*,  
+Bonheur saillant,  
+Bonheur pour cible !  
 
-*Rien d'impossible*,
+A corps perdu  
+Bonheur se grise,  
+Bonheur est dû  
+Libre d'emprise.  
 
-Bonheur saillant,
+Vivre est si vrai  
+D'exubérance,  
+Vivre, es-tu prêt  
+Comme une danse ?  
 
-Bonheur pour cible !
-
- \
-A corps perdu
-
-Bonheur se grise,
-
-Bonheur est dû
-
-Libre d'emprise.
-
- \
-Vivre est si vrai
-
-D'exubérance,
-
-Vivre, es-tu prêt
-
-Comme une danse ?
-
- \
-Sans compromis,
-
-Demi-mesure,
-
-Tout est permis,
-
-La voie est sûre !
+Sans compromis,  
+Demi-mesure,  
+Tout est permis,  
+La voie est sûre !  

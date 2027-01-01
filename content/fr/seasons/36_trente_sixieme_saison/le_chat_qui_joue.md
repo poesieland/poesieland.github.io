@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui joue,
+Gare au chat qui joue,  
+S'enfuyant d'un coup  
+Et qui me déjoue,  
+Pattes à son cou !  
 
-S'enfuyant d'un coup
+Gare à l'escogriffe  
+Aux yeux-revolvers,  
+Gare au coup de griffe,  
+Culbute à l'envers !  
 
-Et qui me déjoue,
-
-Pattes à son cou !
-
- \
-Gare à l'escogriffe
-
-Aux yeux-revolvers,
-
-Gare au coup de griffe,
-
-Culbute à l'envers !
-
- \
-Gare à la minette,
-
-Au matou roué,
-
-Quand le temps s'y prête :
-
-Jouer ! Rejouer !
+Gare à la minette,  
+Au matou roué,  
+Quand le temps s'y prête :  
+Jouer ! Rejouer !  

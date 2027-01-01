@@ -19,46 +19,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il va neiger
+Il va neiger  
+Et subreptice  
+Filet piégé  
+Le froid se tisse.  
 
-Et subreptice
+Le gris se tend,  
+Le ciel s'enrhume,  
+Revoici... tant...  
+Comme une brume.  
 
-Filet piégé
+Revoici jeux,  
+Revoici neige,  
+Au jour neigeux  
+La nuit s'abrège.  
 
-Le froid se tisse.
+Assourdissant  
+Comme une mire  
+Le flot descend  
+Et je l'admire.  
 
- \
-Le gris se tend,
-
-Le ciel s'enrhume,
-
-Revoici... tant...
-
-Comme une brume.
-
- \
-Revoici jeux,
-
-Revoici neige,
-
-Au jour neigeux
-
-La nuit s'abrège.
-
- \
-Assourdissant
-
-Comme une mire
-
-Le flot descend
-
-Et je l'admire.
-
- \
-Voici joyeux
-
-Hiver et brève,
-
-Piquant les yeux,
-
-Neige, mon rêve !
+Voici joyeux  
+Hiver et brève,  
+Piquant les yeux,  
+Neige, mon rêve !  

@@ -21,28 +21,17 @@ doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: Le ciel est **tout sableux**
 ---
-Le ciel est tout sableux,
+Le ciel est tout sableux,  
+Presque de couleur cendre,  
+Où sont mes jolis bleus,  
+Cet azur qu'on dit tendre ?  
 
-Presque de couleur cendre,
+Aux étés d'autrefois  
+Tu chantais, insolence !  
+Dans ses nouvelles fois  
+Le monde a tant violence.  
 
-Où sont mes jolis bleus,
-
-Cet azur qu'on dit tendre ?
-
- \
-Aux étés d'autrefois
-
-Tu chantais, insolence !
-
-Dans ses nouvelles fois
-
-Le monde a tant violence.
-
- \
-Le ciel est tout mâché
-
-De nuages en panne,
-
-Dans un rêve lâché
-
-Rejoins la caravane.
+Le ciel est tout mâché  
+De nuages en panne,  
+Dans un rêve lâché  
+Rejoins la caravane.  

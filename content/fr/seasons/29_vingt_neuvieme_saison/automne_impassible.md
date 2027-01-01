@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Un jour sans soleil
+Un jour sans soleil  
+L'automne s'impose,  
+Soupire, pareil,  
+Et reprend la pose.  
 
-L'automne s'impose,
+Ternissent les verts,  
+Chantent rouge, jaune,  
+Doucement dévers,  
+Et change la faune.  
 
-Soupire, pareil,
-
-Et reprend la pose.
-
- \
-Ternissent les verts,
-
-Chantent rouge, jaune,
-
-Doucement dévers,
-
-Et change la faune.
-
- \
-Déjà les moignons
-
-Frileux d'un vieil arbre
-
-Cherchent lumignons
-
-D'automne de marbre.
+Déjà les moignons  
+Frileux d'un vieil arbre  
+Cherchent lumignons  
+D'automne de marbre.  

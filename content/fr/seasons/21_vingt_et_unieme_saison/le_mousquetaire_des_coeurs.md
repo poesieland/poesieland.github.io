@@ -9,59 +9,35 @@ info = "Reprise modifiée dans les deux premiers vers, du premier vers d'un [po�
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+A trop tourner  
+Le coeur s'entaille,  
+A trop donner  
+Bonté défaille.  
 
-A trop tourner
+A trop frémir  
+Dans l'heure blonde  
+Laisse gémir  
+Reflets du monde.  
 
-Le coeur s'entaille,
+A trop vouloir  
+Tout en cascade  
+Il va falloir  
+Calmer passade.  
 
-A trop donner
+A trop courir  
+Les amours vives,  
+Vivre et mourir  
+Comme dérives.  
 
-Bonté défaille.
+Destin cruel  
+L'étalon cabre,  
+Perdu duel  
+Tracé d'un sabre.  
 
- \
-A trop frémir
-
-Dans l'heure blonde
-
-Laisse gémir
-
-Reflets du monde.
-
- \
-A trop vouloir
-
-Tout en cascade
-
-Il va falloir
-
-Calmer passade.
-
- \
-A trop courir
-
-Les amours vives,
-
-Vivre et mourir
-
-Comme dérives.
-
- \
-Destin cruel
-
-L'étalon cabre,
-
-Perdu duel
-
-Tracé d'un sabre.
-
- \
-Adieu, piment,
-
-Ce mousquetaire,
-
-Ce fol amant
-
-Du cimeterre.
+Adieu, piment,  
+Ce mousquetaire,  
+Ce fol amant  
+Du cimeterre.  
 
 {{% callout style="primary" %}}
 Reprise modifiée dans les deux premiers vers, du premier vers d'un [poème de la quatrième saison](../4_quatrieme_saison/a_trop_tourner).

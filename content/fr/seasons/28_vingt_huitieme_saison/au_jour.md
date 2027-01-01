@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-La nuit s'efface
+La nuit s'efface  
+Au jour seyant,  
+En pleine face  
+Au coeur vaillant.  
 
-Au jour seyant,
+Lumière douce  
+Au jour joyau  
+Après la frousse  
+Qui tord boyau.  
 
-En pleine face
-
-Au coeur vaillant.
-
- \
-Lumière douce
-
-Au jour joyau
-
-Après la frousse
-
-Qui tord boyau.
-
- \
-Réel, un rêve
-
-Au jour ténu ;
-
-L'aube est si brève
-
-Au jour à nu.
+Réel, un rêve  
+Au jour ténu ;  
+L'aube est si brève  
+Au jour à nu.  

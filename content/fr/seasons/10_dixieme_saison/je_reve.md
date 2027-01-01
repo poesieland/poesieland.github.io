@@ -8,20 +8,12 @@ tags = ["philosophie", "ombres et lumières", "1999", "heptasyllabe"]
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Je rêve sans réfléchir  
+Et je songeais à l'espace  
+Vers le céleste désir  
+Etoilé d'un cœur qui passe.  
 
-Je rêve sans réfléchir
-
-Et je songeais à l'espace
-
-Vers le céleste désir
-
-Etoilé d'un cœur qui passe.
-
- \
-Dans l'aurore l'astre blanc
-
-Eveille à l'ombre volée
-
-Le monde libre, troublant,
-
-Ivre bohème évadée !
+Dans l'aurore l'astre blanc  
+Eveille à l'ombre volée  
+Le monde libre, troublant,  
+Ivre bohème évadée !  

@@ -8,29 +8,17 @@ tags = ["nature", "2024", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Autant de perles d'eau,  
+Eclat sur chaque feuille,  
+Minuscule fardeau  
+Que, joyeux, l'oiseau cueille !  
 
-Autant de perles d'eau,
+Un parfum se répand,  
+L'insecte pirouette,  
+L'escargot sacripant  
+Repart à la goguette.  
 
-Eclat sur chaque feuille,
-
-Minuscule fardeau
-
-Que, joyeux, l'oiseau cueille !
-
- \
-Un parfum se répand,
-
-L'insecte pirouette,
-
-L'escargot sacripant
-
-Repart à la goguette.
-
- \
-Et tout évaporés
-
-Les mini paysages !
-
-Nouveaux rayons dorés
-
-En volutes, mirages !
+Et tout évaporés  
+Les mini paysages !  
+Nouveaux rayons dorés  
+En volutes, mirages !  

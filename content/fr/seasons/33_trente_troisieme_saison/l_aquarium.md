@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Pas de courant qui les tracasse,
+Pas de courant qui les tracasse,  
+Dans l'aquarium, petits poissons,  
+Quand mon ombre se met en place  
+Qu'entendez-vous de nos chansons ?  
 
-Dans l'aquarium, petits poissons,
+Tout chatoyants dans votre bulle,  
+Petits poissons tout délicats,  
+Si je me pose, somnambule,  
+L'instant se tait, un reliquat  
 
-Quand mon ombre se met en place
-
-Qu'entendez-vous de nos chansons ?
-
- \
-Tout chatoyants dans votre bulle,
-
-Petits poissons tout délicats,
-
-Si je me pose, somnambule,
-
-L'instant se tait, un reliquat
-
- \
-De cette fillette extasiée.
-
-Petits poissons tout merveilleux,
-
-Ma rêverie est rassasiée :
-
-Monde infini devant mes yeux.
+De cette fillette extasiée.  
+Petits poissons tout merveilleux,  
+Ma rêverie est rassasiée :  
+Monde infini devant mes yeux.  

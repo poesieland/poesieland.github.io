@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il se pourrait qu'il pleuve
+Il se pourrait qu'il pleuve  
+Peut-être un peu vraiment  
+Mais je n'ai pas de preuve  
+Que cesse ce tourment.  
 
-Peut-être un peu vraiment
+Ma chanson virevolte  
+Comme un éclat jauni,  
+Qu'il est doux, sans révolte,  
+L'automne démuni !  
 
-Mais je n'ai pas de preuve
-
-Que cesse ce tourment.
-
- \
-Ma chanson virevolte
-
-Comme un éclat jauni,
-
-Qu'il est doux, sans révolte,
-
-L'automne démuni !
-
- \
-Il se pourrait qu'il veuille
-
-Aussi chant virginal
-
-Mais mon ombre recueille
-
-Absent l'air automnal.
+Il se pourrait qu'il veuille  
+Aussi chant virginal  
+Mais mon ombre recueille  
+Absent l'air automnal.  

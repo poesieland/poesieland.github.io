@@ -28,10 +28,8 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Givré le bouleau
-
-Trop vert par inadvertance :
-
-Dans trois jours décembre.
+Givré le bouleau  
+Trop vert par inadvertance :  
+Dans trois jours décembre.  
 
 {{< figure src="/images/givre_37_0.webp" title="2026" caption="Le 28 novembre" >}}

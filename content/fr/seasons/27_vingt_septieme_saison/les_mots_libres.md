@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots promis
+Les mots promis  
+Qui se chuchotent,  
+Les mots permis  
+Libres, gigotent !  
 
-Qui se chuchotent,
+Les mots jetés  
+Comme des billes  
+Ou transportés  
+Tels des béquilles.  
 
-Les mots permis
-
-Libres, gigotent !
-
- \
-Les mots jetés
-
-Comme des billes
-
-Ou transportés
-
-Tels des béquilles.
-
- \
-Sur le chemin
-
-Les mots sont ivres
-
-Et puis demain
-
-Rendus aux livres !
+Sur le chemin  
+Les mots sont ivres  
+Et puis demain  
+Rendus aux livres !  

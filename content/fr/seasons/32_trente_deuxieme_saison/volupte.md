@@ -21,37 +21,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Estival
+Estival  
+Equilibre,  
+Comme un val,  
+Courbe libre.  
 
-Equilibre,
+Volupté  
+Printanière,  
+Velouté  
+De lumière.  
 
-Comme un val,
+Ô merci  
+Renaissance,  
+Me voici !  
+Impatience !  
 
-Courbe libre.
-
- \
-Volupté
-
-Printanière,
-
-Velouté
-
-De lumière.
-
- \
-Ô merci
-
-Renaissance,
-
-Me voici !
-
-Impatience !
-
- \
-Du printemps
-
-Ritournelle,
-
-Vois, entends,
-
-Eternelle !
+Du printemps  
+Ritournelle,  
+Vois, entends,  
+Eternelle !  

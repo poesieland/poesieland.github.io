@@ -8,38 +8,22 @@ tags = ["attitudes", "philosophie", "2025", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Quand sous mes yeux clos  
+Une musiquette   
+Hors de son enclos  
+Cavale et cliquette.  
 
-Quand sous mes yeux clos
+Au rythme apaisant   
+Reste aussi lointaine,  
+Du repos gisant   
+Elle est capitaine.  
 
-Une musiquette 
+Comme un carillon   
+Tourne et recommence,  
+ Est-ce un oisillon   
+Quémandant pitance ?  
 
-Hors de son enclos
-
-Cavale et cliquette.
-
- \
-Au rythme apaisant 
-
-Reste aussi lointaine,
-
-Du repos gisant 
-
-Elle est capitaine.
-
- \
-Comme un carillon 
-
-Tourne et recommence,
-
- Est-ce un oisillon 
-
-Quémandant pitance ?
-
- \
-Comme un grelot d'or
-
-Harpes étouffées,
-
-Un enfant s'endort
-
-Veillé par les fées.
+Comme un grelot d'or  
+Harpes étouffées,  
+Un enfant s'endort  
+Veillé par les fées.  

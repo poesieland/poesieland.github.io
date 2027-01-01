@@ -22,41 +22,25 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui fout
+Gare au chat qui fout  
+D'un coup la pagaille  
+Et le regard fou  
+Ne veut pas bataille !  
 
-D'un coup la pagaille
+Elle veut jouer,  
+La vieille[^1], elle arrive !  
+L'esprit pas doué,  
+La jeune[^2] est craintive !  
 
-Et le regard fou
+Elle aurait compris  
+Les codes, l'épreuve...  
+L'amitié l'a pris,  
+Le coeur de la veuve[^3] !  
 
-Ne veut pas bataille !
-
- \
-Elle veut jouer,
-
-La vieille[^1], elle arrive !
-
-L'esprit pas doué,
-
-La jeune[^2] est craintive !
-
- \
-Elle aurait compris
-
-Les codes, l'épreuve...
-
-L'amitié l'a pris,
-
-Le coeur de la veuve[^3] !
-
- \
-Jeune sans maison,
-
-Vieille bien trop seule,
-
-Ô fais-toi raison,
-
-Demain plus ne feule !
-
+Jeune sans maison,  
+Vieille bien trop seule,  
+Ô fais-toi raison,  
+Demain plus ne feule !  
 
 [^1]: Athéna a eu 14 ans en mars dernier.
 

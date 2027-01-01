@@ -24,28 +24,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Est-ce un automne, est-ce un printemps
+Est-ce un automne, est-ce un printemps  
+Qui dans mon coeur se renouvelle ?  
+Dis mon amour, ce que révèle  
+L'autre face de ces instants ?  
 
-Qui dans mon coeur se renouvelle ?
+Comme un arbre doucement tremble,  
+Qu'ai-je joué, qu'ai-je perdu ?  
+Si chaque échec rumine, indu,  
+Dis mon amour, odieux te semble ?  
 
-Dis mon amour, ce que révèle
-
-L'autre face de ces instants ?
-
- \
-Comme un arbre doucement tremble,
-
-Qu'ai-je joué, qu'ai-je perdu ?
-
-Si chaque échec rumine, indu,
-
-Dis mon amour, odieux te semble ?
-
- \
-Et comme l'arbre étend zébras
-
-La feuille d'or s'élance et passe,
-
-Un souvenir fait volte-face,
-
-Divin, l'automne ouvre ses bras !
+Et comme l'arbre étend zébras  
+La feuille d'or s'élance et passe,  
+Un souvenir fait volte-face,  
+Divin, l'automne ouvre ses bras !  

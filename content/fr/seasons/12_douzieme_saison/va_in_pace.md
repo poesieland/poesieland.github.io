@@ -17,26 +17,18 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 info = "Inspiré par [la chanson \"Sogno\" d'Andrea Bocelli](https://www.youtube.com/watch?v=4KCxfu9q8_g)"
 description = "D'après la chanson \"Sogno\" (Andrea Bocelli)"
 +++
+Va, quand vers le silence  
+A mon cœur une fleur  
+Intime comme on lance  
+Noué, l'adieu sans pleur  
 
-Va, quand vers le silence
-
-A mon cœur une fleur
-
-Intime comme on lance
-
-Noué, l'adieu sans pleur
-
- \
-Pousse, et se remémore
-
-Au-delà du désir
-
-Ce qu'on attend encore
-
-En sacre : souvenir.
+Pousse, et se remémore  
+Au-delà du désir  
+Ce qu'on attend encore  
+En sacre : souvenir.  
 
 {{% callout style="primary" %}}
-Acrostiche : Va in pace.
-
 Inspiré par [la chanson "Sogno" d'Andrea Bocelli](https://www.youtube.com/watch?v=4KCxfu9q8_g).
+
+Acrostiche : Va in pace.
 {{% /callout %}}

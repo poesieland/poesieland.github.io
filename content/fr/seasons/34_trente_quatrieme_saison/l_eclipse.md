@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Comme un pilastre
+Comme un pilastre  
+Est trompe-l'oeil,  
+Disparu, l'astre,  
+Ô, soudain deuil !  
 
-Est trompe-l'oeil,
+Vois la couronne !  
+Entends le vent !  
+Qui t'environne,  
+Soleil, devant ?  
 
-Disparu, l'astre,
-
-Ô, soudain deuil !
-
- \
-Vois la couronne !
-
-Entends le vent !
-
-Qui t'environne,
-
-Soleil, devant ?
-
- \
-Vu de la terre,
-
-Notre maison,
-
-Ciel solitaire,
-
-Ô déraison !
+Vu de la terre,  
+Notre maison,  
+Ciel solitaire,  
+Ô déraison !  

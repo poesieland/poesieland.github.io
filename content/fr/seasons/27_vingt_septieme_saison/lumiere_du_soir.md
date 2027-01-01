@@ -20,22 +20,15 @@ acrostiche: Cueillir
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Cueillir la clarté du couchant,
+Cueillir la clarté du couchant,  
+Un éblouissement qui vibre,  
+Eternité balbutie, ivre :  
+Iridescent l'instant touchant.  
 
-Un éblouissement qui vibre,
-
-Eternité balbutie, ivre :
-
-Iridescent l'instant touchant.
-
- \
-Les deux mains forment une vasque,
-
-Lumière rit aux cheveux,
-
-Intronise-moi, ciel, je veux
-
-Rêver, souveraine fantasque.
+Les deux mains forment une vasque,  
+Lumière rit aux cheveux,  
+Intronise-moi, ciel, je veux  
+Rêver, souveraine fantasque.  
 
 {{% callout style="primary" %}}
 Acrostiche : Cueillir.

@@ -16,23 +16,15 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "1er janvier : Jour de l'An" ]
 +++
+Valsent les jours, valsent les ans  
+Adroitement comme on invente  
+La paix incarnée, oui, vivante,  
+Sérénité des jours plaisants !  
 
-Valsent les jours, valsent les ans
-
-Adroitement comme on invente
-
-La paix incarnée, oui, vivante,
-
-Sérénité des jours plaisants !
-
- \
-Et valse innocence rieuse,
-
-L'an neuf beau comme un tourbillon
-
-Adroitement défait bâillon :
-
-Nouvelle valse impérieuse !
+Et valse innocence rieuse,  
+L'an neuf beau comme un tourbillon  
+Adroitement défait bâillon :  
+Nouvelle valse impérieuse !  
 
 {{% callout style="primary" %}}
 Acrostiche : Valse l'an.

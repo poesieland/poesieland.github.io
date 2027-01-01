@@ -9,28 +9,18 @@ acrostiche = "Il mio sogno"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Il ne me reste qu'un seul rêve  
+Libéré, fol, comme il s'élève !  
 
-Il ne me reste qu'un seul rêve
+Mon cœur absent n'a pas trouvé,  
+Il ne tait pas son chant bravé,  
+Offert à ceux qui le comprennent...  
 
-Libéré, fol, comme il s'élève !
-
- \
-Mon cœur absent n'a pas trouvé,
-
-Il ne tait pas son chant bravé,
-
-Offert à ceux qui le comprennent...
-
- \
-Songe, le monde, pour qu'apprennent
-
-Oubliés, les sens sous ce fard.
-
-Guérirai-je d'un cauchemar
-
-Né souriant, sans saison vraie
-
-Où le temps germe comme ivraie...
+Songe, le monde, pour qu'apprennent  
+Oubliés, les sens sous ce fard.  
+Guérirai-je d'un cauchemar  
+Né souriant, sans saison vraie  
+Où le temps germe comme ivraie...  
 
 {{% callout style="primary" %}}
 Acrostiche : Il mio sogno.

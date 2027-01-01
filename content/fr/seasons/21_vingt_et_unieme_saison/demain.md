@@ -17,43 +17,28 @@ acrostiche = "Demain nous serons"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Demain, mon fils, tu seras grand  
+Et serai-je pour autant vieille ?  
+Même un beau jour aussi parent,  
+Allégresse, pure merveille !  
 
-Demain, mon fils, tu seras grand
+Initiale, l'âme d'enfant  
+Ne fermera t-elle la porte  
+Noueuse où le souci biffant  
+Oeuvre du rêve seul s'emporte ?  
 
-Et serai-je pour autant vieille ?
+Un jour, mon fils, tu seras fier  
+Sur le parvis de ta victoire,  
+Succès gagné, pas à pas, d'hier  
+Et te voici maître au prétoire.  
 
-Même un beau jour aussi parent,
-
-Allégresse, pure merveille !
-
- \
-Initiale, l'âme d'enfant
-
-Ne fermera t-elle la porte
-
-Noueuse où le souci biffant
-
-Oeuvre du rêve seul s'emporte ?
-
- \
-Un jour, mon fils, tu seras fier
-
-Sur le parvis de ta victoire,
-
-Succès gagné, pas à pas, d'hier
-
-Et te voici maître au prétoire.
-
- \
-Rire au berceau, rire au jardin
-
-Où toute douleur est guérie,
-
-Nouveau dans mon coeur baladin,
-
-Sourire de mère attendrie.
+Rire au berceau, rire au jardin  
+Où toute douleur est guérie,  
+Nouveau dans mon coeur baladin,  
+Sourire de mère attendrie.  
 
 {{% callout style="primary" %}}
 Cette fois-ci le message s'adresse à mon fils et plus mon neveu...
+
 Acrostiche : Demain nous serons.
 {{% /callout %}}

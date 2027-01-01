@@ -24,19 +24,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel est léopard
+Le ciel est léopard  
+Lézardé de flammèches,  
+Les nuages s'émèchent  
+Griffés de part en part.  
 
-Lézardé de flammèches,
-
-Les nuages s'émèchent
-
-Griffés de part en part.
-
- \
-Coussin bleu qui se plombe
-
-Puis le soleil rugit :
-
-A l'étage rougi
-
-L'aube arrive et succombe.
+Coussin bleu qui se plombe  
+Puis le soleil rugit :  
+A l'étage rougi  
+L'aube arrive et succombe.  

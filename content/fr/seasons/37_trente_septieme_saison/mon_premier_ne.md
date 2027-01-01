@@ -23,37 +23,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-C'était un jour d'hiver
+C'était un jour d'hiver  
+D'un ciel si bleu qui tente  
+Mon âme à découvert,  
+Et la fin de l'attente :  
 
-D'un ciel si bleu qui tente
+Vers la maternité  
+Marcher avec des pauses,  
+Voici réalité  
+Sous les cieux qui s'imposent :  
 
-Mon âme à découvert,
+Enfin mon premier né,  
+Aujourd'hui je suis mère,  
+Le bonheur vient planer,  
+Tant d'amour ; jeune père !  
 
-Et la fin de l'attente :
-
- \
-Vers la maternité
-
-Marcher avec des pauses,
-
-Voici réalité
-
-Sous les cieux qui s'imposent :
-
- \
-Enfin mon premier né,
-
-Aujourd'hui je suis mère,
-
-Le bonheur vient planer,
-
-Tant d'amour ; jeune père !
-
- \
-Les cieux d'hiver si bleus
-
-D'un souvenir magique,
-
-Ce jour si fabuleux
-
-D'une rencontre unique.
+Les cieux d'hiver si bleus  
+D'un souvenir magique,  
+Ce jour si fabuleux  
+D'une rencontre unique.  

@@ -9,41 +9,25 @@ acrostiche = "Composé d'un secret"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Composé d'un secret,  
+Offertoire où s'allume  
+Murmure encor discret  
+Prélude au bout de plume.  
 
-Composé d'un secret,
+Oraison du bonheur  
+Silencieuse et mature  
+Exhale un chant planeur  
+Dit par Dame Nature.  
 
-Offertoire où s'allume
+Un ciel bleu transparent  
+Nous montre, imaginaire  
+Son doux cœur désirant,  
+Etreinte de lumière.  
 
-Murmure encor discret
-
-Prélude au bout de plume.
-
- \
-Oraison du bonheur
-
-Silencieuse et mature
-
-Exhale un chant planeur
-
-Dit par Dame Nature.
-
- \
-Un ciel bleu transparent
-
-Nous montre, imaginaire
-
-Son doux cœur désirant,
-
-Etreinte de lumière.
-
- \
-Cachés les mots trouvés
-
-Ricochent d'un fou-rire,
-
-Et j'attrape, bravés,
-
-Tous les secrets d'écrire.
+Cachés les mots trouvés  
+Ricochent d'un fou-rire,  
+Et j'attrape, bravés,  
+Tous les secrets d'écrire.  
 
 {{% callout style="primary" %}}
 Acrostiche : Composé d'un secret.

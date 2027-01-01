@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Tambour battant, ravage
+Tambour battant, ravage  
+Brise tous les joyaux  
+Du bois jusqu'au rivage  
+Pour tordre les boyaux,  
 
-Brise tous les joyaux
+Pour effacer symbole  
+D'un rire calciné ;  
+Je n'ai plus de parole  
+Quand ainsi sous mon nez  
 
-Du bois jusqu'au rivage
-
-Pour tordre les boyaux,
-
- \
-Pour effacer symbole
-
-D'un rire calciné ;
-
-Je n'ai plus de parole
-
-Quand ainsi sous mon nez
-
- \
-Chutent tout à leur perte
-
-Ceux qui virent les rois.
-
-Voici chimère verte
-
-Et nouveaux désarrois.
+Chutent tout à leur perte  
+Ceux qui virent les rois.  
+Voici chimère verte  
+Et nouveaux désarrois.  

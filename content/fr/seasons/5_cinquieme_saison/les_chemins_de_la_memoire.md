@@ -8,38 +8,22 @@ tags = [ "1998", "octosyllabe", "philosophie" ]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sur les chemins de la mémoire  
+J'usais déjà tant de souliers,  
+Et le murmure des graviers  
+Berçait sempiternelle histoire.  
 
-Sur les chemins de la mémoire
+Mais aujourd'hui je dois partir :  
+Chaque caillou quand je chemine  
+Reflète ainsi qu'une comptine  
+Le battement du souvenir.  
 
-J'usais déjà tant de souliers,
+Sur les chemins d'un très vieux rêve  
+Il ne me reste que mon cœur  
+Pour lier la vie en bonheur,  
+De ce passé l'unique élève.  
 
-Et le murmure des graviers
-
-Berçait sempiternelle histoire.
-
- \
-Mais aujourd'hui je dois partir :
-
-Chaque caillou quand je chemine
-
-Reflète ainsi qu'une comptine
-
-Le battement du souvenir.
-
- \
-Sur les chemins d'un très vieux rêve
-
-Il ne me reste que mon cœur
-
-Pour lier la vie en bonheur,
-
-De ce passé l'unique élève.
-
- \
-Quand l'océan calme du soir
-
-Berce le temps de mon enfance
-
-J'esquisse un pas, enfin m'élance
-
-Sur les chemins de mon départ.
+Quand l'océan calme du soir  
+Berce le temps de mon enfance  
+J'esquisse un pas, enfin m'élance  
+Sur les chemins de mon départ.  

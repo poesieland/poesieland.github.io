@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Pas besoin de débattre
+Pas besoin de débattre  
+De l'amour à quinze ans,  
+Mon coeur que tu fais battre  
+De doux frissons plaisants  
 
-De l'amour à quinze ans,
+A besoin d'aventure...  
+Encor quelques printemps,  
+Sera t-il plus mature  
+L'amour de nos vingt ans ?  
 
-Mon coeur que tu fais battre
+On dit : roulez jeunesse !  
+Testez, goûtez, croquez !  
+Que dans vos coeurs renaisse  
+Un amour pur, coquet !  
 
-De doux frissons plaisants
-
- \
-A besoin d'aventure...
-
-Encor quelques printemps,
-
-Sera t-il plus mature
-
-L'amour de nos vingt ans ?
-
- \
-On dit : roulez jeunesse !
-
-Testez, goûtez, croquez !
-
-Que dans vos coeurs renaisse
-
-Un amour pur, coquet !
-
- \
-Et même si cinquante
-
-Donne un coup de balai
-
-A tout âge se tente
-
-Un amour jamais laid !
+Et même si cinquante  
+Donne un coup de balai  
+A tout âge se tente  
+Un amour jamais laid !  

@@ -21,55 +21,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-La lune cisèle
+La lune cisèle  
+Reflets ouvragés,  
+L'ombre fait du zèle,  
+Démons enragés ;  
 
-Reflets ouvragés,
+Mais la lune embrasse,  
+Esseulé l'amant,  
+Silhouette passe,  
+Troublante, vraiment.  
 
-L'ombre fait du zèle,
+La nuit serait brune  
+Et pleine d'effroi,  
+Au ciel sans la lune,  
+Et le bandit roi.  
 
-Démons enragés ;
+La lune joyeuse  
+Réveillerait mort,  
+Lune mareyeuse,  
+Conte malemort.  
 
- \
-Mais la lune embrasse,
+Lueur ignifuge,  
+Au ciel un présent,  
+L'étrange refuge  
+D'un rêve plaisant.  
 
-Esseulé l'amant,
-
-Silhouette passe,
-
-Troublante, vraiment.
-
- \
-La nuit serait brune
-
-Et pleine d'effroi,
-
-Au ciel sans la lune,
-
-Et le bandit roi.
-
- \
-La lune joyeuse
-
-Réveillerait mort,
-
-Lune mareyeuse,
-
-Conte malemort.
-
- \
-Lueur ignifuge,
-
-Au ciel un présent,
-
-L'étrange refuge
-
-D'un rêve plaisant.
-
- \
-Lune indispensable,
-
-Drôle de miroir,
-
-Reine de la fable,
-
-Seule en son boudoir.
+Lune indispensable,  
+Drôle de miroir,  
+Reine de la fable,  
+Seule en son boudoir.  

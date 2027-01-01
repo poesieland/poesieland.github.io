@@ -8,29 +8,17 @@ tags = ["nature", "saisons", "2024", "alexandrin"]
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Au chasseur de soleil je donnerais bien prime  
+Pour ramener l'azur depuis des mois captif,  
+Comme un oiseau perdu qui piaille tout plaintif  
+La déraison s'en vient pour murmurer déprime.  
 
-Au chasseur de soleil je donnerais bien prime
+Le ciel n'épuise pas les mille tons de gris,  
+Invente presque blanc son épaisseur qui plombe  
+Comme une mer immense emmène vers la tombe,  
+La mouette muette a perdu ses paris.  
 
-Pour ramener l'azur depuis des mois captif,
-
-Comme un oiseau perdu qui piaille tout plaintif
-
-La déraison s'en vient pour murmurer déprime.
-
- \
-Le ciel n'épuise pas les mille tons de gris,
-
-Invente presque blanc son épaisseur qui plombe
-
-Comme une mer immense emmène vers la tombe,
-
-La mouette muette a perdu ses paris.
-
- \
-Ce soir pour quelques jours un air polaire arrive
-
-Pour replacer l'hiver en monarque régnant ;
-
-L'oiseau s'est envolé, le battement prégnant
-
-Mêle la mer au ciel et le gel à la rive.
+Ce soir pour quelques jours un air polaire arrive  
+Pour replacer l'hiver en monarque régnant ;  
+L'oiseau s'est envolé, le battement prégnant  
+Mêle la mer au ciel et le gel à la rive.  

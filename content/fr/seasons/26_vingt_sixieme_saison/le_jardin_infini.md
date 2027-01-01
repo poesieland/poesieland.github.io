@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Un jour courir à l'infini,
+Un jour courir à l'infini,  
+Petite fille je découvre  
+Ce qui sera mon nouveau nid,  
+Ce grand jardin qui soudain s'ouvre !  
 
-Petite fille je découvre
+L'été brillant chasse printemps,  
+Je cours, je vole et je m'essouffle,  
+Je suis heureuse en mes huit ans :  
+Maman, tu vois, je me camoufle !  
 
-Ce qui sera mon nouveau nid,
+Jardin si vaste, aux petits noms  
+A tous les coins de cet espace  
+Quand la nature et ses canons  
+Nous dictait la saison qui passe.  
 
-Ce grand jardin qui soudain s'ouvre !
-
- \
-L'été brillant chasse printemps,
-
-Je cours, je vole et je m'essouffle,
-
-Je suis heureuse en mes huit ans :
-
-Maman, tu vois, je me camoufle !
-
- \
-Jardin si vaste, aux petits noms
-
-A tous les coins de cet espace
-
-Quand la nature et ses canons
-
-Nous dictait la saison qui passe.
-
- \
-Là-bas mon plus beau souvenir
-
-Pour que je rêve et je renaisse
-
-Insouciante à mon avenir,
-
-Courir, vivante, à ma jeunesse.
+Là-bas mon plus beau souvenir  
+Pour que je rêve et je renaisse  
+Insouciante à mon avenir,  
+Courir, vivante, à ma jeunesse.  

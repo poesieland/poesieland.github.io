@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je t'offre cette rose
+Je t'offre cette rose  
+D'un amour insensé,  
+D'un amour qui s'impose,  
+D'un amour tout tracé.  
 
-D'un amour insensé,
+Je t'offre cette mûre  
+Comme douce saveur,  
+Comme nouvelle armure,  
+Comme mon fruit sauveur.  
 
-D'un amour qui s'impose,
+Je t'offre cette branche,  
+C'est le reflet du temps,  
+C'est sève qui s'épanche,  
+C'est notre rêve, attends...  
 
-D'un amour tout tracé.
-
- \
-Je t'offre cette mûre
-
-Comme douce saveur,
-
-Comme nouvelle armure,
-
-Comme mon fruit sauveur.
-
- \
-Je t'offre cette branche,
-
-C'est le reflet du temps,
-
-C'est sève qui s'épanche,
-
-C'est notre rêve, attends...
-
- \
-Je t'offre un monde, inspire
-
-Et contemple avec moi,
-
-Un bonheur qui soupire,
-
-Je t'offre son émoi !
+Je t'offre un monde, inspire  
+Et contemple avec moi,  
+Un bonheur qui soupire,  
+Je t'offre son émoi !  

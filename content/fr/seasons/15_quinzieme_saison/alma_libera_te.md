@@ -10,32 +10,20 @@ acrostiche = "Alma, libera te"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Âme libre, envole un songe :  
+L'éclat brisé vers les cieux  
+Murmure, lueur prolonge  
+Le voile mouillé des yeux.  
 
-Âme libre, envole un songe :
+L'encens berce la narine  
+Intense d'un nouveau chœur ;  
+Bonté, le soleil s'incline  
+Au vitrail toujours vainqueur  
 
-L'éclat brisé vers les cieux
-
-Murmure, lueur prolonge
-
-Le voile mouillé des yeux.
-
- \
-L'encens berce la narine
-
-Intense d'un nouveau chœur ;
-
-Bonté, le soleil s'incline
-
-Au vitrail toujours vainqueur
-
- \
-Ravivé d'éclat : prière
-
-Art, cet ultime moment.
-
-Trait d'ineffable lumière
-
-En rêve, pas seulement.
+Ravivé d'éclat : prière  
+Art, cet ultime moment.  
+Trait d'ineffable lumière  
+En rêve, pas seulement.  
 
 {{% callout style="primary" %}}
 "Ame, libère-toi" en italien.

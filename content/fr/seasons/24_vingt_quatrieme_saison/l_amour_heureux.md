@@ -9,29 +9,17 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "14 février : Saint-Valentin" ]
 +++
+Partage au temps qui passe  
+Tes souvenirs joyeux,  
+Comme l'amour enlace  
+Et brille au fond des yeux.  
 
-Partage au temps qui passe
+Je suis ta valentine  
+Au doux soleil couchant,  
+Chantonne ma comptine,  
+Inventons notre chant !  
 
-Tes souvenirs joyeux,
-
-Comme l'amour enlace
-
-Et brille au fond des yeux.
-
- \
-Je suis ta valentine
-
-Au doux soleil couchant,
-
-Chantonne ma comptine,
-
-Inventons notre chant !
-
- \
-Partage chaque rêve,
-
-L'amour est océans,
-
-La vie est-elle brève ?
-
-Vivons heureux, céans !
+Partage chaque rêve,  
+L'amour est océans,  
+La vie est-elle brève ?  
+Vivons heureux, céans !  

@@ -22,73 +22,42 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots débuts
+Les mots débuts  
+Pour tout décrire,  
+Les mots rébus  
+Qui font sourire.  
 
-Pour tout décrire,
+Et tour à tour  
+Les mots à thème  
+Puis sans atour  
+Tout en soi-même.  
 
-Les mots rébus
+Les mots liés  
+Mis en spectacle,  
+Puis oubliés,  
+Dits par l'oracle.  
 
-Qui font sourire.
+Les mots sont puits,  
+Les mots sont chute,  
+Les mots-sons, puis  
+Les mots en lutte.  
 
- \
-Et tour à tour
+Il faut nommer  
+Pour ne plus craindre,  
+Et puis gommer,  
+Et puis repeindre.  
 
-Les mots à thème
+Les mots sont ciel,  
+Les mots sont fleuve,  
+Dit, l'essentiel,  
+Sens de l'épreuve.  
 
-Puis sans atour
+Les mots sans fin,  
+Les mots soulignent,  
+Les mots afin  
+De briser lignes.  
 
-Tout en soi-même.
-
- \
-Les mots liés
-
-Mis en spectacle,
-
-Puis oubliés,
-
-Dits par l'oracle.
-
- \
-Les mots sont puits,
-
-Les mots sont chute,
-
-Les mots-sons, puis
-
-Les mots en lutte.
-
- \
-Il faut nommer
-
-Pour ne plus craindre,
-
-Et puis gommer,
-
-Et puis repeindre.
-
- \
-Les mots sont ciel,
-
-Les mots sont fleuve,
-
-Dit, l'essentiel,
-
-Sens de l'épreuve.
-
- \
-Les mots sans fin,
-
-Les mots soulignent,
-
-Les mots afin
-
-De briser lignes.
-
- \
-Il faut rêver
-
-De mots qui puissent
-
-Se relever
-
-Puis qui jaillissent !
+Il faut rêver  
+De mots qui puissent  
+Se relever  
+Puis qui jaillissent !  

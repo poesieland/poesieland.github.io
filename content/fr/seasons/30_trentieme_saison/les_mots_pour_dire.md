@@ -21,46 +21,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots cassés
+Les mots cassés  
+Qu'on raccommode,  
+Les mots lassés  
+Sur la commode ;  
 
-Qu'on raccommode,
+Les mots clairs, bleus,  
+Soudain frémissent,  
+Les mots sableux  
+Sous la dent crissent.  
 
-Les mots lassés
+Droits, foudroyés,  
+Les mots d'orage  
+Et dévoyés  
+Les mots garage.  
 
-Sur la commode ;
+Les mots entiers  
+Comme vandales  
+Sur les sentiers  
+Juste en sandales.  
 
- \
-Les mots clairs, bleus,
-
-Soudain frémissent,
-
-Les mots sableux
-
-Sous la dent crissent.
-
- \
-Droits, foudroyés,
-
-Les mots d'orage
-
-Et dévoyés
-
-Les mots garage.
-
- \
-Les mots entiers
-
-Comme vandales
-
-Sur les sentiers
-
-Juste en sandales.
-
- \
-Les mots pour toi,
-
-Les mots sur terre,
-
-Trouver son toit,
-
-Dire ou se taire.
+Les mots pour toi,  
+Les mots sur terre,  
+Trouver son toit,  
+Dire ou se taire.  

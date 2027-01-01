@@ -8,49 +8,29 @@ tags = ["saisons", "2025", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Exubérance  
+Au monde ouvert,  
+Tant de fragrance  
+Et tant de vert !  
 
-Exubérance
+Chaque arbre donne  
+D'ombre sa part,  
+Printemps résonne,  
+Joli départ !  
 
-Au monde ouvert,
+Les coeurs bohèmes  
+Choisissent nid  
+De chants qui sèment  
+Brins d'infini !  
 
-Tant de fragrance
+De place en place[^1]  
+Tout est joyeux,  
+Partout palace  
+Doux pour les yeux !  
 
-Et tant de vert !
-
- \
-Chaque arbre donne
-
-D'ombre sa part,
-
-Printemps résonne,
-
-Joli départ !
-
- \
-Les coeurs bohèmes
-
-Choisissent nid
-
-De chants qui sèment
-
-Brins d'infini !
-
- \
-De place en place[^1]
-
-Tout est joyeux,
-
-Partout palace
-
-Doux pour les yeux !
-
- \
-Plume légère,
-
-Discrets chineurs,
-
-Chaque jour gère
-
-Temps de bonheurs.
+Plume légère,  
+Discrets chineurs,  
+Chaque jour gère  
+Temps de bonheurs.  
 
 [^1]: Clin d'oeil à la [quinzième saison](../15_quinzieme_saison/).

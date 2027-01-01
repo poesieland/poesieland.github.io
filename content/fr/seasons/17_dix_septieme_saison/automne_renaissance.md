@@ -8,29 +8,17 @@ tags = ["saisons", "2008", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+L'automne est atomique  
+De feuilles, de couleurs ;  
+La nature en panique :  
+Prête à verser ses pleurs.  
 
-L'automne est atomique
+Etend tes voiles troubles  
+Des moments incertains,  
+Saison ! Aux âmes doubles  
+Frissonnants tes matins.  
 
-De feuilles, de couleurs ;
-
-La nature en panique :
-
-Prête à verser ses pleurs.
-
- \
-Etend tes voiles troubles
-
-Des moments incertains,
-
-Saison ! Aux âmes doubles
-
-Frissonnants tes matins.
-
- \
-Automne, renaissance
-
-Des verts, des ors, des coeurs.
-
-Le poète a l'essence
-
-Des festins neufs vainqueurs.
+Automne, renaissance  
+Des verts, des ors, des coeurs.  
+Le poète a l'essence  
+Des festins neufs vainqueurs.  

@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui cherche
+Gare au chat qui cherche  
+A combler sa faim,  
+Au balcon se perche  
+Puis s'enfuit sans fin !  
 
-A combler sa faim,
+Petite minette,  
+Tu fus nôtre un soir,  
+N'étais-tu pas prête ?  
+Tu fuis de nous voir !  
 
-Au balcon se perche
-
-Puis s'enfuit sans fin !
-
- \
-Petite minette,
-
-Tu fus nôtre un soir,
-
-N'étais-tu pas prête ?
-
-Tu fuis de nous voir !
-
- \
-Gare au chat sauvage,
-
-Cadeau de l'été,
-
-Sois un peu plus sage,
-
-Ne veux-tu rester ?
+Gare au chat sauvage,  
+Cadeau de l'été,  
+Sois un peu plus sage,  
+Ne veux-tu rester ?  

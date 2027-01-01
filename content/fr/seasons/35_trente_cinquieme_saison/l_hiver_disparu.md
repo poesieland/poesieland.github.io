@@ -24,37 +24,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Si demain l'hiver disparaît
+Si demain l'hiver disparaît  
+Regretteras-tu son folklore ?  
+Je ne sais si le coeur est prêt  
+Et si ce serait indolore.  
 
-Regretteras-tu son folklore ?
+Si demain disparaît l'hiver  
+Plus de lainage, plus d'écharpe,  
+Plus de givre pour masquer vert,  
+On n'entendra plus comme harpe  
 
-Je ne sais si le coeur est prêt
+La neige... Puis l'étrange roi  
+Ne viendrait plus livrer sa hotte,  
+Il ne ferait plus assez froid  
+Pour la fourrure et pour la botte.  
 
-Et si ce serait indolore.
-
- \
-Si demain disparaît l'hiver
-
-Plus de lainage, plus d'écharpe,
-
-Plus de givre pour masquer vert,
-
-On n'entendra plus comme harpe
-
- \
-La neige... Puis l'étrange roi
-
-Ne viendrait plus livrer sa hotte,
-
-Il ne ferait plus assez froid
-
-Pour la fourrure et pour la botte.
-
- \
-Souvenirs d'enfants abolis,
-
-Le jour est court, un doux marasme,
-
-C'est ton présent, toi qui me lis
-
-Ou peut-être est-ce mon fantasme ?
+Souvenirs d'enfants abolis,  
+Le jour est court, un doux marasme,  
+C'est ton présent, toi qui me lis  
+Ou peut-être est-ce mon fantasme ?  

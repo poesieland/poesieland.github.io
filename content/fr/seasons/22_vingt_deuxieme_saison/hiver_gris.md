@@ -8,38 +8,22 @@ tags = ["saisons", "nature", "2024", "tétrasyllabe", "refrain"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+En gris souris  
+Quand la nuée  
+Aux jours aigris  
+Est conspuée.  
 
-En gris souris
+En gris mineur  
+Le jour s'arrête  
+D'un air chineur  
+Et fait la tête.  
 
-Quand la nuée
+En gris floqué  
+Onde flottante  
+Au ciel toqué  
+M'est étonnante.  
 
-Aux jours aigris
-
-Est conspuée.
-
- \
-En gris mineur
-
-Le jour s'arrête
-
-D'un air chineur
-
-Et fait la tête.
-
- \
-En gris floqué
-
-Onde flottante
-
-Au ciel toqué
-
-M'est étonnante.
-
- \
-En gris sans fin
-
-L'hiver oublie
-
-Couleur couffin
-
-D'ombre pâlie.
+En gris sans fin  
+L'hiver oublie  
+Couleur couffin  
+D'ombre pâlie.  

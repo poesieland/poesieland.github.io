@@ -9,23 +9,15 @@ acrostiche = "Mon amant"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Mon amant, berce musique  
+Ode à ce si doux passé,  
+Nais en moi quand nostalgique,  
+Ardent mon cœur s'est blessé.  
 
-Mon amant, berce musique
-
-Ode à ce si doux passé,
-
-Nais en moi quand nostalgique,
-
-Ardent mon cœur s'est blessé.
-
- \
-Mime la douceur ancienne
-
-A l'ombre des mots fanés,
-
-Nais en moi quand devient tienne
-
-Trace des cœurs surannés.
+Mime la douceur ancienne  
+A l'ombre des mots fanés,  
+Nais en moi quand devient tienne  
+Trace des cœurs surannés.  
 
 {{% callout style="primary" %}}
 Acrostiche : Mon amant.

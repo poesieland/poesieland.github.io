@@ -8,38 +8,22 @@ tags = ["nature", "2025", "dissyllabe"]
 verseLength = 2
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Brouillard  
+Aux cimes   
+Brouille art  
+Et rimes.  
 
-Brouillard
+Brumeux  
+Fantômes,  
+Brume, eux,  
+Cent tomes !  
 
-Aux cimes 
+Entiers  
+Ces contes,  
+Sentiers   
+Se montent.  
 
-Brouille art
-
-Et rimes.
-
- \
-Brumeux
-
-Fantômes,
-
-Brume, eux,
-
-Cent tomes !
-
- \
-Entiers
-
-Ces contes,
-
-Sentiers 
-
-Se montent.
-
- \
-Tout blanc
-
-Soupire
-
-Ciel lent,
-
-Respire.
+Tout blanc  
+Soupire  
+Ciel lent,  
+Respire.  

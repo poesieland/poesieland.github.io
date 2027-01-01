@@ -23,30 +23,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Tout s'éteint tour à tour,
+Tout s'éteint tour à tour,  
+Le ciel encor flamboie,  
+Un reflet fait le tour,  
+L'espace montré ploie,  
 
-Le ciel encor flamboie,
+Le ciel libère un chant  
+Calme sans escarmouche,  
+De nouveau le couchant  
+Me laisse sur la touche.  
 
-Un reflet fait le tour,
-
-L'espace montré ploie,
-
- \
-Le ciel libère un chant
-
-Calme sans escarmouche,
-
-De nouveau le couchant
-
-Me laisse sur la touche.
-
- \
-Et l'ombre et la tiédeur
-
-Règneront sur la terre,
-
-Caresse sans ardeur,
-
-Plus rien n'est à parfaire.
+Et l'ombre et la tiédeur  
+Règneront sur la terre,  
+Caresse sans ardeur,  
+Plus rien n'est à parfaire.  
 
 {{< figure src="/images/soir_parfait_21_0.jpg" title="Mont des Cats, 2024" caption="Le 30 juillet" >}}

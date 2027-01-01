@@ -8,38 +8,22 @@ tags = ["nature", "attitudes", "2024", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le vent sans fin  
+Frappe à ma porte,  
+Creuse couffin  
+Et m'y déporte !  
 
-Le vent sans fin
+Tel un Vermeer  
+Avant l'orage  
+Le ciel est mer,  
+Remous sauvage.  
 
-Frappe à ma porte,
+Puis sur trois tons  
+Le vent miroite  
+Bouts de cartons,  
+Débris de boîte.  
 
-Creuse couffin
-
-Et m'y déporte !
-
- \
-Tel un Vermeer
-
-Avant l'orage
-
-Le ciel est mer,
-
-Remous sauvage.
-
- \
-Puis sur trois tons
-
-Le vent miroite
-
-Bouts de cartons,
-
-Débris de boîte.
-
- \
-Fait orpailleur
-
-Et moins lugubre
-
-Le vent railleur
-
-Seul, élucubre !
+Fait orpailleur  
+Et moins lugubre  
+Le vent railleur  
+Seul, élucubre !  

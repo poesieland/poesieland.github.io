@@ -21,46 +21,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots bousculent,
+Les mots bousculent,  
+Je ne sais pas,  
+Les mots basculent,  
+Vie à trépas.  
 
-Je ne sais pas,
+Coups qu'on assène,  
+Les mots marteaux,  
+Et sur la Seine  
+Les mots bateaux.  
 
-Les mots basculent,
+Les mots qui touchent,  
+Les mots lampions,  
+En escarmouches  
+Les mots champions.  
 
-Vie à trépas.
+Tombés du livre  
+Mots à chérir  
+Comme on se livre  
+Sans coup férir.  
 
- \
-Coups qu'on assène,
-
-Les mots marteaux,
-
-Et sur la Seine
-
-Les mots bateaux.
-
- \
-Les mots qui touchent,
-
-Les mots lampions,
-
-En escarmouches
-
-Les mots champions.
-
- \
-Tombés du livre
-
-Mots à chérir
-
-Comme on se livre
-
-Sans coup férir.
-
- \
-Les mots comètes,
-
-Roses des vents,
-
-Les mots s'y mettent,
-
-Les mots vivants !
+Les mots comètes,  
+Roses des vents,  
+Les mots s'y mettent,  
+Les mots vivants !  

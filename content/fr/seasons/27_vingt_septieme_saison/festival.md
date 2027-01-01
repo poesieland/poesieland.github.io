@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Estival
+Estival  
+Affabule  
+Festival  
+Dans sa bulle.  
 
-Affabule
+Terminé  
+Temps scolaire,  
+Ranimé  
+Ciel solaire.  
 
-Festival
+On fera  
+Tôt la fête,  
+Tout sera  
+Gai, qui pète !  
 
-Dans sa bulle.
-
- \
-Terminé
-
-Temps scolaire,
-
-Ranimé
-
-Ciel solaire.
-
- \
-On fera
-
-Tôt la fête,
-
-Tout sera
-
-Gai, qui pète !
-
- \
-Viens, festif,
-
-Fol t'aspire
-
-L'été vif
-
-Dans sa spire !
+Viens, festif,  
+Fol t'aspire  
+L'été vif  
+Dans sa spire !  

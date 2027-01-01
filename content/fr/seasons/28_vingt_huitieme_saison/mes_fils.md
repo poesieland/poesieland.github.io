@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Ils ont rejoint la grande école
+Ils ont rejoint la grande école  
+Tout souriants comme des rois ;  
+Tous en piste, l'avion décolle,  
+Soleil et vents parfaits je crois.  
 
-Tout souriants comme des rois ;
+Je me souviens des bricolages  
+En maternelle, tout joyeux ;  
+Ils se succèdent, tous les âges,  
+Gardent l'étincelle en leurs yeux.  
 
-Tous en piste, l'avion décolle,
-
-Soleil et vents parfaits je crois.
-
- \
-Je me souviens des bricolages
-
-En maternelle, tout joyeux ;
-
-Ils se succèdent, tous les âges,
-
-Gardent l'étincelle en leurs yeux.
-
- \
-Quand les enfants deviennent hommes
-
-Je les regarde avec fierté,
-
-Les réussites font des sommes
-
-Vers, sereine, la liberté.
+Quand les enfants deviennent hommes  
+Je les regarde avec fierté,  
+Les réussites font des sommes  
+Vers, sereine, la liberté.  

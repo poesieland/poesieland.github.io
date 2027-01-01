@@ -9,38 +9,22 @@ info = "Métrique variable : 5, 3."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Elle fait plic, ploc,  
+Tambourine,  
+Chaque goutte, choc,  
+Plus coquine ;  
 
-Elle fait plic, ploc,
+La pluie, oh voici  
+La déesse,  
+La pluie, oh merci,  
+Le temps presse !  
 
-Tambourine,
+Elle fait tam, tam  
+Sur les routes  
+Et soudain ramdam,  
+Tant de gouttes !  
 
-Chaque goutte, choc,
-
-Plus coquine ;
-
- \
-La pluie, oh voici
-
-La déesse,
-
-La pluie, oh merci,
-
-Le temps presse !
-
- \
-Elle fait tam, tam
-
-Sur les routes
-
-Et soudain ramdam,
-
-Tant de gouttes !
-
- \
-La pluie, oh guéris,
-
-Tout s'enchante !
-
-La pluie, oh souris,
-
-Et je chante !
+La pluie, oh guéris,  
+Tout s'enchante !  
+La pluie, oh souris,  
+Et je chante !  

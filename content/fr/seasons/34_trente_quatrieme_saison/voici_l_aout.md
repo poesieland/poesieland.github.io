@@ -30,37 +30,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Voici le mois vibrant
+Voici le mois vibrant  
+De promesse tenue,  
+Voici l'août qui se rend  
+Comme mère venue ;  
 
-De promesse tenue,
+Voici le mois plus lourd  
+De projets qu'on accueille,  
+Le soir déjà plus court,  
+Voici l'août qui s'effeuille ;  
 
-Voici l'août qui se rend
+Crissant comme juillet  
+Voici l'août qui s'annonce  
+Tout âpre, peu douillet  
+Et qui me dit : renonce !  
 
-Comme mère venue ;
-
- \
-Voici le mois plus lourd
-
-De projets qu'on accueille,
-
-Le soir déjà plus court,
-
-Voici l'août qui s'effeuille ;
-
- \
-Crissant comme juillet
-
-Voici l'août qui s'annonce
-
-Tout âpre, peu douillet
-
-Et qui me dit : renonce !
-
- \
-Tout va s'évaporer,
-
-Même les amours blondes,
-
-Août va tout dévorer,
-
-Reflet d'entre deux mondes.
+Tout va s'évaporer,  
+Même les amours blondes,  
+Août va tout dévorer,  
+Reflet d'entre deux mondes.  

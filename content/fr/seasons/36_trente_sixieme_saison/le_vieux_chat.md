@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat cardiaque,
+Gare au chat cardiaque,  
+Tes mois sont comptés :  
+Comme le zodiaque  
+Brûlent tes étés  
 
-Tes mois sont comptés :
+Puis tes hivers gèlent ;  
+Chaque jour grisant  
+De tes membres frêles  
+Chasse ennui pesant.  
 
-Comme le zodiaque
-
-Brûlent tes étés
-
- \
-Puis tes hivers gèlent ;
-
-Chaque jour grisant
-
-De tes membres frêles
-
-Chasse ennui pesant.
-
- \
-Avec insistance
-
-Miaule doucement,
-
-Le ciel à distance
-
-Descend sûrement.
+Avec insistance  
+Miaule doucement,  
+Le ciel à distance  
+Descend sûrement.  

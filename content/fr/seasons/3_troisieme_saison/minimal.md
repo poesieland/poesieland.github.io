@@ -8,38 +8,22 @@ tags = ["philosophie", "1997", "trisyllabe"]
 verseLength = 3
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Nuit sans bords  
+Ni substance,  
+Du dehors  
+L'inhérence :  
 
-Nuit sans bords
+La couleur  
+Tôt venue  
+Dans l'ardeur  
+De la vue.  
 
-Ni substance,
+Souvenir,  
+Vieille histoire ;  
+Revenir :  
+Neige noire.  
 
-Du dehors
-
-L'inhérence :
-
- \
-La couleur
-
-Tôt venue
-
-Dans l'ardeur
-
-De la vue.
-
- \
-Souvenir,
-
-Vieille histoire ;
-
-Revenir :
-
-Neige noire.
-
- \
-Cœur trompé,
-
-L'aventure.
-
-Estompé,
-
-Démesure.
+Cœur trompé,  
+L'aventure.  
+Estompé,  
+Démesure.  

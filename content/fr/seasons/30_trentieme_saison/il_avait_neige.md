@@ -21,31 +21,20 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il avait neigé ce matin,
+Il avait neigé ce matin,  
+Grains poudreux qui ne s'agglomèrent,  
+On dirait presque du satin ;  
+Là ! Des empreintes s'énumèrent.  
 
-Grains poudreux qui ne s'agglomèrent,
+Doucement bruissent les sapins  
+Balancés comme une prière,  
+Il avait neigé, les lapins  
+Détalent, piquants de lumière.  
 
-On dirait presque du satin ;
-
-Là ! Des empreintes s'énumèrent.
-
- \
-Doucement bruissent les sapins
-
-Balancés comme une prière,
-
-Il avait neigé, les lapins
-
-Détalent, piquants de lumière.
-
- \
-Il avait neigé, l'hiver clair
-
-Chantonne : revoici l'enfance,
-
-Ecoute, tu connais cet air,
-
-Il avait neigé l'innocence.
+Il avait neigé, l'hiver clair  
+Chantonne : revoici l'enfance,  
+Ecoute, tu connais cet air,  
+Il avait neigé l'innocence.  
 
 {{% callout style="primary" %}}
 Reprise du premier vers d'un [poème de la deuxième saison](../2_deuxieme_saison/neige).

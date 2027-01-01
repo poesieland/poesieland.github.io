@@ -9,41 +9,25 @@ acrostiche = "J'ai perdu ton image"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+J'ai perdu ton image  
+Au-delà du miroir ;  
+Insensible le soir  
+Prié par un cœur sage.  
 
-J'ai perdu ton image
+Et l'hiver dit : l'été  
+Rêve derrière un voile  
+Dessinant chaque étoile,  
+Un silence accepté.  
 
-Au-delà du miroir ;
+Très loin vague lumière  
+Offense les yeux clos,  
+Nouvelle ambre de flots  
+Insensés en prière.  
 
-Insensible le soir
-
-Prié par un cœur sage.
-
- \
-Et l'hiver dit : l'été
-
-Rêve derrière un voile
-
-Dessinant chaque étoile,
-
-Un silence accepté.
-
- \
-Très loin vague lumière
-
-Offense les yeux clos,
-
-Nouvelle ambre de flots
-
-Insensés en prière.
-
- \
-Mais l'hiver sait qu'un cri
-
-Arrachera l'étoffe :
-
-Givre de chaque strophe
-
-Eclate à l'infini.
+Mais l'hiver sait qu'un cri  
+Arrachera l'étoffe :  
+Givre de chaque strophe  
+Eclate à l'infini.  
 
 {{% callout style="primary" %}}
 Acrostiche : J'ai perdu ton image.

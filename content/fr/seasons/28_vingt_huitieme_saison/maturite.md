@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Même si quelques-uns sont morts
+Même si quelques-uns sont morts  
+C'est le destin d'écosystèmes,  
+Les arbres n'ont pas de remords  
+Et chaque année ils se ressèment.  
 
-C'est le destin d'écosystèmes,
+Vers l'infini puis au-delà  
+Nous sommes faibles, malhabiles,  
+Comme branches en entrelac  
+Le temps nous brise, trop fragiles.  
 
-Les arbres n'ont pas de remords
-
-Et chaque année ils se ressèment.
-
- \
-Vers l'infini puis au-delà
-
-Nous sommes faibles, malhabiles,
-
-Comme branches en entrelac
-
-Le temps nous brise, trop fragiles.
-
- \
-Voici, pirate sabordé
-
-L'automne, il jaunit puis rougeoie ;
-
-Mature, un coeur ose aborder
-
-Sa seconde jeunesse en joie.
+Voici, pirate sabordé  
+L'automne, il jaunit puis rougeoie ;  
+Mature, un coeur ose aborder  
+Sa seconde jeunesse en joie.  

@@ -26,19 +26,12 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "31 octobre : Halloween / Samain"
 ---
-Il est si tôt, grand-père,
+Il est si tôt, grand-père,  
+Es-tu sûr que tu pars ?  
+Si les deux font la paire  
+Le coeur et l'âme épars  
 
-Es-tu sûr que tu pars ?
-
-Si les deux font la paire
-
-Le coeur et l'âme épars
-
- \
-Ne souffriront d'opprobre
-
-Pour se perdre en chemin.
-
-Le dernier jour d'octobre
-
-Tend ses doigts à Samain.
+Ne souffriront d'opprobre  
+Pour se perdre en chemin.  
+Le dernier jour d'octobre  
+Tend ses doigts à Samain.  

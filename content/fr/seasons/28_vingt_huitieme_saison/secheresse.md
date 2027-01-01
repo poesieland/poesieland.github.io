@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel moutonne,
+Le ciel moutonne,  
+Il ne pleut pas,  
+Début d'automne,  
+Vie à trépas.  
 
-Il ne pleut pas,
+La terre est sèche  
+Et tout jaunit,  
+Partout la dèche  
+A l'infini.  
 
-Début d'automne,
-
-Vie à trépas.
-
- \
-La terre est sèche
-
-Et tout jaunit,
-
-Partout la dèche
-
-A l'infini.
-
- \
-On se résigne
-
-Pour l'avenir,
-
-Du ciel un signe
-
-Puisse advenir !
+On se résigne  
+Pour l'avenir,  
+Du ciel un signe  
+Puisse advenir !  

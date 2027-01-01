@@ -9,47 +9,27 @@ verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Lorraine" ]
 +++
+On a repeint jaune  
+Ma verte maison  
+Et donné l'aumône  
+A mon oraison.  
 
-On a repeint jaune
+Puis sur la colline  
+Le vent de l'espoir  
+Dresse ma comptine  
+A l'âme du soir.  
 
-Ma verte maison
+Les mots de l'enfance  
+Furent prononcés  
+Pour bercer ma danse  
+Et mes pas lassés.  
 
-Et donné l'aumône
+On l'a découverte  
+Et cachée aussi :  
+La porte entr'ouverte,  
+Fermée à demi...  
 
-A mon oraison.
-
- \
-Puis sur la colline
-
-Le vent de l'espoir
-
-Dresse ma comptine
-
-A l'âme du soir.
-
- \
-Les mots de l'enfance
-
-Furent prononcés
-
-Pour bercer ma danse
-
-Et mes pas lassés.
-
- \
-On l'a découverte
-
-Et cachée aussi :
-
-La porte entr'ouverte,
-
-Fermée à demi...
-
- \
-Senteur oubliée
-
-Comme un vieux refrain :
-
-Songe relié,
-
-Livre de dessein.
+Senteur oubliée  
+Comme un vieux refrain :  
+Songe relié,  
+Livre de dessein.  

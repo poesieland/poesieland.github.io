@@ -9,41 +9,25 @@ acrostiche = "Plus près, plus vrai"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Prononcé le poème  
+Livre ses accents doux,  
+Un cœur a dit : je t'aime,  
+Soyez plus près, si vous  
 
-Prononcé le poème
+Permettez l'incartade :  
+Relisez ces chemins  
+Etrange promenade,  
+Scrutez les lendemains !  
 
-Livre ses accents doux,
+Par une âme sereine  
+Les thèmes, jeux rieurs  
+Unissent l'heure pleine  
+Sans quêter les bonheurs...  
 
-Un cœur a dit : je t'aime,
-
-Soyez plus près, si vous
-
- \
-Permettez l'incartade :
-
-Relisez ces chemins
-
-Etrange promenade,
-
-Scrutez les lendemains !
-
- \
-Par une âme sereine
-
-Les thèmes, jeux rieurs
-
-Unissent l'heure pleine
-
-Sans quêter les bonheurs...
-
- \
-Vers l'inconnu sincère
-
-Rêve si lui plaira
-
-Accostera sur terre,
-
-Intense, charmera !
+Vers l'inconnu sincère  
+Rêve si lui plaira  
+Accostera sur terre,  
+Intense, charmera !  
 
 {{% callout style="primary" %}}
 Acrostiche : Plus près, plus vrai.

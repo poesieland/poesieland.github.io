@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Comme on tourne une page,
+Comme on tourne une page,  
+On remise oripeau,  
+On change de cépage,  
+On change de drapeau.  
 
-On remise oripeau,
+Comme on devient adulte,  
+Comme on prend son essor,  
+On renverse le culte,  
+On fait mentir le sort.  
 
-On change de cépage,
+Comme on brûle jeunesse,  
+Comme on change d'un coup  
+Puis qu'au printemps renaisse  
+Dans les champs le coucou.  
 
-On change de drapeau.
-
- \
-Comme on devient adulte,
-
-Comme on prend son essor,
-
-On renverse le culte,
-
-On fait mentir le sort.
-
- \
-Comme on brûle jeunesse,
-
-Comme on change d'un coup
-
-Puis qu'au printemps renaisse
-
-Dans les champs le coucou.
-
- \
-Comme monte la sève
-
-Au bourgeon dans son pli,
-
-Comme on caresse rêve
-
-Et puis tout s'accomplit !
+Comme monte la sève  
+Au bourgeon dans son pli,  
+Comme on caresse rêve  
+Et puis tout s'accomplit !  

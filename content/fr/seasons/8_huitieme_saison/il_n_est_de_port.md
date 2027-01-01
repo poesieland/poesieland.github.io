@@ -9,32 +9,20 @@ acrostiche = "Il n'est de port"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Il n'est de port pour accoster :  
+L'âme sait que l'autre rivage  
+Nu, dévoile pour exister  
+En ses flots l'invisible image.  
 
-Il n'est de port pour accoster :
+Sur le mensonge, les chagrins  
+Tombe le sable au vent céleste,  
+D'un souffle rassemble ses grains ;  
+Eternel cycle, le cœur reste.  
 
-L'âme sait que l'autre rivage
-
-Nu, dévoile pour exister
-
-En ses flots l'invisible image.
-
- \
-Sur le mensonge, les chagrins
-
-Tombe le sable au vent céleste,
-
-D'un souffle rassemble ses grains ;
-
-Eternel cycle, le cœur reste.
-
- \
-Pas de remords, pas de retour :
-
-Offrir la mer incantatoire,
-
-Route sans guide en son atour
-
-Tourmenté... traces de mémoire.
+Pas de remords, pas de retour :  
+Offrir la mer incantatoire,  
+Route sans guide en son atour  
+Tourmenté... traces de mémoire.  
 
 {{% callout style="primary" %}}
 Acrostiche : Il n'est de port.

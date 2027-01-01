@@ -9,29 +9,17 @@ info = "Métrique variable : 3, 2."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Blancs, gris, bleus  
+Nuages  
+Fabuleux  
+Passages.  
 
-Blancs, gris, bleus
+Gris, bleus, blancs  
+Mes rêves,  
+Fols élans  
+S'élèvent.  
 
-Nuages
-
-Fabuleux
-
-Passages.
-
- \
-Gris, bleus, blancs
-
-Mes rêves,
-
-Fols élans
-
-S'élèvent.
-
- \
-Bleus, blancs, gris
-
-Paisibles,
-
-Cieux épris,
-
-Miscibles.
+Bleus, blancs, gris  
+Paisibles,  
+Cieux épris,  
+Miscibles.  

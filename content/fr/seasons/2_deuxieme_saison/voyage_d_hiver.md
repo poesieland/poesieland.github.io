@@ -11,38 +11,22 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Décembre ouvre sa porte"
 wordcloud = "Décembre ouvre porte"
 +++
+Le souvenir s'enfuit  
+Quand le matin se brouille  
+Et dans mon cœur aussi  
+L'automne en fin se mouille.  
 
-Le souvenir s'enfuit
+Puis dans le ciel plus clair  
+Décembre ouvre sa porte,  
+Dans le début d'hiver  
+La lune semble morte.  
 
-Quand le matin se brouille
+L'air pâle est mon bonheur  
+En plaisir de voyage,  
+Le Nord dans sa fraîcheur  
+Crée un nouveau passage.  
 
-Et dans mon cœur aussi
-
-L'automne en fin se mouille.
-
- \
-Puis dans le ciel plus clair
-
-Décembre ouvre sa porte,
-
-Dans le début d'hiver
-
-La lune semble morte.
-
- \
-L'air pâle est mon bonheur
-
-En plaisir de voyage,
-
-Le Nord dans sa fraîcheur
-
-Crée un nouveau passage.
-
- \
-Je prendrai le bateau
-
-Vers le pays de glace,
-
-En univers si beau
-
-J'y trouverai ma place.
+Je prendrai le bateau  
+Vers le pays de glace,  
+En univers si beau  
+J'y trouverai ma place.  

@@ -24,13 +24,10 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: Juin
 wordcloud: Juin
 ---
-Joignant les chants aux fruits, rieur, prince héritier
-
-Unit d'un souffle bleu les deux saisons nubiles,
-
-Il grandit sans tuteur vers les faîtes habiles,
-
-Noceur, et puis s'en va quand se projette, entier.
+Joignant les chants aux fruits, rieur, prince héritier  
+Unit d'un souffle bleu les deux saisons nubiles,  
+Il grandit sans tuteur vers les faîtes habiles,  
+Noceur, et puis s'en va quand se projette, entier.  
 
 {{% callout style="primary" %}}
 Acrostiche : Juin.

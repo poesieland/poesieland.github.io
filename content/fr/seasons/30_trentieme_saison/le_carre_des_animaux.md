@@ -21,32 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Au dernier rang du cimetière
+Au dernier rang du cimetière  
+Un petit carré de couleur  
+Pour contenir la peine entière  
+Souvent étreinte de douleur.  
 
-Un petit carré de couleur
+On jette comme on incinère  
+Echo d'aboi, vibre un ronron,  
+Un défilé qui s'énumère  
+Et comme cendre vole en rond.  
 
-Pour contenir la peine entière
-
-Souvent étreinte de douleur.
-
- \
-On jette comme on incinère
-
-Echo d'aboi, vibre un ronron,
-
-Un défilé qui s'énumère
-
-Et comme cendre vole en rond.
-
- \
-Au dernier rang il n'est de foule,
-
-C'est le carré des animaux,
-
-Un de parti, mon coeur refoule
-
-L'habitude de certains mots.
-
-{{% callout style="primary" %}}
-{{% include "../../includes/au_dernier_rang_du_cimetiere" hidefirstheading %}}
-{{% /callout %}}
+Au dernier rang il n'est de foule,  
+C'est le carré des animaux,  
+Un de parti, mon coeur refoule  
+L'habitude de certains mots.  

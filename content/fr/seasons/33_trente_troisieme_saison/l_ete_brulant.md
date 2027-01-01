@@ -24,33 +24,20 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'été brûlant s'enfonce
+L'été brûlant s'enfonce  
+Comme poignards maudits  
+Aux sous-bois interdits  
+Où verte feuille fonce  
 
-Comme poignards maudits
+Et s'accroche la ronce.  
+De poussière prédits  
+Les jours abasourdis  
+Cognent le ciel qui fronce.  
 
-Aux sous-bois interdits
+L'été s'est lamenté,  
+Puissant, désenchanté,  
+Le silence l'accule,  
 
-Où verte feuille fonce
-
- \
-Et s'accroche la ronce.
-
-De poussière prédits
-
-Les jours abasourdis
-
-Cognent le ciel qui fronce.
-
- \
-L'été s'est lamenté,
-
-Puissant, désenchanté,
-
-Le silence l'accule,
-
- \
-Minéral, chatoyant,
-
-Voici la canicule
-
-Qui rit, se déployant.
+Minéral, chatoyant,  
+Voici la canicule  
+Qui rit, se déployant.  

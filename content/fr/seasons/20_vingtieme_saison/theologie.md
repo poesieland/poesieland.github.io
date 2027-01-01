@@ -8,29 +8,17 @@ tags = ["philosophie", "2024", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+De ta voix docte et claire  
+Revivre le récit  
+De celui qui sur terre  
+S'est livré sans merci.  
 
-De ta voix docte et claire
+Si le doute dérange  
+Il emmène en miroir  
+Et le démon et l'ange  
+Murmurer au parloir.  
 
-Revivre le récit
-
-De celui qui sur terre
-
-S'est livré sans merci.
-
- \
-Si le doute dérange
-
-Il emmène en miroir
-
-Et le démon et l'ange
-
-Murmurer au parloir.
-
- \
-Ton coeur soudain s'enchante,
-
-Remarque murs épais
-
-Et poutres apparentes :
-
-Lieu d'étude et de paix.
+Ton coeur soudain s'enchante,  
+Remarque murs épais  
+Et poutres apparentes :  
+Lieu d'étude et de paix.  

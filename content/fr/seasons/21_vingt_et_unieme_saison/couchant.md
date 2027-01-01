@@ -10,31 +10,19 @@ pictures = ["2024"]
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le soleil se couche,  
+Lent, planeur,  
+La campagne attouche  
+L'air glaneur.  
 
-Le soleil se couche,
+Le soleil minaude  
+Tout comblé,  
+Le ciel baguenaude  
+Rassemblé.  
 
-Lent, planeur,
-
-La campagne attouche
-
-L'air glaneur.
-
- \
-Le soleil minaude
-
-Tout comblé,
-
-Le ciel baguenaude
-
-Rassemblé.
-
- \
-Le soleil trépasse
-
-Au couchant,
-
-Moment qui dépasse,
-
-Attachant.
+Le soleil trépasse  
+Au couchant,  
+Moment qui dépasse,  
+Attachant.  
 
 {{< figure src="/images/couchant_21_0.webp" title="2024" caption="Le 1er septembre" >}}

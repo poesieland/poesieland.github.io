@@ -23,64 +23,37 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'été,
+L'été,  
+Caresse,  
+Tenté,  
+Paresse.  
 
-Caresse,
+Un cri,  
+L'enfance  
+S'inscrit,  
+Cadence  
 
-Tenté,
+De choix,  
+De rêves,  
+De voix,  
+De brèves.  
 
-Paresse.
+Courir,  
+Marelle,  
+Venir,  
+Rebelle.  
 
- \
-Un cri,
+Nouer  
+Toute heure,  
+Jouer  
+Demeure.  
 
-L'enfance
+Plonger,  
+Sirène,  
+Léger  
+S'amène  
 
-S'inscrit,
-
-Cadence
-
- \
-De choix,
-
-De rêves,
-
-De voix,
-
-De brèves.
-
- \
-Courir,
-
-Marelle,
-
-Venir,
-
-Rebelle.
-
- \
-Nouer
-
-Toute heure,
-
-Jouer
-
-Demeure.
-
- \
-Plonger,
-
-Sirène,
-
-Léger
-
-S'amène
-
- \
-Le temps
-
-De vivre,
-
-Instants,
-
-Ciel ivre.
+Le temps  
+De vivre,  
+Instants,  
+Ciel ivre.  

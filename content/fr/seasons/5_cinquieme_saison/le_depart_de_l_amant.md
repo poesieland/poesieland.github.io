@@ -20,32 +20,20 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "D'après la chanson \"Con te partirò\" (Andrea Bocelli)"
 +++
+Avant de partir retiens-nous :  
+Nus sous le voile des paupières  
+Dans un murmure de lumières  
+Rêvons au creux des mots très doux.  
 
-Avant de partir retiens-nous :
+Ecoute : nos cœurs se ressemblent...  
+Attarde ton doigt sensitif !  
+Ah ! Ce départ, nos cœurs à vif ;  
+Noyés mon âme et mes yeux tremblent.  
 
-Nus sous le voile des paupières
-
-Dans un murmure de lumières
-
-Rêvons au creux des mots très doux.
-
- \
-Ecoute : nos cœurs se ressemblent...
-
-Attarde ton doigt sensitif !
-
-Ah ! Ce départ, nos cœurs à vif ;
-
-Noyés mon âme et mes yeux tremblent.
-
- \
-Dessine paroles d'espoir :
-
-Ravie en ton esprit je reste,
-
-Etreins-moi d'un ultime geste,
-
-Avant de partir, au revoir !
+Dessine paroles d'espoir :  
+Ravie en ton esprit je reste,  
+Etreins-moi d'un ultime geste,  
+Avant de partir, au revoir !  
 
 {{% callout style="primary" %}}
 Premier poème de mon recueil *En six lettres : t'aimer*.

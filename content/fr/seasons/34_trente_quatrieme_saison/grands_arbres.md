@@ -24,30 +24,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Bercez de vos branches
+Bercez de vos branches  
+Lendemains meilleurs,  
+Grands arbres, nos chances,  
+Grands arbres, veilleurs.  
 
-Lendemains meilleurs,
+Bercez de vos cimes  
+Rêves des oiseaux,  
+Bercez nids intimes,  
+Brindilles, roseaux.  
 
-Grands arbres, nos chances,
-
-Grands arbres, veilleurs.
-
- \
-Bercez de vos cimes
-
-Rêves des oiseaux,
-
-Bercez nids intimes,
-
-Brindilles, roseaux.
-
- \
-Grands arbres, nos pères
-
-Vous avaient plantés,
-
-Grands arbres, compères,
-
-Bercés, enchantés.
+Grands arbres, nos pères  
+Vous avaient plantés,  
+Grands arbres, compères,  
+Bercés, enchantés.  
 
 {{< figure src="/images/grands_arbres_34_0.jpg" title="Mont des Cats, 2026" caption="Le 17 juillet" >}}

@@ -8,29 +8,17 @@ tags = ["attitudes", "refrain", "2025", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le chat déchire  
+D'un miaulement,  
+Exprime l'ire  
+D'un feulement !  
 
-Le chat déchire
+Le chat sonore  
+A son humain  
+Réclame encore  
+Caresse, ô main !  
 
-D'un miaulement,
-
-Exprime l'ire
-
-D'un feulement !
-
- \
-Le chat sonore
-
-A son humain
-
-Réclame encore
-
-Caresse, ô main !
-
- \
-Le chat marmonne,
-
-Imite mots,
-
-Partout résonne...
-
-Quels animaux !
+Le chat marmonne,  
+Imite mots,  
+Partout résonne...  
+Quels animaux !  

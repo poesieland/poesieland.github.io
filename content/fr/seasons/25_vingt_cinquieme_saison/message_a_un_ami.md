@@ -8,29 +8,17 @@ tags = ["philosophie", "nature", "2025", "octosyllabe"]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Ami, dans un moment tragique  
+Avec la mer au bord des yeux  
+Ton coeur en son ressac plastique  
+Y noierait souvenirs envieux.  
 
-Ami, dans un moment tragique
+Comme se brise cri de mouette  
+Le coeur se fend dans sa douleur  
+Et ce qui pouvait être chouette  
+Ici n'a ni goût ni couleur.  
 
-Avec la mer au bord des yeux
-
-Ton coeur en son ressac plastique
-
-Y noierait souvenirs envieux.
-
- \
-Comme se brise cri de mouette
-
-Le coeur se fend dans sa douleur
-
-Et ce qui pouvait être chouette
-
-Ici n'a ni goût ni couleur.
-
- \
-Ami, quand le chagrin te ronge
-
-Ne va surtout pas voir la mer,
-
-Sur le récif la vague plonge
-
-Toute insensible au coeur amer.
+Ami, quand le chagrin te ronge  
+Ne va surtout pas voir la mer,  
+Sur le récif la vague plonge  
+Toute insensible au coeur amer.  

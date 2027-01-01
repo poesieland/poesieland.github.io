@@ -8,38 +8,22 @@ tags = ["philosophie", "2024", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Là gronde la mine,  
+Loin gronde la mer,  
+Sous un ciel amer  
+Salaire ou famine ?  
 
-Là gronde la mine,
+Là, le chevalet  
+Un pays structure,  
+Loin, c'est un murmure,  
+Ressac au galet.  
 
-Loin gronde la mer,
+Va dans les entrailles  
+Braver le danger  
+Afin de manger :  
+Maîtriser les failles.  
 
-Sous un ciel amer
-
-Salaire ou famine ?
-
- \
-Là, le chevalet
-
-Un pays structure,
-
-Loin, c'est un murmure,
-
-Ressac au galet.
-
- \
-Va dans les entrailles
-
-Braver le danger
-
-Afin de manger :
-
-Maîtriser les failles.
-
- \
-Un endroit mouvant !
-
-Sois sûr et rapide,
-
-Habile, intrépide,
-
-Va, reviens vivant !
+Un endroit mouvant !  
+Sois sûr et rapide,  
+Habile, intrépide,  
+Va, reviens vivant !  

@@ -9,47 +9,27 @@ description = "Gare au 🐈 **miaulant** / D'un cri qui détonne"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat miaulant  
+D'un cri qui détonne,  
+Un cri si violent,  
+Un cri qui m'étonne !  
 
-Gare au chat miaulant
+Oh, que c'est bruyant :  
+Oui, ma chatte est sourde,  
+Mon coeur pas fuyant  
+Mais je ne suis gourde :  
 
-D'un cri qui détonne,
+Pour garder repos  
+Nocturne on l'isole,  
+Tous ces cris d'appeaux,  
+Vite ! Camisole !  
 
-Un cri si violent,
+Gare au chat qui sourd,  
+Plus ne se maîtrise !  
+On reste, on accourt ?  
+Encore une crise ?  
 
-Un cri qui m'étonne !
-
- \
-Oh, que c'est bruyant :
-
-Oui, ma chatte est sourde,
-
-Mon coeur pas fuyant
-
-Mais je ne suis gourde :
-
- \
-Pour garder repos
-
-Nocturne on l'isole,
-
-Tous ces cris d'appeaux,
-
-Vite ! Camisole !
-
- \
-Gare au chat qui sourd,
-
-Plus ne se maîtrise !
-
-On reste, on accourt ?
-
-Encore une crise ?
-
- \
-Quand ne nous voit pas
-
-Et miaule à coeur fendre,
-
-Mon chat, tu frappas
-
-D'un cri, sans attendre !
+Quand ne nous voit pas  
+Et miaule à coeur fendre,  
+Mon chat, tu frappas  
+D'un cri, sans attendre !  

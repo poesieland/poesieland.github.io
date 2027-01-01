@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui croit
+Gare au chat qui croit  
+Que son bol est vide,  
+Car c'est lui le roi  
+Toujours plus avide !  
 
-Que son bol est vide,
+Si le chien gourmet  
+Lèche chaque miette  
+Le chat ne permet  
+Que nouvelle assiette !  
 
-Car c'est lui le roi
-
-Toujours plus avide !
-
- \
-Si le chien gourmet
-
-Lèche chaque miette
-
-Le chat ne permet
-
-Que nouvelle assiette !
-
- \
-Chaque jour soupir :
-
-Gare au chat qui clame
-
-Qu'il faut bol remplir
-
-Car c'est tout un drame !
+Chaque jour soupir :  
+Gare au chat qui clame  
+Qu'il faut bol remplir  
+Car c'est tout un drame !  

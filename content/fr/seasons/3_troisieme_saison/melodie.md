@@ -9,38 +9,22 @@ verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "D'après la musique des Quatre Saisons (Antonio Vivaldi)"
 +++
+L'âme s'illumine :  
+Les Quatre Saisons  
+Mieux qu'une comptine  
+Sont mes horizons.  
 
-L'âme s'illumine :
+Le Printemps repasse :  
+Quelques accords vifs  
+Que l'esprit ressasse  
+Tels des mots furtifs.  
 
-Les Quatre Saisons
+Dans la mélodie  
+Un vieux souvenir  
+S'étale, harmonie,  
+Langueur et désir.  
 
-Mieux qu'une comptine
-
-Sont mes horizons.
-
- \
-Le Printemps repasse :
-
-Quelques accords vifs
-
-Que l'esprit ressasse
-
-Tels des mots furtifs.
-
- \
-Dans la mélodie
-
-Un vieux souvenir
-
-S'étale, harmonie,
-
-Langueur et désir.
-
- \
-Chaque note m'ombre
-
-D'un cœur qui s'en va,
-
-Relevé plus sombre,
-
-Le silence est là.
+Chaque note m'ombre  
+D'un cœur qui s'en va,  
+Relevé plus sombre,  
+Le silence est là.  

@@ -23,34 +23,23 @@ acrostiche: Pansensoriel
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Présent pansensoriel
+Présent pansensoriel  
+Allé tout à la ronde :  
+Naître, renaître au monde  
+Si vivant, mémoriel.  
 
-Allé tout à la ronde :
+Est-ce une étreinte preste ?  
+Nature ou ciel, manant,  
+Souffle de maintenant  
+Offert, du temps le geste !  
 
-Naître, renaître au monde
-
-Si vivant, mémoriel.
-
- \
-Est-ce une étreinte preste ?
-
-Nature ou ciel, manant,
-
-Souffle de maintenant
-
-Offert, du temps le geste !
-
- \
-Recevoir la saison
-
-Ivre, j'en bois et goûte
-
-Eclat vibrant sans doute
-
-Libéré sans raison.
+Recevoir la saison  
+Ivre, j'en bois et goûte  
+Eclat vibrant sans doute  
+Libéré sans raison.  
 
 {{% callout style="primary" %}}
-Acrostiche : Pansensoriel.
+Clin d'œil au titre de cette nouvelle Saison.
 
-Clin d'oeil au titre de cette nouvelle Saison.
+Acrostiche : Pansensoriel.
 {{% /callout %}}

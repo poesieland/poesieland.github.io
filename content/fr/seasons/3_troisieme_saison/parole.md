@@ -8,47 +8,27 @@ tags = ["philosophie", "1997", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Lueurs fantômes,  
+Reflets d'espoir,  
+Trace des hommes  
+En creux du noir.  
 
-Lueurs fantômes,
+Ombre ténue  
+Qui s'agrandit  
+Puis retenue :  
+Parole vit.  
 
-Reflets d'espoir,
+Feu d'artifice,  
+Forme des mots,  
+Comme un délice  
+Les sons éclos.  
 
-Trace des hommes
+Moment mature,  
+Germe d'éveil  
+Vibre l'épure  
+Sous le soleil.  
 
-En creux du noir.
-
- \
-Ombre ténue
-
-Qui s'agrandit
-
-Puis retenue :
-
-Parole vit.
-
- \
-Feu d'artifice,
-
-Forme des mots,
-
-Comme un délice
-
-Les sons éclos.
-
- \
-Moment mature,
-
-Germe d'éveil
-
-Vibre l'épure
-
-Sous le soleil.
-
- \
-Parole vive
-
-Répète encor,
-
-Long de la rive
-
-Parole d'or.
+Parole vive  
+Répète encor,  
+Long de la rive  
+Parole d'or.  

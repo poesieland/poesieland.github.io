@@ -22,30 +22,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui chasse
+Gare au chat qui chasse  
+L'autre du jardin,  
+Ici n'est ta place !  
+Je n'ai que dédain !  
 
-L'autre du jardin,
+Reine solitaire,  
+Mon chat fait sa loi :  
+Venir sur sa terre  
+N'est de bon aloi !  
 
-Ici n'est ta place !
-
-Je n'ai que dédain !
-
- \
-Reine solitaire,
-
-Mon chat fait sa loi :
-
-Venir sur sa terre
-
-N'est de bon aloi !
-
- \
-Faudra t-il attendre
-
-Que s'en mêlent dieux ?
-
-Minette au coeur tendre[^1]
-
-Conquerra ces lieux !
+Faudra t-il attendre  
+Que s'en mêlent dieux ?  
+Minette au coeur tendre[^1]  
+Conquerra ces lieux !  
 
 [^1]: Bijou, évidemment, évoquée [ici](../34_trente_quatrieme_saison/bijou) et [là](./bijou).

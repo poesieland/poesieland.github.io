@@ -8,29 +8,17 @@ tags = ["ombres et lumières", "2025", "monosyllabe"]
 verseLength = 1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Nuit  
+Noire  
+Luit :  
+Moire ?  
 
-Nuit
+Sans  
+Lune  
+Sangs  
+Prune.  
 
-Noire
-
-Luit :
-
-Moire ?
-
- \
-Sans
-
-Lune
-
-Sangs
-
-Prune.
-
- \
-Heur
-
-Tendre,
-
-Heurt,
-
-Cendre !
+Heur  
+Tendre,  
+Heurt,  
+Cendre !  

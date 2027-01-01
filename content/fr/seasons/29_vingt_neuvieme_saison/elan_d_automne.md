@@ -19,46 +19,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'automne est un bagnard
+L'automne est un bagnard  
+Aux couleurs qui s'effraient  
+Avant l'hiver grognard  
+Que ses doigts grifferaient.  
 
-Aux couleurs qui s'effraient
+Il sublime le ciel,  
+Les arbres qu'il accroche,  
+L'automne est officiel,  
+Venu sans anicroche  
 
-Avant l'hiver grognard
+Comme un fou sans son roi,  
+Chevalier sans sa lance,  
+Il brise désarroi,  
+Tout en beauté, s'élance.  
 
-Que ses doigts grifferaient.
+Au jours couché sitôt  
+Il ondule, il respire,  
+L'automne est un bateau  
+Qui grince et qui soupire.  
 
- \
-Il sublime le ciel,
-
-Les arbres qu'il accroche,
-
-L'automne est officiel,
-
-Venu sans anicroche
-
- \
-Comme un fou sans son roi,
-
-Chevalier sans sa lance,
-
-Il brise désarroi,
-
-Tout en beauté, s'élance.
-
- \
-Au jours couché sitôt
-
-Il ondule, il respire,
-
-L'automne est un bateau
-
-Qui grince et qui soupire.
-
- \
-L'automne est un voleur,
-
-C'est peut-être un mendiant,
-
-Il est roi de couleur,
-
-Elan, rêve obédient.
+L'automne est un voleur,  
+C'est peut-être un mendiant,  
+Il est roi de couleur,  
+Elan, rêve obédient.  

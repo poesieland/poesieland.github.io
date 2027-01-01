@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il neige encor,
+Il neige encor,  
+Tout est de glace,  
+L'hiver, palace,  
+Pose un décor.  
 
-Tout est de glace,
+La neige hésite  
+A tomber dru  
+En rideau cru,  
+Vif, sans limite.  
 
-L'hiver, palace,
-
-Pose un décor.
-
- \
-La neige hésite
-
-A tomber dru
-
-En rideau cru,
-
-Vif, sans limite.
-
- \
-Demain fondrait
-
-Ce qui me gagne,
-
-Vallon, montagne,
-
-Un hiver vrai.
+Demain fondrait  
+Ce qui me gagne,  
+Vallon, montagne,  
+Un hiver vrai.  

@@ -9,26 +9,16 @@ acrostiche = "Méditation"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Molles ailes, violons
-
-Enlacés, vie aux longs
-
-Doubles termes, les espaces
-
-Immiscés, cet art en traces
-
-Tournoi de troublés désirs.
-
-Attache au cœur, souvenirs
-
-Trouve l'éclat : sage inonde
-
-Inflorescence, vers, un monde
-
-Où pause sens apaisé,
-
-Nue âme mage au baiser.
+Molles ailes, violons  
+Enlacés, vie aux longs  
+Doubles termes, les espaces  
+Immiscés, cet art en traces  
+Tournoi de troublés désirs.  
+Attache au cœur, souvenirs  
+Trouve l'éclat : sage inonde  
+Inflorescence, vers, un monde  
+Où pause sens apaisé,  
+Nue âme mage au baiser.  
 
 {{% callout style="primary" %}}
 Acrostiche : Méditation.

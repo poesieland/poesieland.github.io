@@ -22,46 +22,27 @@ doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: D'après la chanson "Je te promets" (Johnny Hallyday)
 ---
-Au jardin d'abondance
+Au jardin d'abondance  
+Je te promets les verts  
+Comme le matin danse  
+Offert à l'univers.  
 
-Je te promets les verts
+Au jardin des murmures  
+Je te promets cent fleurs  
+Et joyeusement mûres  
+Récoltes, ô, valeurs !  
 
-Comme le matin danse
+Je te promets légumes  
+Parfumés et beaux fruits,  
+Peut-être des agrumes,  
+De lourds bourdons les bruits.  
 
-Offert à l'univers.
+Au jardin des miracles  
+L'été se fait discret,  
+Je te promets spectacles,  
+Gaîté du jour secret.  
 
- \
-Au jardin des murmures
-
-Je te promets cent fleurs
-
-Et joyeusement mûres
-
-Récoltes, ô, valeurs !
-
- \
-Je te promets légumes
-
-Parfumés et beaux fruits,
-
-Peut-être des agrumes,
-
-De lourds bourdons les bruits.
-
- \
-Au jardin des miracles
-
-L'été se fait discret,
-
-Je te promets spectacles,
-
-Gaîté du jour secret.
-
- \
-Garde ton âme ouverte
-
-Et d'un enfant l'émoi,
-
-Amie à la main verte,
-
-Et reviens avec moi !
+Garde ton âme ouverte  
+Et d'un enfant l'émoi,  
+Amie à la main verte,  
+Et reviens avec moi !  

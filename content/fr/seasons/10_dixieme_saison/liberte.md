@@ -9,18 +9,12 @@ acrostiche = "A fleur"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-A fleur de cœur l'ombre pétale,
-
-Fraîche, encense la virginale
-
-Liberté qui ne dit son nom.
-
-Emu, le rêve d'amour blond
-
-Unit dans le bleu l'hirondelle
-
-Rieuse à la chanson nouvelle...
+A fleur de cœur l'ombre pétale,  
+Fraîche, encense la virginale  
+Liberté qui ne dit son nom.  
+Emu, le rêve d'amour blond  
+Unit dans le bleu l'hirondelle  
+Rieuse à la chanson nouvelle...  
 
 {{% callout style="primary" %}}
 Acrostiche : A fleur.

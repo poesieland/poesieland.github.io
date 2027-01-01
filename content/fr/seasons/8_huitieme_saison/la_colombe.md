@@ -9,41 +9,25 @@ acrostiche = "La colombe s'envole"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La colombe s'envole  
+Au souffle du matin,  
+Chaque plume parole  
+Offre un monde enfantin.  
 
-La colombe s'envole
+Légère, elle est sensible,  
+Ô d'un frisson si doux,  
+Menant d'aile paisible  
+Brise, message à nous.  
 
-Au souffle du matin,
+Et dans l'immaculée  
+Sérénade du ciel  
+En liberté volée  
+Ne sait que l'essentiel.  
 
-Chaque plume parole
-
-Offre un monde enfantin.
-
- \
-Légère, elle est sensible,
-
-Ô d'un frisson si doux,
-
-Menant d'aile paisible
-
-Brise, message à nous.
-
- \
-Et dans l'immaculée
-
-Sérénade du ciel
-
-En liberté volée
-
-Ne sait que l'essentiel.
-
- \
-Vis, et découvre, oiselle,
-
-Ondulant le bonheur
-
-Lu d'une plume belle
-
-Envolée en ton cœur !
+Vis, et découvre, oiselle,  
+Ondulant le bonheur  
+Lu d'une plume belle  
+Envolée en ton cœur !  
 
 {{% callout style="primary" %}}
 Acrostiche : La colombe s'envole.

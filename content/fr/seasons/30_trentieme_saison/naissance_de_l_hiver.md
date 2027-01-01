@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'hiver a livré
+L'hiver a livré  
+Premières batailles,  
+Tout est blanc, givré,  
+Drôles de semailles.  
 
-Premières batailles,
+L'hiver d'un assaut  
+Qui se veut nubile  
+Renverse cerceau,  
+Soleil malhabile.  
 
-Tout est blanc, givré,
-
-Drôles de semailles.
-
- \
-L'hiver d'un assaut
-
-Qui se veut nubile
-
-Renverse cerceau,
-
-Soleil malhabile.
-
- \
-Et je n'ai plus froid
-
-Car je l'apprivoise,
-
-Ce roi sans effroi,
-
-L'hiver qui pavoise !
+Et je n'ai plus froid  
+Car je l'apprivoise,  
+Ce roi sans effroi,  
+L'hiver qui pavoise !  

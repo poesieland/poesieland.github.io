@@ -20,19 +20,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-D'un coup le pétrichor
+D'un coup le pétrichor  
+S'exalte, le bitume  
+Fonce, la pluie, accord,  
+Riante, se parfume.  
 
-S'exalte, le bitume
-
-Fonce, la pluie, accord,
-
-Riante, se parfume.
-
- \
-Fredonnant, mon jardin
-
-Sourit comme un seul homme,
-
-Gai tel un muscardin
-
-Sorti d'un si long somme.
+Fredonnant, mon jardin  
+Sourit comme un seul homme,  
+Gai tel un muscardin  
+Sorti d'un si long somme.  

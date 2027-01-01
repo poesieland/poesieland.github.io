@@ -9,18 +9,12 @@ acrostiche = "Bercée"
 verseLength = 11
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Brisé, le reflet de cette lune blanche
-
-Esquisse mon cœur sur l'ombre de la branche
-
-Ronde : ô doux moment qui se fera câlin :
-
-Chaque oiseau s'endort, et la soie et le lin
-
-Etreignent caresse en promesse profonde,
-
-Eternelle, avant que s'éveille le monde...
+Brisé, le reflet de cette lune blanche  
+Esquisse mon cœur sur l'ombre de la branche  
+Ronde : ô doux moment qui se fera câlin :  
+Chaque oiseau s'endort, et la soie et le lin  
+Etreignent caresse en promesse profonde,  
+Eternelle, avant que s'éveille le monde...  
 
 {{% callout style="primary" %}}
 Acrostiche : Bercée.

@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Découvrir le jour puis la nuit,
+Découvrir le jour puis la nuit,  
+Sont-ils terrifiants ou placides ?  
+Le temps doucement se construit,  
+Souvenirs tellement sapides.  
 
-Sont-ils terrifiants ou placides ?
+Il rassurait, le rond berceau  
+Comme motifs qui se répètent,  
+Et puis soudain c'est le grand saut,  
+Un lit, des barreaux qui cliquettent.  
 
-Le temps doucement se construit,
-
-Souvenirs tellement sapides.
-
- \
-Il rassurait, le rond berceau
-
-Comme motifs qui se répètent,
-
-Et puis soudain c'est le grand saut,
-
-Un lit, des barreaux qui cliquettent.
-
- \
-De ce temps-là j'aime le bois,
-
-La lumière qui se tamise,
-
-Le monde est immense, je crois,
-
-Comme une infinité promise.
+De ce temps-là j'aime le bois,  
+La lumière qui se tamise,  
+Le monde est immense, je crois,  
+Comme une infinité promise.  

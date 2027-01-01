@@ -15,23 +15,15 @@ acrostiche = "La mer : feu"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La mer suspend dans son écume  
+Argent le mauve de la nuit,  
+Murmure lointain qui s'allume,  
+Etrange dans l'ombre reluit.  
 
-La mer suspend dans son écume
-
-Argent le mauve de la nuit,
-
-Murmure lointain qui s'allume,
-
-Etrange dans l'ombre reluit.
-
- \
-Rêve, caresse sans visage,
-
-Flamboyant, l'océan s'endort,
-
-Eternité sur le rivage
-
-Unit la silhouette au décor.
+Rêve, caresse sans visage,  
+Flamboyant, l'océan s'endort,  
+Eternité sur le rivage  
+Unit la silhouette au décor.  
 
 {{% callout style="primary" %}}
 Acrostiche : La mer : feu.

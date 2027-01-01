@@ -8,29 +8,17 @@ tags = ["philosophie", "2025", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+J'avais crayons et gomme  
+Et du papier bien blanc,  
+Tous mes trésors, en somme,  
+Rêver sans faux-semblant.  
 
-J'avais crayons et gomme
+Equilibres fragiles  
+Soudain concrétisés  
+Quand l'automne aux argiles  
+Eblouit attisés  
 
-Et du papier bien blanc,
-
-Tous mes trésors, en somme,
-
-Rêver sans faux-semblant.
-
- \
-Equilibres fragiles
-
-Soudain concrétisés
-
-Quand l'automne aux argiles
-
-Eblouit attisés
-
- \
-Les jours de découverte
-
-Où battent les tambours.
-
-Laisse la porte ouverte :
-
-Souvenirs à rebours.
+Les jours de découverte  
+Où battent les tambours.  
+Laisse la porte ouverte :  
+Souvenirs à rebours.  

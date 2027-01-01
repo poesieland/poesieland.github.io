@@ -9,50 +9,30 @@ pictures = ["2024" ]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le jour percole  
+Luminescent,  
+Vague bricole  
+Au soir naissant.  
 
-Le jour percole
+L'ombre s'étale,  
+Gonfle un essor,  
+Tombe pétale  
+En débris d'or.  
 
-Luminescent,
+Le vent s'inverse  
+Et chuchotant  
+Raconte et berce :  
+Ce jour vit tant !  
 
-Vague bricole
+Place aux nuées  
+De tons pastels,  
+Aux cieux ruées,  
+Brûlants autels.  
 
-Au soir naissant.
-
- \
-L'ombre s'étale,
-
-Gonfle un essor,
-
-Tombe pétale
-
-En débris d'or.
-
- \
-Le vent s'inverse
-
-Et chuchotant
-
-Raconte et berce :
-
-Ce jour vit tant !
-
- \
-Place aux nuées
-
-De tons pastels,
-
-Aux cieux ruées,
-
-Brûlants autels.
-
- \
-Le soir est l'onde,
-
-Temps d'un baiser,
-
-Rêves d'un monde
-
-Tout apaisé.
+Le soir est l'onde,  
+Temps d'un baiser,  
+Rêves d'un monde  
+Tout apaisé.  
 
 {{< figure src="/images/le_soir_19_0.jpg" title="2024" caption="Le 05 mars à 18h23" >}}
 

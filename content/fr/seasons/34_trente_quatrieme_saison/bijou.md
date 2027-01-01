@@ -9,29 +9,17 @@ description = "Gare au 🐈 qui **passe** / Chaque jour ici"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui passe  
+Chaque jour ici,  
+Les reines en place  
+Chassent sans merci.  
 
-Gare au chat qui passe
+Nouvelle princesse,  
+Reine de Saba,  
+Tu reviens sans cesse,  
+Douce, sans combat.  
 
-Chaque jour ici,
-
-Les reines en place
-
-Chassent sans merci.
-
- \
-Nouvelle princesse,
-
-Reine de Saba,
-
-Tu reviens sans cesse,
-
-Douce, sans combat.
-
- \
-Et pour être franche,
-
-Je t'aime, Bijou,
-
-Aux yeux d'or, très blanche
-
-Et clair acajou.
+Et pour être franche,  
+Je t'aime, Bijou,  
+Aux yeux d'or, très blanche  
+Et clair acajou.  

@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Quand un avion trace
+Quand un avion trace  
+Un trait, mille diamants  
+Embrasés, tout s'embrasse,  
+Tressautent firmaments.  
 
-Un trait, mille diamants
+Quand un avion vole  
+La vedette au soleil  
+Le soir en parabole  
+Brille un nouvel éveil.  
 
-Embrasés, tout s'embrasse,
-
-Tressautent firmaments.
-
- \
-Quand un avion vole
-
-La vedette au soleil
-
-Le soir en parabole
-
-Brille un nouvel éveil.
-
- \
-Quand un avion lance
-
-Question du départ,
-
-Ivre le soir s'élance
-
-Percé de part en part.
+Quand un avion lance  
+Question du départ,  
+Ivre le soir s'élance  
+Percé de part en part.  

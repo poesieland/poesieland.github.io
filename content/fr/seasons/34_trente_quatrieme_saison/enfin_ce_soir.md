@@ -23,31 +23,20 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Enfin ce soir
+Enfin ce soir  
+Le ciel se drape  
+Et pour surseoir  
+Il joue, attrape  
 
-Le ciel se drape
+Jeux du couchant,  
+Ondoyeux, rose,  
+Enfin touchant,  
+Soyeux s'impose ;  
 
-Et pour surseoir
-
-Il joue, attrape
-
- \
-Jeux du couchant,
-
-Ondoyeux, rose,
-
-Enfin touchant,
-
-Soyeux s'impose ;
-
- \
-Enfin venu[^1]
-
-Le soir s'incline,
-
-Doux, revenu,
-
-Qui dodeline.
+Enfin venu[^1]  
+Le soir s'incline,  
+Doux, revenu,  
+Qui dodeline.  
 
 [^1]: Honnêtement, sur ce séjour de deux semaines, je n'ai eu droit qu'à deux beaux couchers de soleil colorés. Le premier et le dernier jour !
 

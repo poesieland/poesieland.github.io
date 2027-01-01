@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui, boule,
+Gare au chat qui, boule,  
+Sent venir le froid,  
+Sur un plaid enroule  
+Pelage du roi !  
 
-Sent venir le froid,
+Gare au chat qui passe  
+Beaux jours au jardin,  
+L'automne remplace  
+Tôt l'été, gredin !  
 
-Sur un plaid enroule
-
-Pelage du roi !
-
- \
-Gare au chat qui passe
-
-Beaux jours au jardin,
-
-L'automne remplace
-
-Tôt l'été, gredin !
-
- \
-Du confort le maître
-
-Sait se décider,
-
-Le chat thermomètre
-
-D'un choix validé !
+Du confort le maître  
+Sait se décider,  
+Le chat thermomètre  
+D'un choix validé !  

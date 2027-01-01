@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Veux-tu devenir mon amie ?
+Veux-tu devenir mon amie ?  
+Et qu'aimes-tu le plus manger ?  
+Les gâteaux, tartes de mamie !  
+Trop de choses auront changé.  
 
-Et qu'aimes-tu le plus manger ?
+Petite fille qui m'observe  
+Au sourire virevoltant  
+Quelle sera demain ta verve  
+Face à ce monde révoltant ?  
 
-Les gâteaux, tartes de mamie !
+Le monde est devenu primaire,  
+Le monde est devenu mesquin,  
+Un jour lointain seras-tu mère,  
+Petite fille au coeur taquin ?  
 
-Trop de choses auront changé.
-
- \
-Petite fille qui m'observe
-
-Au sourire virevoltant
-
-Quelle sera demain ta verve
-
-Face à ce monde révoltant ?
-
- \
-Le monde est devenu primaire,
-
-Le monde est devenu mesquin,
-
-Un jour lointain seras-tu mère,
-
-Petite fille au coeur taquin ?
-
- \
-Je ne sais plus pour ma défense
-
-Rire de tant de cheveux blancs,
-
-Dans tes yeux bleus brille l'enfance
-
-Quand je m'en vais à pas plus lents.
+Je ne sais plus pour ma défense  
+Rire de tant de cheveux blancs,  
+Dans tes yeux bleus brille l'enfance  
+Quand je m'en vais à pas plus lents.  

@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Plus une flaque,
+Plus une flaque,  
+Ciel sans reflet,  
+La terre craque,  
+Le sol est laid ;  
 
-Ciel sans reflet,
+Vide citerne,  
+Ruisseau tari,  
+Le monde est terne,  
+Plus nul ne rit.  
 
-La terre craque,
-
-Le sol est laid ;
-
- \
-Vide citerne,
-
-Ruisseau tari,
-
-Le monde est terne,
-
-Plus nul ne rit.
-
- \
-Et pas d'obole
-
-Pour soulager,
-
-Tout se désole,
-
-Tout saccagé.
+Et pas d'obole  
+Pour soulager,  
+Tout se désole,  
+Tout saccagé.  

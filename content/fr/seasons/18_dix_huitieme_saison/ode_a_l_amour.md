@@ -9,32 +9,20 @@ acrostiche = "L'amor ti vieta"
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+L'amour ne t'interdit que de ne pas aimer,  
+Aimer... c'est magnifique, un coeur s'envole et vogue  
+Miné de passion quand s'entrouvre la bogue,  
+Ombre et lumière, or, perles au corps lamé.  
 
-L'amour ne t'interdit que de ne pas aimer,
+Résilient l'amour, des bateaux à construire,  
+Tous nous emmèneront sur l'écume des jours  
+Inventifs, pour dompter vague et récif toujours.  
+Viens ! Car le grand amour est là pour nous instruire.  
 
-Aimer... c'est magnifique, un coeur s'envole et vogue
-
-Miné de passion quand s'entrouvre la bogue,
-
-Ombre et lumière, or, perles au corps lamé.
-
- \
-Résilient l'amour, des bateaux à construire,
-
-Tous nous emmèneront sur l'écume des jours
-
-Inventifs, pour dompter vague et récif toujours.
-
-Viens ! Car le grand amour est là pour nous instruire.
-
- \
-Inspiré, le parcours recherche l'absolu,
-
-En notre vie abonde une quête éternelle,
-
-Transcendant chaque mot de notre ritournelle
-
-A nous d'un glorieux lendemain résolu.
+Inspiré, le parcours recherche l'absolu,  
+En notre vie abonde une quête éternelle,  
+Transcendant chaque mot de notre ritournelle  
+A nous d'un glorieux lendemain résolu.  
 
 {{% callout style="primary" %}}
 Acrostiche : L'amor ti vieta.

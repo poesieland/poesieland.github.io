@@ -10,23 +10,15 @@ acrostiche = "Courir à perte d'âme"
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Courir à perte d'âme, effleurer l'infini,  
+Offrir caresse au vent ri d'un mot réciproque,  
+Ululer les couleurs, trouver sans pinceau ni  
+Rime un roman, nouvelle étreinte d'une époque...  
 
-Courir à perte d'âme, effleurer l'infini,
-
-Offrir caresse au vent ri d'un mot réciproque,
-
-Ululer les couleurs, trouver sans pinceau ni
-
-Rime un roman, nouvelle étreinte d'une époque...
-
- \
-Inventer les chansons d'un souffle de vitrail,
-
-Rêver que l'on peut vivre au travers de naissance
-
-Apprise d'un chemin menant loin du bercail :
-
-Perdre l'âme à courir, étonner l'existence.
+Inventer les chansons d'un souffle de vitrail,  
+Rêver que l'on peut vivre au travers de naissance  
+Apprise d'un chemin menant loin du bercail :  
+Perdre l'âme à courir, étonner l'existence.  
 
 {{% callout style="primary" %}}
 Cet acrostiche très particulier, par jeu, se veut croisé, sur la première lettre du poème puis celle de la césure... Courir à p - erte d'âme...

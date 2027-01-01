@@ -23,19 +23,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-La terre, bonne mère, veille
+La terre, bonne mère, veille  
+Pour découvrir les concerts tôt,  
+Le peintre a posé son tréteau,  
+Chaque couleur chante merveille !  
 
-Pour découvrir les concerts tôt,
-
-Le peintre a posé son tréteau,
-
-Chaque couleur chante merveille !
-
- \
-Impétueux, un peu givré
-
-Le jeune printemps qui déboule,
-
-Rieur quand en mars il giboule
-
-Sera roi, vert, tout enivré !
+Impétueux, un peu givré  
+Le jeune printemps qui déboule,  
+Rieur quand en mars il giboule  
+Sera roi, vert, tout enivré !  

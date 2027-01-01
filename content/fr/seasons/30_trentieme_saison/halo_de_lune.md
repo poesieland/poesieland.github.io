@@ -9,56 +9,32 @@ info = "Métrique variable : 1, 7."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Vois  
+Si l'hiver chante à la lune,  
+Voix  
+Discrète de feuille brune,  
 
-Vois
+Croix  
+Qui soudain se fait trop lourde,  
+Crois-  
+Tu la lune aveugle et sourde ?  
 
-Si l'hiver chante à la lune,
+Clair  
+De lune, éther dans la brume  
+L'air  
+Comme l'hiver qui s'enrhume  
 
-Voix
+Fuit,  
+Il glisse comme l'on sombre,  
+Nuit  
+Tôt spectrale au bord de l'ombre,  
 
-Discrète de feuille brune,
+Coeur  
+Quand l'astre reflète en place  
+Soeur  
+Lune au ciel, halo de glace.  
 
- \
-Croix
-
-Qui soudain se fait trop lourde,
-
-Crois-
-
-Tu la lune aveugle et sourde ?
-
- \
-Clair
-
-De lune, éther dans la brume
-
-L'air
-
-Comme l'hiver qui s'enrhume
-
- \
-Fuit,
-
-Il glisse comme l'on sombre,
-
-Nuit
-
-Tôt spectrale au bord de l'ombre,
-
- \
-Coeur
-
-Quand l'astre reflète en place
-
-Soeur
-
-Lune au ciel, halo de glace.
-
- \
-Là
-
-Je retiens mon souffle pâle,
-
-Plat
-
-De la lune le pétale.
+Là  
+Je retiens mon souffle pâle,  
+Plat  
+De la lune le pétale.  

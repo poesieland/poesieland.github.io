@@ -20,22 +20,15 @@ acrostiche: Arbre, vie
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-A l'ombre de mon arbre
+A l'ombre de mon arbre  
+Renaître comme enfant :  
+Bris d'or, est-ce du marbre ?  
+Rude tronc, éléphant !  
 
-Renaître comme enfant :
-
-Bris d'or, est-ce du marbre ?
-
-Rude tronc, éléphant !
-
- \
-Et l'ombre sent la mousse ;
-
-Voici, chanteur, en verts,
-
-Installé, doux, il pousse :
-
-Etreinte à l'univers.
+Et l'ombre sent la mousse ;  
+Voici, chanteur, en verts,  
+Installé, doux, il pousse :  
+Etreinte à l'univers.  
 
 {{% callout style="primary" %}}
 Acrostiche : Arbre, vie.

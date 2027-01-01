@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel en dépression
+Le ciel en dépression  
+Retient larme grondée,  
+Gris clair, sans expression,  
+Bruine plutôt qu'ondée.  
 
-Retient larme grondée,
+Le ciel en ses accords  
+Cache l'aube volée,  
+La lumière a pris corps  
+Sans magique envolée.  
 
-Gris clair, sans expression,
-
-Bruine plutôt qu'ondée.
-
- \
-Le ciel en ses accords
-
-Cache l'aube volée,
-
-La lumière a pris corps
-
-Sans magique envolée.
-
- \
-Le ciel a secoué
-
-Printemps à comparaître,
-
-Un nuage troué ?
-
-Attends demain peut-être !
+Le ciel a secoué  
+Printemps à comparaître,  
+Un nuage troué ?  
+Attends demain peut-être !  

@@ -24,28 +24,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-D'un regret tatillon
+D'un regret tatillon  
+L'hiver doux qui m'étonne  
+Se prendrait pour l'automne  
+Quand grince portillon  
 
-L'hiver doux qui m'étonne
+De mon âme esseulée,  
+Entends-tu le corbeau  
+Répéter : gris n'est beau  
+Puis là, l'herbe est pelée !  
 
-Se prendrait pour l'automne
-
-Quand grince portillon
-
- \
-De mon âme esseulée,
-
-Entends-tu le corbeau
-
-Répéter : gris n'est beau
-
-Puis là, l'herbe est pelée !
-
- \
-D'un regret sans couleur
-
-Pour que tu ne t'attaches,
-
-Les oiseaux d'hier se cachent,
-
-Si grise est ma douleur.
+D'un regret sans couleur  
+Pour que tu ne t'attaches,  
+Les oiseaux d'hier se cachent,  
+Si grise est ma douleur.  

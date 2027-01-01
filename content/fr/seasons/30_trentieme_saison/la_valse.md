@@ -20,19 +20,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je partirai dans une valse
+Je partirai dans une valse  
+Comme nouvelle Cendrillon  
+Invitée un soir tendre au bal, ce  
+Désir emporté, tourbillon.  
 
-Comme nouvelle Cendrillon
-
-Invitée un soir tendre au bal, ce
-
-Désir emporté, tourbillon.
-
- \
-Musique dicte la cadence
-
-Et quand sonne le dernier coup
-
-Je m'envole, mon âme danse
-
-Cette valse, bras à ton cou.
+Musique dicte la cadence  
+Et quand sonne le dernier coup  
+Je m'envole, mon âme danse  
+Cette valse, bras à ton cou.  

@@ -9,65 +9,37 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "15 août : Assomption" ]
 +++
+Pendant l'été les roses  
+Aux touchantes couleurs  
+Piquent pour leurs malheurs  
+Celles qui prennent poses.  
 
-Pendant l'été les roses
+Honneur à qui voilà !  
+Criait jeune hirondelle,  
+La voici ! La plus belle,  
+Diaphane en son éclat !  
 
-Aux touchantes couleurs
+Cascades de pétales  
+Célèbrent son serment,  
+Un coeur pur, qui ne ment  
+Aux cloches qui cavalent !  
 
-Piquent pour leurs malheurs
+Elle marque le pas,  
+Vive la mariée !  
+La foule variée  
+Chante jusqu'à trépas !  
 
-Celles qui prennent poses.
+Sous la vierge tonnelle  
+Commence le banquet,  
+Chaque détail coquet  
+En gloire à sa prunelle.  
 
- \
-Honneur à qui voilà !
+C'est en ce jour béni  
+Que le parfum s'envole  
+Pour charmer comme obole  
+Fleurie au nouveau nid.  
 
-Criait jeune hirondelle,
-
-La voici ! La plus belle,
-
-Diaphane en son éclat !
-
- \
-Cascades de pétales
-
-Célèbrent son serment,
-
-Un coeur pur, qui ne ment
-
-Aux cloches qui cavalent !
-
- \
-Elle marque le pas,
-
-Vive la mariée !
-
-La foule variée
-
-Chante jusqu'à trépas !
-
- \
-Sous la vierge tonnelle
-
-Commence le banquet,
-
-Chaque détail coquet
-
-En gloire à sa prunelle.
-
- \
-C'est en ce jour béni
-
-Que le parfum s'envole
-
-Pour charmer comme obole
-
-Fleurie au nouveau nid.
-
- \
-Rose, soudain bohème
-
-Enivre une chanson
-
-Dansée à l'unisson,
-
-C'est le plus beau "je t'aime".
+Rose, soudain bohème  
+Enivre une chanson  
+Dansée à l'unisson,  
+C'est le plus beau "je t'aime".  

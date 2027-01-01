@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Merveilleuse
+Merveilleuse  
+Forêt d'or,  
+En veilleuse  
+Forêt dort.  
 
-Forêt d'or,
+En silence,  
+Frottements,  
+Le coeur lance,  
+Battements.  
 
-En veilleuse
-
-Forêt dort.
-
- \
-En silence,
-
-Frottements,
-
-Le coeur lance,
-
-Battements.
-
- \
-Misérable,
-
-Tais ton cri !
-
-L'ineffable,
-
-C'est écrit.
+Misérable,  
+Tais ton cri !  
+L'ineffable,  
+C'est écrit.  

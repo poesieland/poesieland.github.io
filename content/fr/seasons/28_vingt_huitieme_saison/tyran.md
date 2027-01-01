@@ -9,29 +9,17 @@ description = "Gare au 🐈 qui **miaule** / De plus en plus fort"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui miaule  
+De plus en plus fort,  
+Mais sors de ta piaule,  
+Fais donc un effort !  
 
-Gare au chat qui miaule
+Grosse voix de gorge  
+Ainsi qu'un cochon  
+Que fermière égorge,  
+Comme il est ronchon !  
 
-De plus en plus fort,
-
-Mais sors de ta piaule,
-
-Fais donc un effort !
-
- \
-Grosse voix de gorge
-
-Ainsi qu'un cochon
-
-Que fermière égorge,
-
-Comme il est ronchon !
-
- \
-Et quoi qu'il réclame
-
-C'est un vrai tyran,
-
-Lancé, mort dans l'âme,
-
-Comédien, marrant !
+Et quoi qu'il réclame  
+C'est un vrai tyran,  
+Lancé, mort dans l'âme,  
+Comédien, marrant !  

@@ -9,23 +9,15 @@ acrostiche = "Lune joue"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Lune au ciel crénelé,  
+Un nuage te charme ;  
+Nué, ô l'écervelé  
+Etreint ta plate larme.  
 
-Lune au ciel crénelé,
-
-Un nuage te charme ;
-
-Nué, ô l'écervelé
-
-Etreint ta plate larme.
-
- \
-Joue avec nos amours,
-
-Oublieuse, gironde,
-
-Une lune des jours
-
-Entrelacés du monde.
+Joue avec nos amours,  
+Oublieuse, gironde,  
+Une lune des jours  
+Entrelacés du monde.  
 
 {{% callout style="primary" %}}
 Acrostiche : Lune joue.

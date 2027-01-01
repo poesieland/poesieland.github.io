@@ -8,47 +8,27 @@ tags = ["saisons", "1997", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Friselis printaniers  
+D'effluves me protègent,  
+Loin des hivers de neiges,  
+En calmes reliés.  
 
-Friselis printaniers
+L'essence se révèle  
+De suaves senteurs,  
+Soleils nouveaux, douceurs  
+Et bientôt l'hirondelle.  
 
-D'effluves me protègent,
+Couleurs en souvenir,  
+Divine enchanteresse  
+L'harmonie en paresse  
+Attend de revenir.  
 
-Loin des hivers de neiges,
+Plus encor qu'aucun rêve  
+C'est bientôt le printemps :  
+Oiseaux aux mille chants  
+Dans le jour qui se lève.  
 
-En calmes reliés.
-
- \
-L'essence se révèle
-
-De suaves senteurs,
-
-Soleils nouveaux, douceurs
-
-Et bientôt l'hirondelle.
-
- \
-Couleurs en souvenir,
-
-Divine enchanteresse
-
-L'harmonie en paresse
-
-Attend de revenir.
-
- \
-Plus encor qu'aucun rêve
-
-C'est bientôt le printemps :
-
-Oiseaux aux mille chants
-
-Dans le jour qui se lève.
-
- \
-Bientôt les doux matins,
-
-Débauche de lumières,
-
-Dans le temps s'accélèrent :
-
-Manèges enfantins !
+Bientôt les doux matins,  
+Débauche de lumières,  
+Dans le temps s'accélèrent :  
+Manèges enfantins !  

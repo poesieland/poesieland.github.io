@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat d'automne
+Gare au chat d'automne  
+Qui chasse à nouveau,  
+Son trophée m'étonne,  
+Aussi gros qu'un veau !  
 
-Qui chasse à nouveau,
+Gare au chat qui chasse  
+Gibier délicieux  
+Puis qui se prélasse  
+D'un air malicieux !  
 
-Son trophée m'étonne,
-
-Aussi gros qu'un veau !
-
- \
-Gare au chat qui chasse
-
-Gibier délicieux
-
-Puis qui se prélasse
-
-D'un air malicieux !
-
- \
-Gare au chat qui mange
-
-Délice à foison,
-
-Gare au chat qui change
-
-Selon la saison !
+Gare au chat qui mange  
+Délice à foison,  
+Gare au chat qui change  
+Selon la saison !  

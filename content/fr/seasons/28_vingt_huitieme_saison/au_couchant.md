@@ -10,29 +10,17 @@ description = "Le ciel est **beau comme un terroir**"
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le ciel est beau comme un terroir  
+Magique,  
+Chaque nuage est un miroir  
+Plastique ;  
 
-Le ciel est beau comme un terroir
+Le ciel ondule, fol terrier  
+Liquide,  
+Chaque nuage est un guerrier  
+Placide.  
 
-Magique,
-
-Chaque nuage est un miroir
-
-Plastique ;
-
- \
-Le ciel ondule, fol terrier
-
-Liquide,
-
-Chaque nuage est un guerrier
-
-Placide.
-
- \
-Le ciel revêt son habit noir
-
-Mystère,
-
-Nuages taisent laminoir
-
-Sur terre.
+Le ciel revêt son habit noir  
+Mystère,  
+Nuages taisent laminoir  
+Sur terre.  

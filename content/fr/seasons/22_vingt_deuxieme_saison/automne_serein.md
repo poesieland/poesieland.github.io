@@ -9,32 +9,20 @@ info = "Reprise en temps que premier vers d'un vers d'un [poème de la cinquièm
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Avant que l'hiver ne vous prenne  
+Dans ses bras blancs comme linceuls  
+Arbres chéris, serez-vous seuls ?  
+D'un bel automne ayez l'étrenne !  
 
-Avant que l'hiver ne vous prenne
+Enivrez-vous, tant de couleur !  
+La feuille morte est temporaire,  
+A nul ne sert encore de braire  
+Ni de cacher quelque douleur.  
 
-Dans ses bras blancs comme linceuls
-
-Arbres chéris, serez-vous seuls ?
-
-D'un bel automne ayez l'étrenne !
-
- \
-Enivrez-vous, tant de couleur !
-
-La feuille morte est temporaire,
-
-A nul ne sert encore de braire
-
-Ni de cacher quelque douleur.
-
- \
-La promenade nous rend sages
-
-Pour lier plénitude au pas
-
-Et l'automne aux voyants appas
-
-Berce sereins tous ses visages.
+La promenade nous rend sages  
+Pour lier plénitude au pas  
+Et l'automne aux voyants appas  
+Berce sereins tous ses visages.  
 
 {{% callout style="primary" %}}
 Reprise en temps que premier vers d'un vers d'un [poème de la cinquième saison](../5_cinquieme_saison/myriades).

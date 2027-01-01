@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Virevolte
+Virevolte  
+Flocon lent,  
+Désinvolte,  
+Tout est blanc !  
 
-Flocon lent,
+Vire, drue,  
+Neige, amas  
+Et la rue  
+Dit : frimas !  
 
-Désinvolte,
+Tant de neige  
+Pique aux yeux,  
+Presque beige  
+Ciel, ô cieux !  
 
-Tout est blanc !
-
- \
-Vire, drue,
-
-Neige, amas
-
-Et la rue
-
-Dit : frimas !
-
- \
-Tant de neige
-
-Pique aux yeux,
-
-Presque beige
-
-Ciel, ô cieux !
-
- \
-Vire parme
-
-Au couchant,
-
-Hiver, charme
-
-Blanc, touchant.
+Vire parme  
+Au couchant,  
+Hiver, charme  
+Blanc, touchant.  

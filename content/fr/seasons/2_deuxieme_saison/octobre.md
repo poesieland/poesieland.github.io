@@ -10,29 +10,17 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Octobre qui s'avance emporte mon espoir"
 wordcloud = "Octobre avance emporte espoir"
 +++
+Octobre qui s'avance emporte mon espoir  
+Dans le tourbillon mou de ses feuilles volantes,  
+Quand le matin furtif cède la place au soir.  
+Dans la pâle lumière un peu d'idées errantes  
 
-Octobre qui s'avance emporte mon espoir
+Se perdent en complainte auprès du vent rageur,  
+La furieuse pluie efface la mémoire  
+Et toute ultime trace en mon ancien bonheur,  
+Mais l'automne présent ne serait que déboire ?  
 
-Dans le tourbillon mou de ses feuilles volantes,
-
-Quand le matin furtif cède la place au soir.
-
-Dans la pâle lumière un peu d'idées errantes
-
- \
-Se perdent en complainte auprès du vent rageur,
-
-La furieuse pluie efface la mémoire
-
-Et toute ultime trace en mon ancien bonheur,
-
-Mais l'automne présent ne serait que déboire ?
-
- \
-Non, tu sais m'enchanter, ô ma triste saison
-
-Car la mort apparente est comme une caresse
-
-Qui sait ravir mon âme en sa triste chanson
-
-Afin d'offrir encor un peu de sa paresse.
+Non, tu sais m'enchanter, ô ma triste saison  
+Car la mort apparente est comme une caresse  
+Qui sait ravir mon âme en sa triste chanson  
+Afin d'offrir encor un peu de sa paresse.  

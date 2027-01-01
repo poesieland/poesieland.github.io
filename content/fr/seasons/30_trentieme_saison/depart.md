@@ -9,20 +9,12 @@ description = "Gare au 🐈 qui **clame** / Qu'il est éternel"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui clame  
+Qu'il est éternel,  
+Par un jour de gel  
+Le ciel le réclame.  
 
-Gare au chat qui clame
-
-Qu'il est éternel,
-
-Par un jour de gel
-
-Le ciel le réclame.
-
- \
-Multiples tumeurs,
-
-Je n'étais pas prête,
-
-La barque s'apprête,
-
-Monte car tu meurs !
+Multiples tumeurs,  
+Je n'étais pas prête,  
+La barque s'apprête,  
+Monte car tu meurs !  

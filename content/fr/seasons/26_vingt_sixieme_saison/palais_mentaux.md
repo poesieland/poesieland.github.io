@@ -19,55 +19,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-S'entrecroisent
+S'entrecroisent  
+Des couloirs  
+Et se toisent  
+Avaloirs.  
 
-Des couloirs
+Là, finales  
+Décisions  
+En mentales  
+Collisions.  
 
-Et se toisent
+Tout ensemble  
+Fil de fer  
+Comme il semble  
+Un enfer.  
 
-Avaloirs.
+Des palaces  
+Dressés tôt,  
+Jeux de glaces  
+Aussitôt.  
 
- \
-Là, finales
+La pelote,  
+Chanvre ou lin ?  
+Tant complote,  
+Bien malin !  
 
-Décisions
-
-En mentales
-
-Collisions.
-
- \
-Tout ensemble
-
-Fil de fer
-
-Comme il semble
-
-Un enfer.
-
- \
-Des palaces
-
-Dressés tôt,
-
-Jeux de glaces
-
-Aussitôt.
-
- \
-La pelote,
-
-Chanvre ou lin ?
-
-Tant complote,
-
-Bien malin !
-
- \
-Labyrinthes
-
-Au palais
-
-Qui s'éreintent,
-
-Beaux ou laids !
+Labyrinthes  
+Au palais  
+Qui s'éreintent,  
+Beaux ou laids !  

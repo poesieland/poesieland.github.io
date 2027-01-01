@@ -25,55 +25,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Escalier de métal tiédi
+Escalier de métal tiédi  
+Je vois le couchant qui s'étale  
+Et tu fraîchis comme prédit,  
+Voici nuit douce qui s'installe...  
 
-Je vois le couchant qui s'étale
+C'est mon dernier été lorrain  
+Et mon coeur d'enfant se déchire,  
+Mais contre ça n'existe frein,  
+Ne pas tout comprendre est le pire.  
 
-Et tu fraîchis comme prédit,
+Elle était drôle, la rumeur  
+Qui devait chambouler ménage,  
+On emballe tout sans humeur  
+Puis au printemps on déménage.  
 
-Voici nuit douce qui s'installe...
+Papa là-bas sera promu,  
+Mais l'inconnu, de tout mon être  
+Tétanise mon coeur ému,  
+Aurais-je des amis peut-être ?  
 
- \
-C'est mon dernier été lorrain
+Escalier, carrés grillagés  
+Et sous mes mains ronde la rampe,  
+Mes jours seront-ils gris, âgés  
+Alors qu'au ciel s'éteint la lampe ?  
 
-Et mon coeur d'enfant se déchire,
-
-Mais contre ça n'existe frein,
-
-Ne pas tout comprendre est le pire.
-
- \
-Elle était drôle, la rumeur
-
-Qui devait chambouler ménage,
-
-On emballe tout sans humeur
-
-Puis au printemps on déménage.
-
- \
-Papa là-bas sera promu,
-
-Mais l'inconnu, de tout mon être
-
-Tétanise mon coeur ému,
-
-Aurais-je des amis peut-être ?
-
- \
-Escalier, carrés grillagés
-
-Et sous mes mains ronde la rampe,
-
-Mes jours seront-ils gris, âgés
-
-Alors qu'au ciel s'éteint la lampe ?
-
- \
-Et mes sept ans me semblent lourds,
-
-Quel est ce poids soudain mystique ?
-
-Aux nuages les rêves sourds
-
-Flottent comme un dernier moustique.
+Et mes sept ans me semblent lourds,  
+Quel est ce poids soudain mystique ?  
+Aux nuages les rêves sourds  
+Flottent comme un dernier moustique.  

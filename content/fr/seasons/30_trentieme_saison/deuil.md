@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Perdre l'habitude,
+Perdre l'habitude,  
+Geste de l'absent,  
+Souvenir puissant  
+Vers sa finitude.  
 
-Geste de l'absent,
+Sourire, clin d'oeil,  
+Effacer les traces  
+Comme saisons passent,  
+Terminer le deuil.  
 
-Souvenir puissant
-
-Vers sa finitude.
-
- \
-Sourire, clin d'oeil,
-
-Effacer les traces
-
-Comme saisons passent,
-
-Terminer le deuil.
-
- \
-La rose est fanée
-
-Quand l'esprit veilleur
-
-S'envole meilleur
-
-D'ombre surannée.
+La rose est fanée  
+Quand l'esprit veilleur  
+S'envole meilleur  
+D'ombre surannée.  

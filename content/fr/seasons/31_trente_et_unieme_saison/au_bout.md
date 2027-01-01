@@ -23,32 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Au dernier rang du cimetière
+Au dernier rang du cimetière  
+Une silhouette était debout,  
+Venue ici pour sa prière,  
+Au dernier rang, vraiment au bout.  
 
-Une silhouette était debout,
+Sache, jamais la mort n'est douce  
+Même sans avoir bataillé,  
+L'empathie ouvre et puis repousse  
+L'effroi de ce coeur tiraillé.  
 
-Venue ici pour sa prière,
-
-Au dernier rang, vraiment au bout.
-
- \
-Sache, jamais la mort n'est douce
-
-Même sans avoir bataillé,
-
-L'empathie ouvre et puis repousse
-
-L'effroi de ce coeur tiraillé.
-
- \
-Au dernier souffle qui résume
-
-La caresse de l'amitié
-
-Le souvenir que l'on inhume
-
-Pur, s'évapore sans pitié.
-
-{{% callout style="primary" %}}
-{{% include "../../includes/au_dernier_rang_du_cimetiere" hidefirstheading %}}
-{{% /callout %}}
+Au dernier souffle qui résume  
+La caresse de l'amitié  
+Le souvenir que l'on inhume  
+Pur, s'évapore sans pitié.  

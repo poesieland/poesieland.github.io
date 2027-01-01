@@ -15,29 +15,17 @@ info = ""
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+L'automne est venu comme un songe  
+Aux coloris toujours plus mûrs  
+Quand les feuillages ne sont sûrs  
+De la teinte qui se prolonge.  
 
-L'automne est venu comme un songe
+L'automne est venu dans mon cœur  
+Où les oiseaux, bandes canailles  
+Virevoltent : dernières pailles  
+Sur les champs fauchés du bonheur.  
 
-Aux coloris toujours plus mûrs
-
-Quand les feuillages ne sont sûrs
-
-De la teinte qui se prolonge.
-
- \
-L'automne est venu dans mon cœur
-
-Où les oiseaux, bandes canailles
-
-Virevoltent : dernières pailles
-
-Sur les champs fauchés du bonheur.
-
- \
-L'automne est venu, grand mystère
-
-Chanter les mots de la saison,
-
-La brume enserre l'horizon :
-
-Ravir le soir et sa lumière !
+L'automne est venu, grand mystère  
+Chanter les mots de la saison,  
+La brume enserre l'horizon :  
+Ravir le soir et sa lumière !  

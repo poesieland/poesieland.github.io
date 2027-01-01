@@ -10,34 +10,20 @@ acrostiche = "Lune, ton sourire"
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Lune, ton sourire,
-
-Un mot ne pourrait le décrire,
-
-Ni le cœur humain
-
-Espérer capter dans sa main
-
-Ta clarté rêvée...
-
-Ondoyant, l'encre délavée
-
-Ne chantera plus
-
-Sur les blessures des exclus.
-
-Ô quand tu protèges
-
-Un monde né de tes arpèges
-
-Reviens dans la nuit
-
-Inédite lorsque s'enfuit,
-
-Roule en son tonnerre
-
-Entre les nuages, la Terre.
+Lune, ton sourire,  
+Un mot ne pourrait le décrire,  
+Ni le cœur humain  
+Espérer capter dans sa main  
+Ta clarté rêvée...  
+Ondoyant, l'encre délavée  
+Ne chantera plus  
+Sur les blessures des exclus.  
+Ô quand tu protèges  
+Un monde né de tes arpèges  
+Reviens dans la nuit  
+Inédite lorsque s'enfuit,  
+Roule en son tonnerre  
+Entre les nuages, la Terre.  
 
 {{% callout style="primary" %}}
 Acrostiche : Lune, ton sourire.

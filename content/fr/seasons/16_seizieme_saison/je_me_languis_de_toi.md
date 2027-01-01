@@ -9,41 +9,25 @@ acrostiche = "Je me languis de toi"
 verseLength = 10
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Je n'ai l'idée, aimé, que de languir,  
+En ce soir long d'une commune envie.  
+Mon âme à vif en son moindre soupir  
+Exhale absence, où disparaît ma vie ?  
 
-Je n'ai l'idée, aimé, que de languir,
+La nuit me souffle imaginaires mots  
+Au ciel immense, infini comme un rêve  
+Noué de voix, touchers plus doux qu'émaux,  
+Gemme au regard... et cette image brève  
 
-En ce soir long d'une commune envie.
+Unit le temps pour ma muse, univers  
+Irréel comme être que l'on invente  
+Silencieux, brisant désunis vers.  
+Dans ma prière, aimé, pour nous je chante  
 
-Mon âme à vif en son moindre soupir
-
-Exhale absence, où disparaît ma vie ?
-
- \
-La nuit me souffle imaginaires mots
-
-Au ciel immense, infini comme un rêve
-
-Noué de voix, touchers plus doux qu'émaux,
-
-Gemme au regard... et cette image brève
-
- \
-Unit le temps pour ma muse, univers
-
-Irréel comme être que l'on invente
-
-Silencieux, brisant désunis vers.
-
-Dans ma prière, aimé, pour nous je chante
-
- \
-Et te revoir je l'espère si fort.
-
-Toute ma vie à cela se raccroche
-
-Oublieuse et le reste est un effort
-
-Insensé quand du néant je suis proche.
+Et te revoir je l'espère si fort.  
+Toute ma vie à cela se raccroche  
+Oublieuse et le reste est un effort  
+Insensé quand du néant je suis proche.  
 
 {{% callout style="primary" %}}
 Acrostiche : Je me languis de toi.

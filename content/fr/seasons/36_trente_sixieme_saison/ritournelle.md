@@ -28,28 +28,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Au dernier rang du cimetière
+Au dernier rang du cimetière  
+J'aurai ma tombe sous les fleurs,  
+Comme j'aimais tant la lumière !  
+Comme j'aimais tant les couleurs !  
 
-J'aurai ma tombe sous les fleurs,
+La feuille jaune devient rousse,  
+Partout flamboie automne en choeur,  
+Sais-tu comment la mort m'est douce ?  
+Sais-tu comment rebat mon coeur ?  
 
-Comme j'aimais tant la lumière !
-
-Comme j'aimais tant les couleurs !
-
- \
-La feuille jaune devient rousse,
-
-Partout flamboie automne en choeur,
-
-Sais-tu comment la mort m'est douce ?
-
-Sais-tu comment rebat mon coeur ?
-
- \
-La feuille d'automne s'effrite,
-
-Demain sera le jour des morts,
-
-Ma tombe n'aura pas visite,
-
-Ma tombe n'aura pas remords.
+La feuille d'automne s'effrite,  
+Demain sera le jour des morts,  
+Ma tombe n'aura pas visite,  
+Ma tombe n'aura pas remords.  

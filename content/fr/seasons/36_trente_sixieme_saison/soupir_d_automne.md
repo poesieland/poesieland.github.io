@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Si les cieux grisonnent
+Si les cieux grisonnent  
+D'un aplat hautain  
+Les vents arraisonnent  
+L'arbre ivre châtain.  
 
-D'un aplat hautain
+Le soupir d'automne  
+Résonne à demain,  
+Le ciel se bétonne,  
+Niera lendemain.  
 
-Les vents arraisonnent
-
-L'arbre ivre châtain.
-
- \
-Le soupir d'automne
-
-Résonne à demain,
-
-Le ciel se bétonne,
-
-Niera lendemain.
-
- \
-Si le ciel redonne
-
-Un éclat plus beau
-
-Mon coeur ne pardonne
-
-Son coup de sabot.
+Si le ciel redonne  
+Un éclat plus beau  
+Mon coeur ne pardonne  
+Son coup de sabot.  

@@ -24,37 +24,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Danses en couples
+Danses en couples  
+Papillons blancs,  
+Danses si souples  
+En ballets lents ;  
 
-Papillons blancs,
+Danses fragiles,  
+Par deux, jolis,  
+Ballets agiles  
+Aux jours pâlis.  
 
-Danses si souples
+Danse éphémère  
+Comme flocon,  
+Danse légère  
+De mon balcon.  
 
-En ballets lents ;
-
- \
-Danses fragiles,
-
-Par deux, jolis,
-
-Ballets agiles
-
-Aux jours pâlis.
-
- \
-Danse éphémère
-
-Comme flocon,
-
-Danse légère
-
-De mon balcon.
-
- \
-Danse rapproche
-
-Les papillons
-
-Puis les décroche
-
-En tourbillons.
+Danse rapproche  
+Les papillons  
+Puis les décroche  
+En tourbillons.  

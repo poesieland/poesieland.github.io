@@ -10,20 +10,12 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Le ciel est **triste et las**"
 symbolicDays = [ "21 décembre : Solstice d'hiver" ]
 +++
+Le ciel est triste et las de n'imaginer qu'ombres,  
+Chaque nuage exhale un autre cri plaintif,  
+Tant attendu voici le plus court des jours sombres  
+Quand murmure à l'horloge un rouage pensif.  
 
-Le ciel est triste et las de n'imaginer qu'ombres,
-
-Chaque nuage exhale un autre cri plaintif,
-
-Tant attendu voici le plus court des jours sombres
-
-Quand murmure à l'horloge un rouage pensif.
-
- \
-Timidement s'en vient une saison changée ;
-
-Il a perdu son grade, il traîne des pieds lourds,
-
-Voici l'hiver perdu, sa raison dérangée,
-
-Le ciel est las, si triste aux nuages balourds.
+Timidement s'en vient une saison changée ;  
+Il a perdu son grade, il traîne des pieds lourds,  
+Voici l'hiver perdu, sa raison dérangée,  
+Le ciel est las, si triste aux nuages balourds.  

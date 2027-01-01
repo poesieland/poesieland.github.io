@@ -9,29 +9,17 @@ description = "Gare au 🐈 qui **dort** / Quand tu le caresses"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui dort  
+Quand tu le caresses,  
+Ses jolis yeux d'or  
+D'un coup se redressent.  
 
-Gare au chat qui dort
+Petit prédateur  
+Toujours sur la brèche  
+C'est un bon acteur  
+Qui ne se dépêche.  
 
-Quand tu le caresses,
-
-Ses jolis yeux d'or
-
-D'un coup se redressent.
-
- \
-Petit prédateur
-
-Toujours sur la brèche
-
-C'est un bon acteur
-
-Qui ne se dépêche.
-
- \
-Gare au chat qui voit
-
-Ton doux coeur à prendre,
-
-Parti, quel envoi !
-
-Et tu peux l'attendre.
+Gare au chat qui voit  
+Ton doux coeur à prendre,  
+Parti, quel envoi !  
+Et tu peux l'attendre.  

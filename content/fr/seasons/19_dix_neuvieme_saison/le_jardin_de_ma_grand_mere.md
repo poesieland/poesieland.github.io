@@ -9,38 +9,22 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Lorraine" ]
 +++
+Chez ma grand-mère, en son jardin  
+Qui fleurait bon la rose ancienne  
+Elle chassait gourmand gredin  
+Du potager, bonne gardienne.  
 
-Chez ma grand-mère, en son jardin
+Vers la nuit bruissait la forêt,  
+Des vers luisants, doux sémaphores  
+Se jouaient tour à tour, discret  
+Et l'on pinçait les doryphores  
 
-Qui fleurait bon la rose ancienne
+ Rayés comme immonde forçat ;  
+Une saison n'était pareille,  
+Abondance ou disette, ça !  
+Bourdonne épineuse groseille.  
 
-Elle chassait gourmand gredin
-
-Du potager, bonne gardienne.
-
- \
-Vers la nuit bruissait la forêt,
-
-Des vers luisants, doux sémaphores
-
-Se jouaient tour à tour, discret
-
-Et l'on pinçait les doryphores
-
- \
- Rayés comme immonde forçat ;
-
-Une saison n'était pareille,
-
-Abondance ou disette, ça !
-
-Bourdonne épineuse groseille.
-
- \
-La serre aux carreaux tout cassés
-
-Arrête le temps : rien ne bouge !
-
-J'ai tant de souvenirs passés
-
-Sur la colline au sable rouge.
+La serre aux carreaux tout cassés  
+Arrête le temps : rien ne bouge !  
+J'ai tant de souvenirs passés  
+Sur la colline au sable rouge.  

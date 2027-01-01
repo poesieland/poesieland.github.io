@@ -21,46 +21,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Capturé
+Capturé  
+C'est l'automne,  
+Azuré  
+S'en étonne ;  
 
-C'est l'automne,
+Nuancier,  
+Brûlant jaune,  
+Dépensier,  
+Pauvre aumône.  
 
-Azuré
+Ecorneur  
+De miracle,  
+Flagorneur,  
+Faux oracle !  
 
-S'en étonne ;
+Revoici  
+Sa lumière,  
+Sans merci,  
+Fondrière.  
 
- \
-Nuancier,
-
-Brûlant jaune,
-
-Dépensier,
-
-Pauvre aumône.
-
- \
-Ecorneur
-
-De miracle,
-
-Flagorneur,
-
-Faux oracle !
-
- \
-Revoici
-
-Sa lumière,
-
-Sans merci,
-
-Fondrière.
-
- \
-Olfactif,
-
-Sol humide,
-
-Beau, captif,
-
-M'intimide !
+Olfactif,  
+Sol humide,  
+Beau, captif,  
+M'intimide !  

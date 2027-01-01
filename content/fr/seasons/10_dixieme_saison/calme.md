@@ -9,32 +9,20 @@ acrostiche = "Calme, prières"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Caressée, une note  
+Accentue un refrain,  
+La lune qui sanglote  
+Murmure sur son sein  
 
-Caressée, une note
+Etrange clarté pâle  
+Par le rideau tiré.  
+Rêve : l'ombre s'installe :  
+Intense, désiré,  
 
-Accentue un refrain,
-
-La lune qui sanglote
-
-Murmure sur son sein
-
- \
-Etrange clarté pâle
-
-Par le rideau tiré.
-
-Rêve : l'ombre s'installe :
-
-Intense, désiré,
-
- \
-En son parfum sans heure,
-
-Retenu calme lent
-
-Etreint, la nuit demeure
-
-Silencieuse à présent.
+En son parfum sans heure,  
+Retenu calme lent  
+Etreint, la nuit demeure  
+Silencieuse à présent.  
 
 {{% callout style="primary" %}}
 Acrostiche : Calme, prières.

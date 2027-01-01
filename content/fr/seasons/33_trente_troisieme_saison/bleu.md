@@ -26,22 +26,14 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel est uniforme
+Le ciel est uniforme  
+D'un bleu presque choquant,  
+Nuage filiforme  
+Parti je ne sais quand.  
 
-D'un bleu presque choquant,
-
-Nuage filiforme
-
-Parti je ne sais quand.
-
- \
-Coup de maître, un grand roque,
-
-Ouverture aux échecs !
-
-Infini, le bleu croque
-
-Rires des étés secs.
-
+Coup de maître, un grand roque,  
+Ouverture aux échecs !  
+Infini, le bleu croque  
+Rires des étés secs.  
 
 {{< figure src="/images/bleu_33_0.webp" title="2026" caption="Le 4 juillet" >}}

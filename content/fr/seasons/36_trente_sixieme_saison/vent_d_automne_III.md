@@ -25,37 +25,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Comme au diable pète
+Comme au diable pète  
+Le vent  
+On dirait tempête  
+Devant ;  
 
-Le vent
+Féroce, automnale  
+Humeur,  
+De nouveau banale  
+Rumeur,  
 
-On dirait tempête
+Maussade novembre  
+Eclôt,  
+L'automne se cambre,  
+A l'eau ;  
 
-Devant ;
-
- \
-Féroce, automnale
-
-Humeur,
-
-De nouveau banale
-
-Rumeur,
-
- \
-Maussade novembre
-
-Eclôt,
-
-L'automne se cambre,
-
-A l'eau ;
-
- \
-Chaque jour offerte
-
-Couleur,
-
-Saison vole, experte,
-
-Sans heurt.
+Chaque jour offerte  
+Couleur,  
+Saison vole, experte,  
+Sans heurt.  

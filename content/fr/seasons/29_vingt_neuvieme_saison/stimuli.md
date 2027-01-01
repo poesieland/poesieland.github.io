@@ -21,21 +21,14 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dans le miroitement de la nuit faite mer
+Dans le miroitement de la nuit faite mer  
+A l'intérieur grandi d'un kaléidoscope[^1]  
+Se mélangent parfums du plus clair à l'amer  
+Comme lent vibrato d'un mental endoscope.  
 
-A l'intérieur grandi d'un kaléidoscope[^1]
-
-Se mélangent parfums du plus clair à l'amer
-
-Comme lent vibrato d'un mental endoscope.
-
- \
-Au moins cinq, tous les sens, riches de stimuli,
-
-Accords déconcertants, synonymes de vivre
-
-Me rendent tant unique, à celui qui me lit
-
-Reviens pour t'enivrer, sur, virtuel, ce livre.
+Au moins cinq, tous les sens, riches de stimuli,  
+Accords déconcertants, synonymes de vivre  
+Me rendent tant unique, à celui qui me lit  
+Reviens pour t'enivrer, sur, virtuel, ce livre.  
 
 [^1]: Clin d'oeil au titre de cette Saison.

@@ -9,29 +9,17 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "21 décembre : Solstice d'hiver" ]
 +++
+Demain plus court sera  
+Son parcours, folle course :  
+Dame Lune et Grande Ourse  
+Gagnent, le ciel fera  
 
-Demain plus court sera
+De la nuit son écharpe,  
+Le soleil pâle et blanc  
+Expire, un indolent  
+Chant des solstices, harpe  
 
-Son parcours, folle course :
-
-Dame Lune et Grande Ourse
-
-Gagnent, le ciel fera
-
- \
-De la nuit son écharpe,
-
-Le soleil pâle et blanc
-
-Expire, un indolent
-
-Chant des solstices, harpe
-
- \
-Bercée aux coeurs plaintifs,
-
-Ce jour est minuscule,
-
-Une aube ? Un crépuscule ?
-
-Abîmes distinctifs.
+Bercée aux coeurs plaintifs,  
+Ce jour est minuscule,  
+Une aube ? Un crépuscule ?  
+Abîmes distinctifs.  

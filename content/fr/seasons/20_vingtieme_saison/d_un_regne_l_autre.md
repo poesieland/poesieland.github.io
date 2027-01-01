@@ -9,41 +9,25 @@ info = "Le thème de la disparition traité de façon surréaliste en descendant
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Trop de solitude  
+A flétri la chair,  
+Comme un interlude,  
+Un air d'amour cher.  
 
-Trop de solitude
+Un poil blanc, fais gaffe !  
+Un coeur pur pécha.  
+Un bébé s'esclaffe  
+Au ronron du chat.  
 
-A flétri la chair,
+Perds-tu tes racines ?  
+Un rêve incendié  
+Ricoche en famines :  
+La rose a mendié.  
 
-Comme un interlude,
-
-Un air d'amour cher.
-
- \
-Un poil blanc, fais gaffe !
-
-Un coeur pur pécha.
-
-Un bébé s'esclaffe
-
-Au ronron du chat.
-
- \
-Perds-tu tes racines ?
-
-Un rêve incendié
-
-Ricoche en famines :
-
-La rose a mendié.
-
- \
-Poussière, empeigne,
-
-Ton nom disparais :
-
-Le dernier règne,
-
-Chemins et murets.
+Poussière, empeigne,  
+Ton nom disparais :  
+Le dernier règne,  
+Chemins et murets.  
 
 {{% callout style="primary" %}}
 Le thème de la disparition traité de façon surréaliste en descendant vers le règne minéral.

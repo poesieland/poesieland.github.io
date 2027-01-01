@@ -8,47 +8,27 @@ tags = ["saisons", "1997", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+L'automne au long cours  
+Au soleil se blesse,  
+Il ravit les jours  
+En fausse promesse.  
 
-L'automne au long cours
+D'inutiles pleurs  
+Pourrissent tes feuilles,  
+Et tous nos bonheurs  
+De brume s'endeuillent.  
 
-Au soleil se blesse,
+Automne espéré,  
+Qu'offre ta misère ?  
+Le temps dévoré  
+Cueillant la lumière.  
 
-Il ravit les jours
+Cache, malandrin,  
+Ta tendresse douce  
+Où chaque chemin  
+Prend odeur de mousse !  
 
-En fausse promesse.
-
- \
-D'inutiles pleurs
-
-Pourrissent tes feuilles,
-
-Et tous nos bonheurs
-
-De brume s'endeuillent.
-
- \
-Automne espéré,
-
-Qu'offre ta misère ?
-
-Le temps dévoré
-
-Cueillant la lumière.
-
- \
-Cache, malandrin,
-
-Ta tendresse douce
-
-Où chaque chemin
-
-Prend odeur de mousse !
-
- \
-L'air des coloris
-
-Et des fruits d'automne...
-
-Mais oui, tu souris
-
-Au cœur qui s'étonne !
+L'air des coloris  
+Et des fruits d'automne...  
+Mais oui, tu souris  
+Au cœur qui s'étonne !  

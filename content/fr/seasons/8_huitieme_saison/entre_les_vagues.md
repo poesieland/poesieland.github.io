@@ -9,36 +9,22 @@ acrostiche = "Entre les vagues"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Entre le rêve et le sommeil,  
+Nocturne aubade avant l'éveil  
+Tissée à l'écume blafarde,  
+Ressac d'un songe qui s'attarde,  
+En ma main close un ciel promis.  
 
-Entre le rêve et le sommeil,
+Les oiseaux chantent, endormis,  
+Esquisses de soyeux plumages,  
+Secrets comme autant de présages.  
 
-Nocturne aubade avant l'éveil
-
-Tissée à l'écume blafarde,
-
-Ressac d'un songe qui s'attarde,
-
-En ma main close un ciel promis.
-
- \
-Les oiseaux chantent, endormis,
-
-Esquisses de soyeux plumages,
-
-Secrets comme autant de présages.
-
- \
-Vitrail sur la mer, on l'entend
-
-Annoncer vie en un instant,
-
-Givre de soleil sous la brume...
-
-Union d'océan et plume
-
-Echappée au berceau mutin :
-
-Sourire, la mer au matin.
+Vitrail sur la mer, on l'entend  
+Annoncer vie en un instant,  
+Givre de soleil sous la brume...  
+Union d'océan et plume  
+Echappée au berceau mutin :  
+Sourire, la mer au matin.  
 
 {{% callout style="primary" %}}
 Acrostiche : Entre les vagues.

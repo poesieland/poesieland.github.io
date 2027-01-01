@@ -9,20 +9,12 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Paris" ]
 +++
+Adieux à mes étoiles,  
+Ville, fausses lueurs.  
+A dieu, âmes et toiles,  
+Vis les fosses, lus heurts !  
 
-Adieux à mes étoiles,
-
-Ville, fausses lueurs.
-
-A dieu, âmes et toiles,
-
-Vis les fosses, lus heurts !
-
- \
-Brisants de l'écriture
-
-Versent les jours meilleurs.
-
-Brise, ans de l'écrit turent
-
-Versets venus d'ailleurs.
+Brisants de l'écriture  
+Versent les jours meilleurs.  
+Brise, ans de l'écrit turent  
+Versets venus d'ailleurs.  

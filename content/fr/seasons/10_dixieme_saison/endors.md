@@ -9,18 +9,12 @@ acrostiche = "Endors"
 verseLength = 11
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Emu, quand la nuit prendra sa part de rêve
-
-Naîtra cet accord d'une illusion brève
-
-Dans le vol planant des monts dans le lointain,
-
-Ombre, un ciel marine où la lune déteint...
-
-Rire sans couleur, les paupières se closent,
-
-Sourire endormi, nos cœurs se reposent...
+Emu, quand la nuit prendra sa part de rêve  
+Naîtra cet accord d'une illusion brève  
+Dans le vol planant des monts dans le lointain,  
+Ombre, un ciel marine où la lune déteint...  
+Rire sans couleur, les paupières se closent,  
+Sourire endormi, nos cœurs se reposent...  
 
 {{% callout style="primary" %}}
 Acrostiche : Endors.

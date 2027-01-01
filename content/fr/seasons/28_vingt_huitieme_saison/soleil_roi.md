@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il a chassé la lune,
+Il a chassé la lune,  
+Révélé l'horizon  
+Et de deux choses l'une  
+Je rêve ou j'ai raison.  
 
-Révélé l'horizon
+Il a repris sa course,  
+Remis tout en couleur,  
+Renversé la Grande Ourse,  
+Et revoici chaleur !  
 
-Et de deux choses l'une
-
-Je rêve ou j'ai raison.
-
- \
-Il a repris sa course,
-
-Remis tout en couleur,
-
-Renversé la Grande Ourse,
-
-Et revoici chaleur !
-
- \
-Soleil, divine sphère,
-
-Chatouille de rayons,
-
-Le roi de l'atmosphère
-
-Revenu dit : brillons !
+Soleil, divine sphère,  
+Chatouille de rayons,  
+Le roi de l'atmosphère  
+Revenu dit : brillons !  

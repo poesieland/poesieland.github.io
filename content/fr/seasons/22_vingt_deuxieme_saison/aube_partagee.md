@@ -10,42 +10,26 @@ pictures = ["2024" ]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le jour se lève  
+Pour toi, pour moi,  
+Serait-ce un rêve ?  
+Commun émoi !  
 
-Le jour se lève
+Le ciel se fêle,  
+Brise un carcan,  
+La vue est belle  
+Mais jusqu'à quand ?  
 
-Pour toi, pour moi,
+Le coeur partage  
+Regard croisé,  
+Plus qu'une image,  
+Matin boisé  
 
-Serait-ce un rêve ?
+Ce sont nos vies  
+Car ce beau jour  
+Exprime envies,  
+Tout notre amour.  
 
-Commun émoi !
+{{< figure src="/images/aube_partagee_22_0.webp" title="2024" caption="Annecy ce matin-là" >}}
 
- \
-Le ciel se fêle,
-
-Brise un carcan,
-
-La vue est belle
-
-Mais jusqu'à quand ?
-
- \
-Le coeur partage
-
-Regard croisé,
-
-Plus qu'une image,
-
-Matin boisé
-
- \
-Ce sont nos vies
-
-Car ce beau jour
-
-Exprime envies,
-
-Tout notre amour.
-
-{{< figure src="/images/aube_partagee_22_0.webp" title="2024"  caption="Annecy ce matin-là" >}}
-
-{{< figure src="/images/aube_partagee_22_1.webp" title="2024"  caption="Charleroi au même moment" >}}
+{{< figure src="/images/aube_partagee_22_1.webp" title="2024" caption="Charleroi au même moment" >}}

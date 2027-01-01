@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Quand un avion trace
+Quand un avion trace  
+Un trait de mille feux  
+Le soir doux nous embrasse :  
+Ils partent si vifs, eux !  
 
-Un trait de mille feux
+Peut-être des tropiques  
+Où les hommes sont nus,  
+Les tambours sont magiques  
+Et les chants inconnus.  
 
-Le soir doux nous embrasse :
+Peut-être une romance  
+Par-delà l'océan  
+Comme on attend, balance,  
+Assis sur son séant.  
 
-Ils partent si vifs, eux !
-
- \
-Peut-être des tropiques
-
-Où les hommes sont nus,
-
-Les tambours sont magiques
-
-Et les chants inconnus.
-
- \
-Peut-être une romance
-
-Par-delà l'océan
-
-Comme on attend, balance,
-
-Assis sur son séant.
-
- \
-Quand un avion vole,
-
-Disparaît au lointain
-
-Mon coeur donne l'obole
-
-Au soir tout de satin.
+Quand un avion vole,  
+Disparaît au lointain  
+Mon coeur donne l'obole  
+Au soir tout de satin.  

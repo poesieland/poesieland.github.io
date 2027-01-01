@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Rieur ou pâli
+Rieur ou pâli  
+Soleil est le même,  
+Ses photons il sème,  
+Coeur jamais sali.  
 
-Soleil est le même,
+Incline ton axe,  
+Terre ! Au temps blasé  
+Le soir embrasé  
+Tôt venu, te taxe !  
 
-Ses photons il sème,
-
-Coeur jamais sali.
-
- \
-Incline ton axe,
-
-Terre ! Au temps blasé
-
-Le soir embrasé
-
-Tôt venu, te taxe !
-
- \
-Tant de pâmoisons
-
-Vives, automnales
-
-Sont dans les annales
-
-De belles saisons.
+Tant de pâmoisons  
+Vives, automnales  
+Sont dans les annales  
+De belles saisons.  

@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Fraîcheur vive,
+Fraîcheur vive,  
+Ciel bleuté,  
+L'hiver, rive  
+De beauté.  
 
-Ciel bleuté,
+Tant de givre,  
+Patatras,  
+L'hiver ivre  
+Tend les bras.  
 
-L'hiver, rive
-
-De beauté.
-
- \
-Tant de givre,
-
-Patatras,
-
-L'hiver ivre
-
-Tend les bras.
-
- \
-Il babille,
-
-Entrechat,
-
-L'hiver brille,
-
-Joue à chat.
+Il babille,  
+Entrechat,  
+L'hiver brille,  
+Joue à chat.  

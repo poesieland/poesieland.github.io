@@ -17,41 +17,25 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "D'après un passage de l'opéra \"Turandot\""
 +++
+Nul ne sait ce qu'il aime  
+Ou croit pouvoir donner,  
+Notre cœur est bohème,  
+Léger, peut pardonner.  
 
-Nul ne sait ce qu'il aime
+Ose t-il l'inconstance  
+Nommée en ses tourments ?  
+Et l'esprit qui le tance  
+Sait-il ces doux moments ?  
 
-Ou croit pouvoir donner,
+Si l'on voulait tout dire  
+Un langage nouveau  
+Ne pourrait d'un sourire  
+Suggérer le cadeau.  
 
-Notre cœur est bohème,
-
-Léger, peut pardonner.
-
- \
-Ose t-il l'inconstance
-
-Nommée en ses tourments ?
-
-Et l'esprit qui le tance
-
-Sait-il ces doux moments ?
-
- \
-Si l'on voulait tout dire
-
-Un langage nouveau
-
-Ne pourrait d'un sourire
-
-Suggérer le cadeau.
-
- \
-Alors, croire, est-ce vivre ?
-
-Papillons malicieux
-
-Réécrivent le livre
-
-Aux amours délient cieux.
+Alors, croire, est-ce vivre ?  
+Papillons malicieux  
+Réécrivent le livre  
+Aux amours délient cieux.  
 
 {{% callout style="primary" %}}
 "Nul ne le saura" en italien.

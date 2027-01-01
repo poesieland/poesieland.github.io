@@ -9,29 +9,17 @@ verseLength = 8
 locations = ["Où je nai pas été"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Dans le pays du bout du monde  
+La lande offre son charme flou,  
+Les broussailles forment leur ronde  
+Que le vent chasse tout au bout.  
 
-Dans le pays du bout du monde
+Sur les murets de pierres grises  
+Le ciel caresse un vieux reflet,  
+Et l'existence loin des crises  
+Dans mon cœur en quiétude enflait.  
 
-La lande offre son charme flou,
-
-Les broussailles forment leur ronde
-
-Que le vent chasse tout au bout.
-
- \
-Sur les murets de pierres grises
-
-Le ciel caresse un vieux reflet,
-
-Et l'existence loin des crises
-
-Dans mon cœur en quiétude enflait.
-
- \
-Repos du peintre en sa chaumière,
-
-Dans l'infini les camaïeux
-
-Versent leur âme et leur lumière
-
-Pour se sentir plus près des Dieux.
+Repos du peintre en sa chaumière,  
+Dans l'infini les camaïeux  
+Versent leur âme et leur lumière  
+Pour se sentir plus près des Dieux.  

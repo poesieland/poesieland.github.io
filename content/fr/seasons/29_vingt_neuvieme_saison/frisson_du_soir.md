@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le soir s'empale
+Le soir s'empale  
+A l'unisson  
+D'un reflet pâle  
+Dans un frisson.  
 
-A l'unisson
+Le soir, osmose,  
+Ciel suspendu  
+Te crie : aime, ose  
+A corps perdu.  
 
-D'un reflet pâle
-
-Dans un frisson.
-
- \
-Le soir, osmose,
-
-Ciel suspendu
-
-Te crie : aime, ose
-
-A corps perdu.
-
- \
-Le soir s'emporte,
-
-Temps trépassé,
-
-Tout à ta porte,
-
-Souffle enlacé.
+Le soir s'emporte,  
+Temps trépassé,  
+Tout à ta porte,  
+Souffle enlacé.  

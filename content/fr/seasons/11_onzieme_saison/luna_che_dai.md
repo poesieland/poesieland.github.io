@@ -10,28 +10,18 @@ acrostiche = "Luna che dai"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La lune que tu donnes :  
+Un pas, les mots résonnent  
+Nés silencieux d'espoir  
+Arraisonnés du soir.  
 
-La lune que tu donnes :
+Collier cassé ; la perle  
+Hante le chant du merle  
+Evadée en la nuit.  
 
-Un pas, les mots résonnent
-
-Nés silencieux d'espoir
-
-Arraisonnés du soir.
-
- \
-Collier cassé ; la perle
-
-Hante le chant du merle
-
-Evadée en la nuit.
-
- \
-D'un souffle qui séduit
-
-Au ciel s'endort le monde
-
-Illuminé sur l'onde !
+D'un souffle qui séduit  
+Au ciel s'endort le monde  
+Illuminé sur l'onde !  
 
 {{% callout style="primary" %}}
 "Lune que tu donnes" en italien.

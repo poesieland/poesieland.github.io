@@ -10,18 +10,12 @@ acrostiche = "Le saut"
 verseLength = 10
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-La lune joue entre tes branches fines
-
-Et la douceur de l'air disait comptines...
-
-Sous ta chanson l'adolescente écrit
-
-Art oublié : voici ce jour le cri
-
-Unique, adieu, bel arbre aux cent poèmes
-
-Touchant le ciel, tresses vertes bohèmes.
+La lune joue entre tes branches fines  
+Et la douceur de l'air disait comptines...  
+Sous ta chanson l'adolescente écrit  
+Art oublié : voici ce jour le cri  
+Unique, adieu, bel arbre aux cent poèmes  
+Touchant le ciel, tresses vertes bohèmes.  
 
 {{% callout style="primary" %}}
 Ce poème décrit l'adolescence d'une amie.

@@ -23,37 +23,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Si je te disais : oh !
+Si je te disais : oh !  
+Rêve d'été bascule,  
+En resterais-tu sot  
+Après la canicule ?  
 
-Rêve d'été bascule,
+Si je te disais : ah !  
+Si le temps nous apporte  
+Le rêve en son éclat  
+Ne lui ferme ta porte !  
 
-En resterais-tu sot
+Si je te disais : où  
+Se cache un rêve tendre ?  
+Se cache un rire fou ?  
+Si je disais : n'attendre !  
 
-Après la canicule ?
-
- \
-Si je te disais : ah !
-
-Si le temps nous apporte
-
-Le rêve en son éclat
-
-Ne lui ferme ta porte !
-
- \
-Si je te disais : où
-
-Se cache un rêve tendre ?
-
-Se cache un rire fou ?
-
-Si je disais : n'attendre !
-
- \
-Si je te disais : ciel !
-
-Si je te disais : aime !
-
-Le rêve est essentiel,
-
-Et je te dirais : sème !
+Si je te disais : ciel !  
+Si je te disais : aime !  
+Le rêve est essentiel,  
+Et je te dirais : sème !  

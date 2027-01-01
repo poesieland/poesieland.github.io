@@ -23,37 +23,22 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "Vers le 22 septembre : Équinoxe d'automne"
 ---
-Le jour termine,
+Le jour termine,  
+Lassé, plus court,  
+Le soir domine  
+Quand l'ombre accourt.  
 
-Lassé, plus court,
+Le jour se lève  
+Tout balbutiant,  
+Ravive sève,  
+Ose le cyan.  
 
-Le soir domine
+Le jour précaire  
+Tend vers le gris,  
+L'été peut taire  
+Son coeur épris.  
 
-Quand l'ombre accourt.
-
- \
-Le jour se lève
-
-Tout balbutiant,
-
-Ravive sève,
-
-Ose le cyan.
-
- \
-Le jour précaire
-
-Tend vers le gris,
-
-L'été peut taire
-
-Son coeur épris.
-
- \
-Vers l'équinoxe
-
-A rejailli
-
-L'ombre qui boxe
-
-Le jour failli.
+Vers l'équinoxe  
+A rejailli  
+L'ombre qui boxe  
+Le jour failli.  

@@ -23,37 +23,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Est-ce l'amorce d'un printemps
+Est-ce l'amorce d'un printemps  
+Qui dans mon coeur se renouvelle ?  
+Et je les sens, je les entends,  
+Les beaux jours rêvés, pêle-mêle :  
 
-Qui dans mon coeur se renouvelle ?
+Les voici presque de retour.  
+L'hiver derrière, tout s'allège  
+Et bourgeonnera tour à tour.  
+Mais demain peut-être qu'il neige,  
 
-Et je les sens, je les entends,
+Beautés blanches, d'un soubresaut  
+Pour embrasser, échevelées,  
+Février gras, qui rit tout sot  
+De tant d'amours renouvelées.  
 
-Les beaux jours rêvés, pêle-mêle :
-
- \
-Les voici presque de retour.
-
-L'hiver derrière, tout s'allège
-
-Et bourgeonnera tour à tour.
-
-Mais demain peut-être qu'il neige,
-
- \
-Beautés blanches, d'un soubresaut
-
-Pour embrasser, échevelées,
-
-Février gras, qui rit tout sot
-
-De tant d'amours renouvelées.
-
- \
-Entendez-vous ces gais flonflons ?
-
-Carnavals et leurs cavalcades !
-
-Printemps rieur et ses jours longs,
-
-Célébré dans quelques décades !
+Entendez-vous ces gais flonflons ?  
+Carnavals et leurs cavalcades !  
+Printemps rieur et ses jours longs,  
+Célébré dans quelques décades !  

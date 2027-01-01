@@ -8,31 +8,17 @@ tags = ["philosophie", "1997", "trisyllabe"]
 verseLength = 3
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Et de vivre
-
-Je m'enivre,
-
-Vent sacré,
-
-Liberté,
-
-Cieux et terres
-
-Ephémères.
-
-Souffle long,
-
-Cœur profond
-
-M'ensoleille
-
-De merveille.
-
-Jusqu'au bout,
-
-Après tout.
-
-D'existence
-
-Fine danse.
+Et de vivre  
+Je m'enivre,  
+Vent sacré,  
+Liberté,  
+Cieux et terres  
+Ephémères.  
+Souffle long,  
+Cœur profond  
+M'ensoleille  
+De merveille.  
+Jusqu'au bout,  
+Après tout.  
+D'existence  
+Fine danse.  

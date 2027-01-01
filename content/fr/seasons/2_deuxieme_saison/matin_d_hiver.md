@@ -8,38 +8,22 @@ tags = ["saisons", "1996", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le matin blanc  
+Etend son voile :  
+Mon cœur étoile  
+Au firmament.  
 
-Le matin blanc
+Rosée en perle,  
+Air de cristal,  
+Matin fatal  
+Au chant du merle.  
 
-Etend son voile :
+Matin givré :  
+Alcool de vie,  
+Intime envie,  
+Cœur délivré.  
 
-Mon cœur étoile
-
-Au firmament.
-
- \
-Rosée en perle,
-
-Air de cristal,
-
-Matin fatal
-
-Au chant du merle.
-
- \
-Matin givré :
-
-Alcool de vie,
-
-Intime envie,
-
-Cœur délivré.
-
- \
-Mon désir penche
-
-Vers ton démon,
-
-Soleil tout rond,
-
-Absinthe blanche.
+Mon désir penche  
+Vers ton démon,  
+Soleil tout rond,  
+Absinthe blanche.  

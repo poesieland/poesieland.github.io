@@ -18,28 +18,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Jeter un peu cela soulage
+Jeter un peu cela soulage  
+Comme aux beaux jours de mes six ans,  
+Il faut laisser au temps volage  
+Oublis et rêves médisants.  
 
-Comme aux beaux jours de mes six ans,
+Un dernier tri, c'est une affaire !  
+Des souvenirs qui font rosir,  
+En retrouver et puis défaire :  
+Passé, présent, il faut choisir !  
 
-Il faut laisser au temps volage
-
-Oublis et rêves médisants.
-
- \
-Un dernier tri, c'est une affaire !
-
-Des souvenirs qui font rosir,
-
-En retrouver et puis défaire :
-
-Passé, présent, il faut choisir !
-
- \
-Un dernier tour sur le manège
-
-Pour célébrer l'enfant joyeux,
-
-La poussière s'envole, arpège,
-
-Jeter un peu c'est toujours mieux.
+Un dernier tour sur le manège  
+Pour célébrer l'enfant joyeux,  
+La poussière s'envole, arpège,  
+Jeter un peu c'est toujours mieux.  

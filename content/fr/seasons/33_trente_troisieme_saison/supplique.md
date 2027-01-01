@@ -25,37 +25,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Frappez sur vos poitrines !
+Frappez sur vos poitrines !  
+Frappez sur vos tambours !  
+Sonnez fort les clarines !  
+Comptez tous à rebours !  
 
-Frappez sur vos tambours !
+Nous implorons l'ondée,  
+La pluie au lendemain,  
+Tant d'eau dévergondée  
+Verdira le chemin !  
 
-Sonnez fort les clarines !
+Nous implorons ! Il presse  
+De nous écouter, dieux !  
+Le temps de sécheresse  
+Assèche aussi nos yeux !  
 
-Comptez tous à rebours !
-
- \
-Nous implorons l'ondée,
-
-La pluie au lendemain,
-
-Tant d'eau dévergondée
-
-Verdira le chemin !
-
- \
-Nous implorons ! Il presse
-
-De nous écouter, dieux !
-
-Le temps de sécheresse
-
-Assèche aussi nos yeux !
-
- \
-Frappez d'une cuillère !
-
-Frappez le bouclier !
-
-Venus dans la poussière,
-
-Venus pour supplier !
+Frappez d'une cuillère !  
+Frappez le bouclier !  
+Venus dans la poussière,  
+Venus pour supplier !  

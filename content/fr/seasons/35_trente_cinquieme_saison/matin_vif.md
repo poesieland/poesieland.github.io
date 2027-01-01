@@ -24,46 +24,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Matin jaune,
+Matin jaune,  
+Matin d'or,  
+Quelle aumône ?  
+Quel accord ?  
 
-Matin d'or,
+Matin presse  
+Coeur houleux  
+Mais caresse  
+Ciel mielleux.  
 
-Quelle aumône ?
+C'est l'automne,  
+Matin clair,  
+Ne t'étonne,  
+C'est dans l'air.  
 
-Quel accord ?
+Matin charme,  
+Doux refrain,  
+Et sans larme,  
+Et sans frein,  
 
- \
-Matin presse
-
-Coeur houleux
-
-Mais caresse
-
-Ciel mielleux.
-
- \
-C'est l'automne,
-
-Matin clair,
-
-Ne t'étonne,
-
-C'est dans l'air.
-
- \
-Matin charme,
-
-Doux refrain,
-
-Et sans larme,
-
-Et sans frein,
-
- \
-Matin vole,
-
-Matin court,
-
-Quelle obole ?
-
-Quel atour ?
+Matin vole,  
+Matin court,  
+Quelle obole ?  
+Quel atour ?  

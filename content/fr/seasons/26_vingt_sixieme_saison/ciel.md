@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel beau comme marbre
+Le ciel beau comme marbre  
+A l'éclat différent  
+Se moque bien de l'arbre  
+Qui grandit, préférant  
 
-A l'éclat différent
+Infini dans son oeuvre  
+L'espace courbe, lent,  
+Furtif comme couleuvre  
+Glisse au soleil violent.  
 
-Se moque bien de l'arbre
-
-Qui grandit, préférant
-
- \
-Infini dans son oeuvre
-
-L'espace courbe, lent,
-
-Furtif comme couleuvre
-
-Glisse au soleil violent.
-
- \
-Le ciel serait bien triste
-
-Sans l'humain pour rêver,
-
-Par son regard existe
-
-D'un soupir enlevé !
+Le ciel serait bien triste  
+Sans l'humain pour rêver,  
+Par son regard existe  
+D'un soupir enlevé !  

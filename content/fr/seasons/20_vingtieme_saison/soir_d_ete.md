@@ -8,29 +8,17 @@ tags = ["nature", "ombres et lumières", "saisons", "2024", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Eté, te revoilà !  
+Arrête le pendule  
+Quand ta caresse brûle  
+Le monde en son éclat !  
 
-Eté, te revoilà !
+C'est enfantine et pure  
+Couleur : bleu ciel, le vrai !  
+Et sans aucun apprêt  
+L'espace qui s'épure.  
 
-Arrête le pendule
-
-Quand ta caresse brûle
-
-Le monde en son éclat !
-
- \
-C'est enfantine et pure
-
-Couleur : bleu ciel, le vrai !
-
-Et sans aucun apprêt
-
-L'espace qui s'épure.
-
- \
-A l'horizon blanchi
-
-La ville murmurante
-
-Repose verdoyante
-
-L'esprit du soir fléchi.
+A l'horizon blanchi  
+La ville murmurante  
+Repose verdoyante  
+L'esprit du soir fléchi.  

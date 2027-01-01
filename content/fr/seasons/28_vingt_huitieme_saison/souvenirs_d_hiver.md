@@ -21,34 +21,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-De l'automne à l'hiver
-
-Dis-moi comme Prévert
-
-Souvenirs que tu cueilles...
-
-Tout d'abord, où les feuilles
-
-Vont cacher leurs couleurs,
-
-Dentelles, les voleurs,
-
-De minuscule taille ?
-
-Et les ballots de paille
-
-Ont-ils tant rétréci ?
-
-Le sage au fol récit
-
-Promet bien des palaces
-
-De murmures, de glaces...
-
-Tout velours et satins
-
-Les ballets enfantins...
-
-L'ancien conte m'égare
-
-Quand Noël se prépare.
+De l'automne à l'hiver  
+Dis-moi comme Prévert  
+Souvenirs que tu cueilles...  
+Tout d'abord, où les feuilles  
+Vont cacher leurs couleurs,  
+Dentelles, les voleurs,  
+De minuscule taille ?  
+Et les ballots de paille  
+Ont-ils tant rétréci ?  
+Le sage au fol récit  
+Promet bien des palaces  
+De murmures, de glaces...  
+Tout velours et satins  
+Les ballets enfantins...  
+L'ancien conte m'égare  
+Quand Noël se prépare.  

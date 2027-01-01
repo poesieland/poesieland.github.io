@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Un jour si le désert
+Un jour si le désert  
+Refleurissait peut-être  
+Comme un rêve disert  
+Pousserait pour renaître.  
 
-Refleurissait peut-être
+Un jour si la douleur  
+N'était plus que vestige,  
+Une vie en couleur  
+Tremblante sur sa tige.  
 
-Comme un rêve disert
-
-Pousserait pour renaître.
-
- \
-Un jour si la douleur
-
-N'était plus que vestige,
-
-Une vie en couleur
-
-Tremblante sur sa tige.
-
- \
-Un jour si l'autrefois
-
-Revenait, je me trompe ?
-
-Un jour fleuri, cent fois
-
-Au désert psychopompe.
+Un jour si l'autrefois  
+Revenait, je me trompe ?  
+Un jour fleuri, cent fois  
+Au désert psychopompe.  

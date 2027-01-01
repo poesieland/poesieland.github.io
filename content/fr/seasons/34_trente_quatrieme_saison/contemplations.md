@@ -26,37 +26,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Non, ce n'est pas déjà l'automne,
+Non, ce n'est pas déjà l'automne,  
+Il manque du matin fraîcheur  
+Avant que trépide, pécheur  
+Septembre ; août était monotone.  
 
-Il manque du matin fraîcheur
+Et me voici comptant les jours  
+Jusqu'à bruyante la rentrée,  
+Une existence recentrée,  
+Résonneront les murs, les cours.  
 
-Avant que trépide, pécheur
+J'ai dépassé la ritournelle,  
+Plus de défis à relever,  
+Juste pour vivre se lever...  
+Comme un bambin de maternelle  
 
-Septembre ; août était monotone.
-
- \
-Et me voici comptant les jours
-
-Jusqu'à bruyante la rentrée,
-
-Une existence recentrée,
-
-Résonneront les murs, les cours.
-
- \
-J'ai dépassé la ritournelle,
-
-Plus de défis à relever,
-
-Juste pour vivre se lever...
-
-Comme un bambin de maternelle
-
- \
-Les angoisses de ces "pourquoi ?",
-
-Les réponses que l'on amasse,
-
-Je contemple le temps qui passe,
-
-Tout ce qui brise et laisse coi.
+Les angoisses de ces "pourquoi ?",  
+Les réponses que l'on amasse,  
+Je contemple le temps qui passe,  
+Tout ce qui brise et laisse coi.  

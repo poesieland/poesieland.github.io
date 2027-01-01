@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Coupe et je repousse !
+Coupe et je repousse !  
+Brûle et je verdis !  
+Car la mort est douce  
+Dit-elle aux bandits !  
 
-Brûle et je verdis !
+Coupe et je t'assomme !  
+Brûle mes enfants !  
+Matriarche à l'homme :  
+Je te le défends !  
 
-Car la mort est douce
-
-Dit-elle aux bandits !
-
- \
-Coupe et je t'assomme !
-
-Brûle mes enfants !
-
-Matriarche à l'homme :
-
-Je te le défends !
-
- \
-Coupe sans vergogne !
-
-Brûle sans répit !
-
-Gaïa souffle et cogne,
-
-Ô rage et dépit !
+Coupe sans vergogne !  
+Brûle sans répit !  
+Gaïa souffle et cogne,  
+Ô rage et dépit !  

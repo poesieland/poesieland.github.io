@@ -8,20 +8,12 @@ tags = ["saisons", "nature", "2025", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+S'enivrer sans férir,  
+Floraison monochrome,  
+Un printemps pour guérir,  
+Embrasser dans l'arôme !  
 
-S'enivrer sans férir,
-
-Floraison monochrome,
-
-Un printemps pour guérir,
-
-Embrasser dans l'arôme !
-
- \
-Revivre intensément,
-
-Cerisier, primevère,
-
-A chaque sens aimant
-
-Une ivresse s'avère !
+Revivre intensément,  
+Cerisier, primevère,  
+A chaque sens aimant  
+Une ivresse s'avère !  

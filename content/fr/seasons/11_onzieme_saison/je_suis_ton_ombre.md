@@ -9,34 +9,20 @@ acrostiche = "Je suis ton ombre"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-J'obéis à chaque désir
-
-Et la nuit seule fait frémir
-
-Souple, ma forme déliée.
-
-Une lumière m'a liée
-
-Intangible, tout près de toi
-
-Sans relief, la rue est mon toit.
-
-Trop de flambeaux et je m'affole !
-
-Ô ta main guère ne console
-
-Ni ne me donnera de cœur...
-
-Oses-tu peindre de couleur
-
-Mon reflet qui saute, tressaille ?
-
-Baissé, tu joues avec ma taille...
-
-Rime du jour et du décor
-
-Et je te suis jusqu'à la mort.
+J'obéis à chaque désir  
+Et la nuit seule fait frémir  
+Souple, ma forme déliée.  
+Une lumière m'a liée  
+Intangible, tout près de toi  
+Sans relief, la rue est mon toit.  
+Trop de flambeaux et je m'affole !  
+Ô ta main guère ne console  
+Ni ne me donnera de cœur...  
+Oses-tu peindre de couleur  
+Mon reflet qui saute, tressaille ?  
+Baissé, tu joues avec ma taille...  
+Rime du jour et du décor  
+Et je te suis jusqu'à la mort.  
 
 {{% callout style="primary" %}}
 Acrostiche : Je suis ton ombre.

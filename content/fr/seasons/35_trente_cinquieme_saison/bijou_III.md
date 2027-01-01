@@ -22,19 +22,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui saute
+Gare au chat qui saute  
+D'un bond dans la cour  
+Et dans l'herbe haute,  
+Malhabile, court !  
 
-D'un bond dans la cour
-
-Et dans l'herbe haute,
-
-Malhabile, court !
-
- \
-Gare au chat qui pète
-
-Au diable et s'enfuit,
-
-Reviendra, minette,
-
-Juste avant la nuit !
+Gare au chat qui pète  
+Au diable et s'enfuit,  
+Reviendra, minette,  
+Juste avant la nuit !  

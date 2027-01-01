@@ -9,36 +9,22 @@ acrostiche = "Songe d'un levant"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sur la douceur de mes paupières,  
+Osant à peine ses prières  
+Naît le soleil. Je chanterai  
+Germé le jour d'un ciel plus vrai,  
+Etranger, proche après l'aurore.  
 
-Sur la douceur de mes paupières,
+Donnée à lui la Terre adore  
+Une seule giration,  
+Native, effleure passion.  
 
-Osant à peine ses prières
-
-Naît le soleil. Je chanterai
-
-Germé le jour d'un ciel plus vrai,
-
-Etranger, proche après l'aurore.
-
- \
-Donnée à lui la Terre adore
-
-Une seule giration,
-
-Native, effleure passion.
-
- \
-Levant vers l'astre mon visage
-
-En l'immobile paysage
-
-Vers lui je lance cet appel :
-
-Avant ton zénith, ivre, tel
-
-Notre berceau, guide nos rêves !
-
-Terre, Soleil, le temps s'élèvent !
+Levant vers l'astre mon visage  
+En l'immobile paysage  
+Vers lui je lance cet appel :  
+Avant ton zénith, ivre, tel  
+Notre berceau, guide nos rêves !  
+Terre, Soleil, le temps s'élèvent !  
 
 {{% callout style="primary" %}}
 Acrostiche : Songe d'un levant.

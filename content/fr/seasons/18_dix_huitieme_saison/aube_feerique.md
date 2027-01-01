@@ -9,29 +9,17 @@ verseLength = 8
 locations = ["Charleroi"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Encore un jour qui m'éblouit  
+De rose, de miel et d'ambre,  
+Plus loin terrils et puis la Sambre :  
+Une route s'évanouit  
 
-Encore un jour qui m'éblouit
+En ses courbes à l'heure blonde.  
+Le ciel m'étreint de sa candeur,  
+Ses joues nuages en rondeur  
+Pommelée, ô douce féconde  
 
-De rose, de miel et d'ambre,
-
-Plus loin terrils et puis la Sambre :
-
-Une route s'évanouit
-
- \
-En ses courbes à l'heure blonde.
-
-Le ciel m'étreint de sa candeur,
-
-Ses joues nuages en rondeur
-
-Pommelée, ô douce féconde
-
- \
-Esquisse d'éclat qui renaît.
-
-Je passe, la nuée explose
-
-D'ambre, de miel et de rose,
-
-Le jour d'un souffle revenait.
+Esquisse d'éclat qui renaît.  
+Je passe, la nuée explose  
+D'ambre, de miel et de rose,  
+Le jour d'un souffle revenait.  

@@ -9,32 +9,20 @@ acrostiche = "A tâtons"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+A tâtons ta main m'éveille  
+Traçant nouveau, clair matin  
+Aube lente où s'émerveille  
+Tremblant, le ciel, chant lointain  
 
-A tâtons ta main m'éveille
+Offert où mûrit ramure ;  
+Notre cabane en roseaux  
+Sourit lorsque ton murmure  
+Danse parmi les oiseaux.  
 
-Traçant nouveau, clair matin
-
-Aube lente où s'émerveille
-
-Tremblant, le ciel, chant lointain
-
- \
-Offert où mûrit ramure ;
-
-Notre cabane en roseaux
-
-Sourit lorsque ton murmure
-
-Danse parmi les oiseaux.
-
- \
-En mes bras je réconforte
-
-Suggéré, ce que tu dis ;
-
-Invite lorsque s'emporte
-
-Rêve de nos paradis !
+En mes bras je réconforte  
+Suggéré, ce que tu dis ;  
+Invite lorsque s'emporte  
+Rêve de nos paradis !  
 
 {{% callout style="primary" %}}
 Acrostiche : A tâtons.

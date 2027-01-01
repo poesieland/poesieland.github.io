@@ -24,39 +24,24 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Balbutie
+Balbutie  
+La couleur,  
+Calvitie,  
+Ciel voleur  
 
-La couleur,
+Qui s'envole  
+Demi-cyan,  
+D'ombre folle,  
+Insouciant ;  
 
-Calvitie,
+Fleur d'automne  
+Pose ton  
+Qui chantonne...  
+Baryton ?  
 
-Ciel voleur
-
- \
-Qui s'envole
-
-Demi-cyan,
-
-D'ombre folle,
-
-Insouciant ;
-
- \
-Fleur d'automne
-
-Pose ton
-
-Qui chantonne...
-
-Baryton ?
-
- \
-Au parterre
-
-D'un éclat
-
-Solitaire,
-
-Discret, là.
+Au parterre  
+D'un éclat  
+Solitaire,  
+Discret, là.  
 
 {{< figure src="/images/eclat_d_automne_35_0.webp" title="2026" caption="Lavatère annuelle, le 23 août" >}}

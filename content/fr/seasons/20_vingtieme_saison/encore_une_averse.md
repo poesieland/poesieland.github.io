@@ -8,38 +8,22 @@ tags = ["nature", "2024", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Encore une averse  
+Au ciel soupirant,  
+Et s'il pleut à verse  
+C'est désespérant !  
 
-Encore une averse
+Si le soleil brille,  
+Foudroie un décor,  
+Perle à la brindille  
+S'irise en accord !  
 
-Au ciel soupirant,
+Avec de la chance  
+L'arc-en-ciel rira,  
+Un nuage danse  
+Et couleur vivra !  
 
-Et s'il pleut à verse
-
-C'est désespérant !
-
- \
-Si le soleil brille,
-
-Foudroie un décor,
-
-Perle à la brindille
-
-S'irise en accord !
-
- \
-Avec de la chance
-
-L'arc-en-ciel rira,
-
-Un nuage danse
-
-Et couleur vivra !
-
- \
-Encore une ondée
-
-Sur mon jardinet,
-
-La terre est bondée
-
-Et fâché minet !
+Encore une ondée  
+Sur mon jardinet,  
+La terre est bondée  
+Et fâché minet !  

@@ -9,14 +9,10 @@ acrostiche = "Joie"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Je t'ai souri, le jour bohème
-
-Offre l'éclat d'un matin frais,
-
-Invitant l'oiseau, j'offrirais
-
-En une image, ce poème.
+Je t'ai souri, le jour bohème  
+Offre l'éclat d'un matin frais,  
+Invitant l'oiseau, j'offrirais  
+En une image, ce poème.  
 
 {{% callout style="primary" %}}
 Acrostiche : Joie.

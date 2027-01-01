@@ -8,38 +8,22 @@ tags = ["attitudes", "2025", "octosyllabe"]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Comme un diamant sur une bague  
+Est délicatement serti  
+Le sommeil rêveur en sa vague  
+Au chat est si bien assorti.  
 
-Comme un diamant sur une bague
+Les précieuses pierres de lune  
+Rechargent magique pouvoir  
+Et s'il fait grand jour pose l'une  
+Ou l'autre patte : ne rien voir !  
 
-Est délicatement serti
+Elle m'attire, ta fourrure  
+Soyeuse, ô mon doux chat qui dort,  
+Si tu ronronnes, je suis sûre  
+Que je peux m'y noyer encor.  
 
-Le sommeil rêveur en sa vague
-
-Au chat est si bien assorti.
-
- \
-Les précieuses pierres de lune
-
-Rechargent magique pouvoir
-
-Et s'il fait grand jour pose l'une
-
-Ou l'autre patte : ne rien voir !
-
- \
-Elle m'attire, ta fourrure
-
-Soyeuse, ô mon doux chat qui dort,
-
-Si tu ronronnes, je suis sûre
-
-Que je peux m'y noyer encor.
-
- \
-Ton précieux sommeil se protège
-
-Dans une boîte, en boule, enfoui,
-
-Qu'il pleuve, qu'il vente, qu'il neige :
-
-Dormir est tout un art, chef, oui !
+Ton précieux sommeil se protège  
+Dans une boîte, en boule, enfoui,  
+Qu'il pleuve, qu'il vente, qu'il neige :  
+Dormir est tout un art, chef, oui !  

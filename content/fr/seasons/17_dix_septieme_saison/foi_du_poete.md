@@ -8,38 +8,22 @@ tags = ["philosophie", "2004", "heptasyllabe"]
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Je veux rêver le monde  
+Et vivre en ses présents.  
+Je voudrais être blonde  
+Au bleu de tes brisants.  
 
-Je veux rêver le monde
+Comme la vague a mère,  
+Le poète a les jours  
+Qui scandent : "beau !" L'âme erre  
+Pour ressentir, toujours.  
 
-Et vivre en ses présents.
+J'irai, comme en soi-même  
+On entrouvre un chemin.  
+Le poète anathème  
+Offre au matin sa main.  
 
-Je voudrais être blonde
-
-Au bleu de tes brisants.
-
- \
-Comme la vague a mère,
-
-Le poète a les jours
-
-Qui scandent : "beau !" L'âme erre
-
-Pour ressentir, toujours.
-
- \
-J'irai, comme en soi-même
-
-On entrouvre un chemin.
-
-Le poète anathème
-
-Offre au matin sa main.
-
- \
-Dans l'art l'homme culmine,
-
-Solitaire, osera...
-
-L'immortelle étamine
-
-Refertilisera.
+Dans l'art l'homme culmine,  
+Solitaire, osera...  
+L'immortelle étamine  
+Refertilisera.  

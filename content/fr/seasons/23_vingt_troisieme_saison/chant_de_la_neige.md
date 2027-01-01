@@ -9,56 +9,32 @@ info = "Métrique variable : 4, 3."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Tombe la neige  
+Sans façon,  
+Un florilège  
+Sans un son !  
 
-Tombe la neige
+Ame enfantine,  
+C'est mouillé !  
+Chante comptine,  
+Oh, douillet !  
 
-Sans façon,
+Tombe charnelle  
+Un instant,  
+Pas éternelle  
+Et pourtant !  
 
-Un florilège
+Dans un poème  
+Blanc perlé  
+Neige bohème  
+Au balai !  
 
-Sans un son !
+C'est un spectacle  
+Si touchant,  
+L'air réceptacle  
+D'un tel chant !  
 
- \
-Ame enfantine,
-
-C'est mouillé !
-
-Chante comptine,
-
-Oh, douillet !
-
- \
-Tombe charnelle
-
-Un instant,
-
-Pas éternelle
-
-Et pourtant !
-
- \
-Dans un poème
-
-Blanc perlé
-
-Neige bohème
-
-Au balai !
-
- \
-C'est un spectacle
-
-Si touchant,
-
-L'air réceptacle
-
-D'un tel chant !
-
- \
-Tombe, jaseuse
-
-En tapis,
-
-Fondra, taiseuse,
-
-Et tant pis !
+Tombe, jaseuse  
+En tapis,  
+Fondra, taiseuse,  
+Et tant pis !  

@@ -9,47 +9,27 @@ info = ""
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le jour se lève,  
+Discret, glorieux,  
+Un ciel sans trêve   
+Emplit les yeux.  
 
-Le jour se lève,
+Aube fugace,  
+Retiens l'instant !  
+Un souffle passe  
+Et change tant !  
 
-Discret, glorieux,
+Le ciel se pâme,  
+Rose fécond,  
+Brûle sa trame,  
+Toile ou flocon ?  
 
-Un ciel sans trêve 
+Quand je respire  
+Je sens douceur,  
+Tourne la spire  
+Du temps censeur.  
 
-Emplit les yeux.
-
- \
-Aube fugace,
-
-Retiens l'instant !
-
-Un souffle passe
-
-Et change tant !
-
- \
-Le ciel se pâme,
-
-Rose fécond,
-
-Brûle sa trame,
-
-Toile ou flocon ?
-
- \
-Quand je respire
-
-Je sens douceur,
-
-Tourne la spire
-
-Du temps censeur.
-
- \
-Azur mature,
-
-S'éteint l'éclat,
-
-Fin du murmure,
-
-Le jour est là.
+Azur mature,  
+S'éteint l'éclat,  
+Fin du murmure,  
+Le jour est là.  

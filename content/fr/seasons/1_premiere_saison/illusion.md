@@ -8,19 +8,11 @@ tags = ["philosophie", "1995", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-L'ennui ronge nos âmes,
-
-Défigure les femmes ;
-
-C'est un poison mortel
-
-Ainsi qu'un grand appel
-
-A l'éternel abîme
-
-Où tombe de la cime
-
-L'Homme, grand aveuglé
-
-Qui se crut déifié.
+L'ennui ronge nos âmes,  
+Défigure les femmes ;  
+C'est un poison mortel  
+Ainsi qu'un grand appel  
+A l'éternel abîme  
+Où tombe de la cime  
+L'Homme, grand aveuglé  
+Qui se crut déifié.  

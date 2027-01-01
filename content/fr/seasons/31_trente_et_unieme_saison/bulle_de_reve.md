@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je le croyais réel
+Je le croyais réel  
+Ce rêve fantastique,  
+Dans ce monde cruel  
+Une bulle plastique.  
 
-Ce rêve fantastique,
+Mais quel est cet endroit ?  
+Etendu sur ma couche  
+Une bulle tout droit  
+Grandit, rêve me touche.  
 
-Dans ce monde cruel
-
-Une bulle plastique.
-
- \
-Mais quel est cet endroit ?
-
-Etendu sur ma couche
-
-Une bulle tout droit
-
-Grandit, rêve me touche.
-
- \
-Libéré, mon bateau
-
-S'élance hors de sa crique,
-
-Gagnant, jamais trop tôt
-
-Ile-bulle onirique.
+Libéré, mon bateau  
+S'élance hors de sa crique,  
+Gagnant, jamais trop tôt  
+Ile-bulle onirique.  

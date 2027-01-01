@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le soir va tôt tomber
+Le soir va tôt tomber  
+Pour bercer demis songes,  
+A l'horizon bombé  
+Comme nasses replongent  
 
-Pour bercer demis songes,
+Pêcher heure d'hiver ;  
+Une lueur dorée  
+Chantonne sur le vert,  
+Voici l'ombre à l'orée...  
 
-A l'horizon bombé
-
-Comme nasses replongent
-
- \
-Pêcher heure d'hiver ;
-
-Une lueur dorée
-
-Chantonne sur le vert,
-
-Voici l'ombre à l'orée...
-
- \
-Les feuilles poissent gras,
-
-Glissant sur le bitume,
-
-Le soir ouvre ses bras
-
-En frappant son enclume.
+Les feuilles poissent gras,  
+Glissant sur le bitume,  
+Le soir ouvre ses bras  
+En frappant son enclume.  

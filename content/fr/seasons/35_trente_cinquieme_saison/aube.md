@@ -23,30 +23,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'aube bascule,
+L'aube bascule,  
+Encore un trait !  
+Le ciel calcule,  
+Le ciel est prêt !  
 
-Encore un trait !
+L'aube a des ailes,  
+A t-elle un coeur ?  
+Lumières belles  
+Au ciel vainqueur.  
 
-Le ciel calcule,
-
-Le ciel est prêt !
-
- \
-L'aube a des ailes,
-
-A t-elle un coeur ?
-
-Lumières belles
-
-Au ciel vainqueur.
-
- \
-L'aube, miracle
-
-Rien que pour moi,
-
-Ciel réceptacle
-
-De tant d'émoi.
+L'aube, miracle  
+Rien que pour moi,  
+Ciel réceptacle  
+De tant d'émoi.  
 
 {{< figure src="/images/aube_35_0.webp" title="2026" caption="Le 27 août" >}}

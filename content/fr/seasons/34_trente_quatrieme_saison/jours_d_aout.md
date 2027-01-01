@@ -28,28 +28,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-C'est la saison des mûres
+C'est la saison des mûres  
+Et du matin failli,  
+Août aux tomates mûres,  
+De soleil assailli.  
 
-Et du matin failli,
+Les martinets le savent,  
+Le ciel est dénué,  
+Août, fier, tord ses entraves  
+Comme un géant hué.  
 
-Août aux tomates mûres,
-
-De soleil assailli.
-
- \
-Les martinets le savent,
-
-Le ciel est dénué,
-
-Août, fier, tord ses entraves
-
-Comme un géant hué.
-
- \
-S'égrènent les récoltes
-
-Avant lointain labour,
-
-Les jours d'août virevoltent
-
-Sans clairon ni tambour.
+S'égrènent les récoltes  
+Avant lointain labour,  
+Les jours d'août virevoltent  
+Sans clairon ni tambour.  

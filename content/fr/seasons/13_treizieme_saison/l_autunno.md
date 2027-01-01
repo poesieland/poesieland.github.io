@@ -10,23 +10,15 @@ acrostiche = "L'autunno"
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Lorsque le sanglier emportera tes rêves  
+Alors tes pas guidés par son souffle roussi  
+Ultimes se tairont dans le vent, comme brèves  
+Tentatives. Tu sais bien si tu pars ou si  
 
-Lorsque le sanglier emportera tes rêves
-
-Alors tes pas guidés par son souffle roussi
-
-Ultimes se tairont dans le vent, comme brèves
-
-Tentatives. Tu sais bien si tu pars ou si
-
- \
-Une ombre te murmure un charme qui soulage
-
-Neigeux ton cœur morne, et un cri vient mordoré
-
-Nouer l'essence au ciel et l'arbre au paysage...
-
-Oraison blême, un chant du soleil dévoré.
+Une ombre te murmure un charme qui soulage  
+Neigeux ton cœur morne, et un cri vient mordoré  
+Nouer l'essence au ciel et l'arbre au paysage...  
+Oraison blême, un chant du soleil dévoré.  
 
 {{% callout style="primary" %}}
 "L'automne" en italien.

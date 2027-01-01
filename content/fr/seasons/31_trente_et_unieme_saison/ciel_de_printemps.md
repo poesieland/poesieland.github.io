@@ -23,19 +23,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel est bleu très clair,
+Le ciel est bleu très clair,  
+On dirait de la nacre  
+Dans un reflet qui sacre  
+Un renouveau dans l'air.  
 
-On dirait de la nacre
-
-Dans un reflet qui sacre
-
-Un renouveau dans l'air.
-
- \
-Un nuage plus tendre,
-
-Un éclat dans le ciel,
-
-Voici temps essentiel
-
-Du printemps sans attendre.
+Un nuage plus tendre,  
+Un éclat dans le ciel,  
+Voici temps essentiel  
+Du printemps sans attendre.  

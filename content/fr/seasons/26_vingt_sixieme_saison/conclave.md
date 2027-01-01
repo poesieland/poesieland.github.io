@@ -20,23 +20,16 @@ acrostiche: Conclave
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Commencez par prier, que guide l'esprit saint
+Commencez par prier, que guide l'esprit saint  
+Oeuvrant au choix joyeux sans trop de tours ou presque :  
+Nombreux, tous en silence, alignés sous la fresque  
+Cardinaux électeurs, le grand jour en ce sein !  
 
-Oeuvrant au choix joyeux sans trop de tours ou presque :
-
-Nombreux, tous en silence, alignés sous la fresque
-
-Cardinaux électeurs, le grand jour en ce sein !
-
- \
-Lancez-vous sans retour pour désigner un pape,
-
-Avec émotion viendra panache blanc,
-
-Voici l'homme au coeur pur, est-ce un nouvel élan ?
-
-Eglise qui s'étiole, en auras-tu la chape ?
+Lancez-vous sans retour pour désigner un pape,  
+Avec émotion viendra panache blanc,  
+Voici l'homme au coeur pur, est-ce un nouvel élan ?  
+Eglise qui s'étiole, en auras-tu la chape ?  
 
 {{% callout style="primary" %}}
-Acrostiche : Conclave
+Acrostiche : Conclave.
 {{% /callout %}}

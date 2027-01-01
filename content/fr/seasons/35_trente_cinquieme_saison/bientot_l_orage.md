@@ -21,19 +21,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Bientôt le ciel d'orage
+Bientôt le ciel d'orage  
+Viendra jusqu'à mon bord,  
+Doucement s'ensauvage  
+Ici, par l'ouest d'abord.  
 
-Viendra jusqu'à mon bord,
-
-Doucement s'ensauvage
-
-Ici, par l'ouest d'abord.
-
- \
-Voici première goutte
-
-Puis, sombre, rutilant
-
-L'orage qu'on redoute
-
-Eclatera, tremblant.
+Voici première goutte  
+Puis, sombre, rutilant  
+L'orage qu'on redoute  
+Eclatera, tremblant.  

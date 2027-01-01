@@ -8,29 +8,17 @@ tags = ["philosophie", "2025", "octosyllabe"]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le printemps doux comme un mensonge  
+A l'ancien coeur désespéré  
+Dit : laisse glisser chaque songe,  
+Laisse les souvenirs errer.  
 
-Le printemps doux comme un mensonge
+Vingt ans d'ici célibataire  
+Quand citadine une saison  
+D'une existence terre à terre  
+Ne voyait rien à l'horizon.  
 
-A l'ancien coeur désespéré
-
-Dit : laisse glisser chaque songe,
-
-Laisse les souvenirs errer.
-
- \
-Vingt ans d'ici célibataire
-
-Quand citadine une saison
-
-D'une existence terre à terre
-
-Ne voyait rien à l'horizon.
-
- \
-Le printemps doux se veut karmique,
-
-Construire un bonheur opportun,
-
-Tant de lumière en sa mimique,
-
-Au printemps doux rien ne m'atteint.
+Le printemps doux se veut karmique,  
+Construire un bonheur opportun,  
+Tant de lumière en sa mimique,  
+Au printemps doux rien ne m'atteint.  

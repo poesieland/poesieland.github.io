@@ -22,19 +22,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Matinale la chape
+Matinale la chape  
+Tremblante du brouillard  
+Tend son long doigt trouillard  
+Pour que je ne m'échappe !  
 
-Tremblante du brouillard
-
-Tend son long doigt trouillard
-
-Pour que je ne m'échappe !
-
- \
-Le ciel souffle vantard
-
-Une blanche volute
-
-Puis m'attrape sans lutte
-
-Pour me mettre en retard !
+Le ciel souffle vantard  
+Une blanche volute  
+Puis m'attrape sans lutte  
+Pour me mettre en retard !  

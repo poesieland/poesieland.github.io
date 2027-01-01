@@ -11,23 +11,15 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Alpes" ]
 +++
+Silence murmuré, blanc mont  
+Etreint l'éclat brisé de moire :  
+Rive, le ciel dit bleue et noire,  
+Espace, dentelle vers mon  
 
-Silence murmuré, blanc mont
-
-Etreint l'éclat brisé de moire :
-
-Rive, le ciel dit bleue et noire,
-
-Espace, dentelle vers mon
-
- \
-Nouveau regard alto, pupille
-
-Infinie où se brise un jour,
-
-Tutélaire d'un autre atour,
-
-En ce silence qui scintille.
+Nouveau regard alto, pupille  
+Infinie où se brise un jour,  
+Tutélaire d'un autre atour,  
+En ce silence qui scintille.  
 
 {{% callout style="primary" %}}
 Acrostiche : Sérénité.

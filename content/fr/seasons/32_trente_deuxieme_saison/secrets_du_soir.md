@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dans le soir les parfums
+Dans le soir les parfums  
+Sans un bruit se distillent,  
+En somptueux couffins...  
+Ces lueurs qui scintillent ?  
 
-Sans un bruit se distillent,
+Citadins feux follets,  
+Arbres et réverbères.  
+Derrière les volets  
+Quels secrets impubères ?  
 
-En somptueux couffins...
-
-Ces lueurs qui scintillent ?
-
- \
-Citadins feux follets,
-
-Arbres et réverbères.
-
-Derrière les volets
-
-Quels secrets impubères ?
-
- \
-Débordant du jardin
-
-Le muguet, sans barrière
-
-Embaume. Un chat gredin
-
-Laisse l'ombre en arrière.
+Débordant du jardin  
+Le muguet, sans barrière  
+Embaume. Un chat gredin  
+Laisse l'ombre en arrière.  

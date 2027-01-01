@@ -8,38 +8,22 @@ tags = ["attitudes", "2025", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Et si d'or mirent  
+Regards de chat  
+Eux seuls permirent  
+Confort pacha.  
 
-Et si d'or mirent
+Et si d'eau pâle  
+Trouble siamois  
+L'amour s'installe  
+En quelques mois.  
 
-Regards de chat
+Quand pour les chasses  
+Ils ont servi  
+Regards fugaces  
+M'ont asservi.  
 
-Eux seuls permirent
-
-Confort pacha.
-
- \
-Et si d'eau pâle
-
-Trouble siamois
-
-L'amour s'installe
-
-En quelques mois.
-
- \
-Quand pour les chasses
-
-Ils ont servi
-
-Regards fugaces
-
-M'ont asservi.
-
- \
-Fine pupille,
-
-Tendre est mon coeur
-
-Et la nuit brille
-
-Le chat traqueur !
+Fine pupille,  
+Tendre est mon coeur  
+Et la nuit brille  
+Le chat traqueur !  

@@ -9,38 +9,22 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "31 octobre : Halloween / Samain" ]
 +++
+Maman, j'ai peur du noir !  
+Sous le lit des fantômes !  
+Dans l'ombre de ce soir,  
+Halloween et ses mômes !  
 
-Maman, j'ai peur du noir !
+Maman, qui frappe fort ?  
+Une lueur étrange  
+Claque ! Bonbons ou sort ?  
+Le zombie étreint lange,  
 
-Sous le lit des fantômes !
+Squelettes musicaux !  
+Sorcières ricanent  
+Autour de vils bocaux !  
+Les toiles en chicanes  
 
-Dans l'ombre de ce soir,
-
-Halloween et ses mômes !
-
- \
-Maman, qui frappe fort ?
-
-Une lueur étrange
-
-Claque ! Bonbons ou sort ?
-
-Le zombie étreint lange,
-
- \
-Squelettes musicaux !
-
-Sorcières ricanent
-
-Autour de vils bocaux !
-
-Les toiles en chicanes
-
- \
-Emprisonnent d'un cri !
-
-La légende tenace
-
-Effrayante s'écrit
-
-Ce soir toujours vivace !
+Emprisonnent d'un cri !  
+La légende tenace  
+Effrayante s'écrit  
+Ce soir toujours vivace !  

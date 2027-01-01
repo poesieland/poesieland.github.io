@@ -17,29 +17,17 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Novembre"
 wordcloud = "Novembre"
 +++
+Les feuilles poissent gras  
+Sur le bitume humide,  
+L'hiver ouvre ses bras  
+A l'automne timide.  
 
-Les feuilles poissent gras
+Mes souvenirs s'en vont  
+Bercés par cette antienne  
+Comme un grèbe esclavon  
+Cherche île qui convienne.  
 
-Sur le bitume humide,
-
-L'hiver ouvre ses bras
-
-A l'automne timide.
-
- \
-Mes souvenirs s'en vont
-
-Bercés par cette antienne
-
-Comme un grèbe esclavon
-
-Cherche île qui convienne.
-
- \
-Hâte de découvrir
-
-Plus loin que cette ville
-
-D'autres lieux, un désir
-
-Rêve nouvelle idylle.
+Hâte de découvrir  
+Plus loin que cette ville  
+D'autres lieux, un désir  
+Rêve nouvelle idylle.  

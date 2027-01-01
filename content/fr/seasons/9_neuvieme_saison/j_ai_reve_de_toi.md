@@ -9,32 +9,20 @@ acrostiche = "J'ai rêvé de toi"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+J'ai rêvé sans comprendre,  
+Aimé sans recevoir ;  
+Ivresse : chaque soir  
+Revécu le plus tendre.  
 
-J'ai rêvé sans comprendre,
+Et je voudrais danser  
+Valse qui nous emporte,  
+Et sans fenêtre, porte  
+Dans tes bras me bercer.  
 
-Aimé sans recevoir ;
-
-Ivresse : chaque soir
-
-Revécu le plus tendre.
-
- \
-Et je voudrais danser
-
-Valse qui nous emporte,
-
-Et sans fenêtre, porte
-
-Dans tes bras me bercer.
-
- \
-Entends-tu la musique
-
-Troublante de mon cœur ?
-
-Offre-moi le bonheur
-
-Impatient, mystique !
+Entends-tu la musique  
+Troublante de mon cœur ?  
+Offre-moi le bonheur  
+Impatient, mystique !  
 
 {{% callout style="primary" %}}
 Acrostiche : J'ai rêvé de toi.

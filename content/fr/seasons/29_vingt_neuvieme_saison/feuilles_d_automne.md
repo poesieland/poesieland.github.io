@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'automne fauche
+L'automne fauche  
+A tour de bras,  
+Feuilles, débauche  
+De parfums gras.  
 
-A tour de bras,
+Et si les mânes  
+Glacent le pied  
+Les feuilles flânent  
+Pour mieux t'épier.  
 
-Feuilles, débauche
+Elles sont lourdes,  
+Volent en lots,  
+Les feuilles sourdes,  
+Sans yeux, tableaux.  
 
-De parfums gras.
-
- \
-Et si les mânes
-
-Glacent le pied
-
-Les feuilles flânent
-
-Pour mieux t'épier.
-
- \
-Elles sont lourdes,
-
-Volent en lots,
-
-Les feuilles sourdes,
-
-Sans yeux, tableaux.
-
- \
-Puis s'effilochent
-
-Les cieux vidés,
-
-Rudes ricochent
-
-Cris : corvidés.
+Puis s'effilochent  
+Les cieux vidés,  
+Rudes ricochent  
+Cris : corvidés.  

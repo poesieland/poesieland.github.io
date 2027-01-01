@@ -24,28 +24,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui passe
+Gare au chat qui passe  
+Bientôt le relais,  
+Hélas, quoi qu'on fasse  
+Les vieux jours sont laids.  
 
-Bientôt le relais,
+Saute sur la barque !  
+Gare au chat qui sait !  
+Souvenir n'embarque,  
+Un temps finissait...  
 
-Hélas, quoi qu'on fasse
-
-Les vieux jours sont laids.
-
- \
-Saute sur la barque !
-
-Gare au chat qui sait !
-
-Souvenir n'embarque,
-
-Un temps finissait...
-
- \
-Raideurs de l'arthrose,
-
-Un jour abattu,
-
-Le vieux chat se pose,
-
-Le vieux chat s'est tu.
+Raideurs de l'arthrose,  
+Un jour abattu,  
+Le vieux chat se pose,  
+Le vieux chat s'est tu.  

@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il aurait pu pleuvoir,
+Il aurait pu pleuvoir,  
+Hélas c'était pour rire,  
+Un ciel s'en va sans voir  
+En bas pauvre sourire.  
 
-Hélas c'était pour rire,
+Il aurait consolé ;  
+La misère s'aiguise  
+Et le ciel envolé  
+N'en a fait qu'à sa guise.  
 
-Un ciel s'en va sans voir
-
-En bas pauvre sourire.
-
- \
-Il aurait consolé ;
-
-La misère s'aiguise
-
-Et le ciel envolé
-
-N'en a fait qu'à sa guise.
-
- \
-Il aurait soupiré
-
-Puis versé quelques gouttes ;
-
-Malheurs ont empiré :
-
-Nuages en déroute.
+Il aurait soupiré  
+Puis versé quelques gouttes ;  
+Malheurs ont empiré :  
+Nuages en déroute.  

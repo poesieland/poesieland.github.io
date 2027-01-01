@@ -28,37 +28,22 @@ symbolicDays:
     - "31 octobre : Halloween / Samain"
     - "2 novembre : Jour des morts"
 ---
-Elle est douce sans amertume
+Elle est douce sans amertume  
+Comme elle grandit, la saison  
+Et si s'envole autant ma plume  
+Faut-il en chercher la raison ?  
 
-Comme elle grandit, la saison
+Demain commence le triptyque,  
+L'effroi partagé sans remords  
+Puis célébrant et plus mystique  
+La Toussaint puis le jour des morts.  
 
-Et si s'envole autant ma plume
+Vers l'obscurité tout bascule,  
+Ne laisse pas ton coeur amer !  
+Demain matin la brume accule  
+L'automne à la nuit faite mer.  
 
-Faut-il en chercher la raison ?
-
- \
-Demain commence le triptyque,
-
-L'effroi partagé sans remords
-
-Puis célébrant et plus mystique
-
-La Toussaint puis le jour des morts.
-
- \
-Vers l'obscurité tout bascule,
-
-Ne laisse pas ton coeur amer !
-
-Demain matin la brume accule
-
-L'automne à la nuit faite mer.
-
- \
-Elle est douce sans être drôle,
-
-Et restera comme un menhir,
-
-Et si s'envole autant, me frôle,
-
-Faut-il en chercher l'avenir ?
+Elle est douce sans être drôle,  
+Et restera comme un menhir,  
+Et si s'envole autant, me frôle,  
+Faut-il en chercher l'avenir ?  

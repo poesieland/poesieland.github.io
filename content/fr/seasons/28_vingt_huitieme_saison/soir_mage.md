@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le jour décline,
+Le jour décline,  
+Ciel d'or fondu,  
+Le roi s'incline  
+Tout confondu.  
 
-Ciel d'or fondu,
+Douce atmosphère,  
+Tendre rayon  
+Pastel pour faire  
+Glisser crayon.  
 
-Le roi s'incline
-
-Tout confondu.
-
- \
-Douce atmosphère,
-
-Tendre rayon
-
-Pastel pour faire
-
-Glisser crayon.
-
- \
-Le soir est mage,
-
-Tout mélodieux,
-
-A son image
-
-Plus près des dieux.
+Le soir est mage,  
+Tout mélodieux,  
+A son image  
+Plus près des dieux.  

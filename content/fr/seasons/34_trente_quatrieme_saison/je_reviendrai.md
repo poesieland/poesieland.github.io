@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je reviendrai, comme un prêteur
+Je reviendrai, comme un prêteur  
+Ne sait renoncer à l'usure  
+Quand l'été bleu presse lenteur  
+D'étendre immense démesure.  
 
-Ne sait renoncer à l'usure
+Il se pourrait qu'il pleuve enfin  
+Sans attendre jusqu'à l'automne,  
+Quand démuni tout est défunt,  
+Seul le soleil au ciel résonne.  
 
-Quand l'été bleu presse lenteur
-
-D'étendre immense démesure.
-
- \
-Il se pourrait qu'il pleuve enfin
-
-Sans attendre jusqu'à l'automne,
-
-Quand démuni tout est défunt,
-
-Seul le soleil au ciel résonne.
-
- \
-Face à l'enfer qui vient brûler
-
-Ne tombera qu'un peu de bruine,
-
-Je reviendrai, coeur acculé
-
-Contempler la saison de ruine.
+Face à l'enfer qui vient brûler  
+Ne tombera qu'un peu de bruine,  
+Je reviendrai, coeur acculé  
+Contempler la saison de ruine.  

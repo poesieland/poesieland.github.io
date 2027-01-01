@@ -9,28 +9,18 @@ acrostiche = "Sur la ville"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sur la ville la brume rose,  
+Une écharpe du ciel, arrose  
+Rives si grises du flot lent.  
 
-Sur la ville la brume rose,
+L'ombre des murs, silence blanc  
+Amène un voile au réverbère.  
 
-Une écharpe du ciel, arrose
-
-Rives si grises du flot lent.
-
- \
-L'ombre des murs, silence blanc
-
-Amène un voile au réverbère.
-
- \
-Voici minuit, bris de lumière
-
-Ivres, s'envole ce parfum,
-
-L'or de la ville, cœur sans fin
-
-Libère un chant de bohémienne
-
-Et cette nuit se fera tienne.
+Voici minuit, bris de lumière  
+Ivres, s'envole ce parfum,  
+L'or de la ville, cœur sans fin  
+Libère un chant de bohémienne  
+Et cette nuit se fera tienne.  
 
 {{% callout style="primary" %}}
 Acrostiche : Sur la ville.

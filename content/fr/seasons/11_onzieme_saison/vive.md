@@ -9,14 +9,10 @@ acrostiche = "Vive"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Vois cette vie : en son ivresse
-
-Intense l'instant dit bonheur
-
-Vocalise au monde planeur
-
-Espace vrai, la voix caresse.
+Vois cette vie : en son ivresse  
+Intense l'instant dit bonheur  
+Vocalise au monde planeur  
+Espace vrai, la voix caresse.  
 
 {{% callout style="primary" %}}
 Acrostiche : Vive.

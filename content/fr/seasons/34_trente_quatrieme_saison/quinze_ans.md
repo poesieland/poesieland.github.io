@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Quinze ans, ce n'est vraiment pas vieux,
+Quinze ans, ce n'est vraiment pas vieux,  
+Un peu d'enfance encore proche  
+Mais je vois les yeux dans les yeux,  
+Le jugement, presque reproche.  
 
-Un peu d'enfance encore proche
+Quinze ans, c'est l'âge de l'acné,  
+De l'ivresse, premier vertige,  
+D'émoi frondeur souvent mort-né  
+Et puis grandir plus qu'une tige.  
 
-Mais je vois les yeux dans les yeux,
-
-Le jugement, presque reproche.
-
- \
-Quinze ans, c'est l'âge de l'acné,
-
-De l'ivresse, premier vertige,
-
-D'émoi frondeur souvent mort-né
-
-Et puis grandir plus qu'une tige.
-
- \
-Un drôle d'âge ces quinze ans,
-
-Comme un croquis qui se dessine
-
-A petits traits gais et plaisants,
-
-L'adolescence me fascine.
+Un drôle d'âge ces quinze ans,  
+Comme un croquis qui se dessine  
+A petits traits gais et plaisants,  
+L'adolescence me fascine.  

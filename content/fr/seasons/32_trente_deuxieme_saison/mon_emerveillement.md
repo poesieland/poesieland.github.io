@@ -22,41 +22,26 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Au gré des alizés
+Au gré des alizés  
+J'ai déployé mes ailes,  
+Chemins non balisés  
+De tant de jours rebelles.  
 
-J'ai déployé mes ailes,
+Et comme un chien qui mord  
+Un os et puis le ronge,  
+Un jour viendra la mort,  
+La fin de chaque songe.  
 
-Chemins non balisés
+J'ai déployé mes mots  
+Sans regret de jeunesse,  
+Touché les coeurs jumeaux  
+Pour qu'encore il renaisse  
 
-De tant de jours rebelles.
-
- \
-Et comme un chien qui mord
-
-Un os et puis le ronge,
-
-Un jour viendra la mort,
-
-La fin de chaque songe.
-
- \
-J'ai déployé mes mots
-
-Sans regret de jeunesse,
-
-Touché les coeurs jumeaux
-
-Pour qu'encore il renaisse
-
- \
-Comme ensoleillement,
-
-Tout déployé, sincère,
-
-Mon émerveillement,
-
-C'est un art nécessaire.
+Comme ensoleillement,  
+Tout déployé, sincère,  
+Mon émerveillement,  
+C'est un art nécessaire.  
 
 {{% callout style="primary" %}}
-{{% include "../../includes/deployer_mes_ailes" hidefirstheading %}}
+'{{% include "../../includes/deployer_mes_ailes" hidefirstheading %}}'.
 {{% /callout %}}

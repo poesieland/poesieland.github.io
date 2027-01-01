@@ -26,55 +26,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il se pourrait qu'il tonne,
+Il se pourrait qu'il tonne,  
+Au lointain je l'entends,  
+Antipode d'automne,  
+Revoici le printemps !  
 
-Au lointain je l'entends,
+Il se pourrait qu'il pleuve  
+En gouttes s'imprimant,  
+Fini l'hiver, l'épreuve  
+De ce temps déprimant !  
 
-Antipode d'automne,
+Il se pourrait que pire  
+Que l'oubli s'imprégnant  
+Le printemps doux soupire  
+Et le ciel soit feignant !  
 
-Revoici le printemps !
+Il se pourrait que vienne  
+Ce souffle velouté  
+Avant que fier advienne  
+L'été dur, redouté !  
 
- \
-Il se pourrait qu'il pleuve
+Il se pourrait qu'il chante  
+Comme un coeur qui t'aimait,  
+Et sur un fil s'enchante  
+Printemps d'avril et mai !  
 
-En gouttes s'imprimant,
-
-Fini l'hiver, l'épreuve
-
-De ce temps déprimant !
-
- \
-Il se pourrait que pire
-
-Que l'oubli s'imprégnant
-
-Le printemps doux soupire
-
-Et le ciel soit feignant !
-
- \
-Il se pourrait que vienne
-
-Ce souffle velouté
-
-Avant que fier advienne
-
-L'été dur, redouté !
-
- \
-Il se pourrait qu'il chante
-
-Comme un coeur qui t'aimait,
-
-Et sur un fil s'enchante
-
-Printemps d'avril et mai !
-
- \
-Il se pourrait qu'il fonde
-
-Comme en bouche mangé,
-
-Le printemps sur le monde,
-
-Un lendemain changé.
+Il se pourrait qu'il fonde  
+Comme en bouche mangé,  
+Le printemps sur le monde,  
+Un lendemain changé.  

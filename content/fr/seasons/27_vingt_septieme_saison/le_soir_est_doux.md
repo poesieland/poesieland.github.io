@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le soir est doux comme un mensonge
+Le soir est doux comme un mensonge  
+Qu'on répète au petit enfant,  
+Il recouvre de sable songe  
+Comme un soupir qui se défend.  
 
-Qu'on répète au petit enfant,
+Le soir est doux comme menotte  
+Qui glisse et libère voleur,  
+L'enfant dans son rêve gigote,  
+L'ombre rejoint au ciel couleur.  
 
-Il recouvre de sable songe
-
-Comme un soupir qui se défend.
-
- \
-Le soir est doux comme menotte
-
-Qui glisse et libère voleur,
-
-L'enfant dans son rêve gigote,
-
-L'ombre rejoint au ciel couleur.
-
- \
-Le soir est doux pour que se taise
-
-Un petit peu folle cité,
-
-Le soir est doux quand tout s'apaise
-
-Comme un parfum d'éternité.
+Le soir est doux pour que se taise  
+Un petit peu folle cité,  
+Le soir est doux quand tout s'apaise  
+Comme un parfum d'éternité.  

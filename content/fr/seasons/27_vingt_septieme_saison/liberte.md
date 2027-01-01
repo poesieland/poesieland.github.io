@@ -9,47 +9,27 @@ info = "Métrique variable : 1, 6."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Vois  
+Le bonheur à ta porte,  
+Sois  
+Comme le vent t'emporte !  
 
-Vois
+Vis  
+Comme tu te veux libre,  
+Ris  
+Jusqu'à la moindre fibre !  
 
-Le bonheur à ta porte,
+Gai  
+Comme un oiseau s'envole,  
+Vrai  
+Chaque jour farandole !  
 
-Sois
+Dors  
+De tes plus joyeux rêves  
+Lors  
+Si les saisons sont brèves  
 
-Comme le vent t'emporte !
-
- \
-Vis
-
-Comme tu te veux libre,
-
-Ris
-
-Jusqu'à la moindre fibre !
-
- \
-Gai
-
-Comme un oiseau s'envole,
-
-Vrai
-
-Chaque jour farandole !
-
- \
-Dors
-
-De tes plus joyeux rêves
-
-Lors
-
-Si les saisons sont brèves
-
- \
-Tant
-
-De liberté vivace
-
-Rend
-
-Si doux le temps qui passe !
+Tant  
+De liberté vivace  
+Rend  
+Si doux le temps qui passe !  

@@ -22,46 +22,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots se placent,
+Les mots se placent,  
+Les mots remis,  
+Les mots qui lassent,  
+Les mots permis ;  
 
-Les mots remis,
+Les mots qui lâchent,  
+Petit Poucet,  
+Les mots qui fâchent  
+Et qu'on ne sait  
 
-Les mots qui lassent,
+Ni plus redire,  
+Ni retrouver...  
+Perte à maudire  
+Brise rêver.  
 
-Les mots permis ;
+Les mots-voyages,  
+Les mots démons,  
+Les mots volages  
+Par vaux et monts.  
 
- \
-Les mots qui lâchent,
-
-Petit Poucet,
-
-Les mots qui fâchent
-
-Et qu'on ne sait
-
- \
-Ni plus redire,
-
-Ni retrouver...
-
-Perte à maudire
-
-Brise rêver.
-
- \
-Les mots-voyages,
-
-Les mots démons,
-
-Les mots volages
-
-Par vaux et monts.
-
- \
-Si je ramasse
-
-Un mot perdu
-
-Le temps qui passe
-
-A pris son dû.
+Si je ramasse  
+Un mot perdu  
+Le temps qui passe  
+A pris son dû.  

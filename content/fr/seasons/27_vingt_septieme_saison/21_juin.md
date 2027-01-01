@@ -29,46 +29,27 @@ wordcloud: termine musique solstice lumière tangible
 symbolicDays:
     - "21 juin : Solstice d'été et fête de la musique"
 ---
-Si ce jour se termine
+Si ce jour se termine  
+Il était le plus long,  
+Au lointain tambourine  
+Puis se plaint un violon.  
 
-Il était le plus long,
+Si ce jour est musique  
+Jeunesse dansera  
+Dans le soir fantastique  
+Quand vif le feu sera.  
 
-Au lointain tambourine
+Si ce jour est solstice  
+Quand la vie au tournant  
+Rêve, emmêle et retisse  
+A chaque jour manant.  
 
-Puis se plaint un violon.
+Si ce jour est lumière  
+Comme une ode au soleil  
+Le ciel sacre prière  
+Et retient cet éveil.  
 
- \
-Si ce jour est musique
-
-Jeunesse dansera
-
-Dans le soir fantastique
-
-Quand vif le feu sera.
-
- \
-Si ce jour est solstice
-
-Quand la vie au tournant
-
-Rêve, emmêle et retisse
-
-A chaque jour manant.
-
- \
-Si ce jour est lumière
-
-Comme une ode au soleil
-
-Le ciel sacre prière
-
-Et retient cet éveil.
-
- \
-Si ce jour est tangible
-
-Des étés désirés
-
-Sous le ciel impassible :
-
-Diapasons inspirés !
+Si ce jour est tangible  
+Des étés désirés  
+Sous le ciel impassible :  
+Diapasons inspirés !  

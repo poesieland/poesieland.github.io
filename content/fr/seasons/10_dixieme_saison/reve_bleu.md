@@ -9,23 +9,15 @@ acrostiche = "Rêve bleu"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Rêve bleu : le ciel se confond,  
+Encre de soie ourlée de brise  
+Vole vers un ailleurs profond,  
+Etreinte blanche, pure, exquise.  
 
-Rêve bleu : le ciel se confond,
-
-Encre de soie ourlée de brise
-
-Vole vers un ailleurs profond,
-
-Etreinte blanche, pure, exquise.
-
- \
-Berceau, c'est la mer au-delà,
-
-Lames d'argent, chanson gravée,
-
-Etreinte au soleil qui mit là
-
-Une merveille inachevée.
+Berceau, c'est la mer au-delà,  
+Lames d'argent, chanson gravée,  
+Etreinte au soleil qui mit là  
+Une merveille inachevée.  
 
 {{% callout style="primary" %}}
 Acrostiche : Rêve bleu.

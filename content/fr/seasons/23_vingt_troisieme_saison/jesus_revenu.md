@@ -10,32 +10,20 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "24 et 25 décembre : (Réveillon de) Noël" ]
 +++
+Encore un soir plus tendre,  
+Nous voici rassemblés,  
+C'est fini de l'attendre :  
+Ondoyant comme blés  
 
-Encore un soir plus tendre,
+Revoici sa parole  
+Et nous sommes festifs !  
+Un soir à tour de rôle  
+Nouveaux impératifs !  
 
-Nous voici rassemblés,
-
-C'est fini de l'attendre :
-
-Ondoyant comme blés
-
- \
-Revoici sa parole
-
-Et nous sommes festifs !
-
-Un soir à tour de rôle
-
-Nouveaux impératifs !
-
- \
-Saluer son message,
-
-Ô Jésus revenu,
-
-Intense, le coeur sage
-
-Rit, plus vrai devenu !
+Saluer son message,  
+Ô Jésus revenu,  
+Intense, le coeur sage  
+Rit, plus vrai devenu !  
 
 {{% callout style="primary" %}}
 Acrostiche : Encore un soir.

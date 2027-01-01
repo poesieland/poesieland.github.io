@@ -9,27 +9,17 @@ acrostiche = "Une vie : l'art"
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Un matin l'ombre dit : que la lumière soit !  
+Née en l'âme où le monde invente un peu de soi,  
+Elle est parfum, musique, elle effleure l'arôme,  
+Vivace, s'abandonne au Verbe sous son dôme...  
+Irradiant le cœur un sentiment s'en va,  
+Eternel comme cendre où l'humain se leva...  
 
-Un matin l'ombre dit : que la lumière soit !
-
-Née en l'âme où le monde invente un peu de soi,
-
-Elle est parfum, musique, elle effleure l'arôme,
-
-Vivace, s'abandonne au Verbe sous son dôme...
-
-Irradiant le cœur un sentiment s'en va,
-
-Eternel comme cendre où l'humain se leva...
-
- \
-Le ciel a murmuré Son nom dans les nuages,
-
-Attendu dans l'écho le souffle des présages :
-
-Rien n'arrête le temps, et l'on croise au départ
-
-Tournés vers l'Incréé l'absolu, l'âme, l'art.
+Le ciel a murmuré Son nom dans les nuages,  
+Attendu dans l'écho le souffle des présages :  
+Rien n'arrête le temps, et l'on croise au départ  
+Tournés vers l'Incréé l'absolu, l'âme, l'art.  
 
 {{% callout style="primary" %}}
 Acrostiche : Une vie : l'art.

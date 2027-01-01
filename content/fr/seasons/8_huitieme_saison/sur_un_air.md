@@ -10,22 +10,14 @@ acrostiche = "Sur un air"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Sur un air bleu, sur un air blanc
-
-Un seul regard troublé, troublant
-
-Recueillit l'ombre de ce charme
-
-Unique quand roule une larme.
-
-Ne laisse pas le battement
-
-Aviver silence dément,
-
-Imprimer sa plainte fugace !
-
-Ris au contraire comme on passe !
+Sur un air bleu, sur un air blanc  
+Un seul regard troublé, troublant  
+Recueillit l'ombre de ce charme  
+Unique quand roule une larme.  
+Ne laisse pas le battement  
+Aviver silence dément,  
+Imprimer sa plainte fugace !  
+Ris au contraire comme on passe !  
 
 {{% callout style="primary" %}}
 Acrostiche : Sur un air.

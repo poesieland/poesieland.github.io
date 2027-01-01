@@ -16,32 +16,20 @@ pictures = [
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le ciel pleurait bien avant moi  
+Aux jours où s'éteignait vigile,  
+Un automne si doux, tranquille  
+Où ne résonne aucun aboi.  
 
-Le ciel pleurait bien avant moi
+Une âme en peine qui renifle,  
+Les chats t'ont cherchée, ô, partout.  
+Gronder, sauter, courir, c'est tout  
+Ce qui manqua qui fit la gifle.  
 
-Aux jours où s'éteignait vigile,
-
-Un automne si doux, tranquille
-
-Où ne résonne aucun aboi.
-
- \
-Une âme en peine qui renifle,
-
-Les chats t'ont cherchée, ô, partout.
-
-Gronder, sauter, courir, c'est tout
-
-Ce qui manqua qui fit la gifle.
-
- \
-Nous fîmes semaines de deuil,
-
-Tes souvenirs nous poursuivirent.
-
-Si les jours nous redécouvrirent
-
-Dans mon coeur tu veilles au seuil.
+Nous fîmes semaines de deuil,  
+Tes souvenirs nous poursuivirent.  
+Si les jours nous redécouvrirent  
+Dans mon coeur tu veilles au seuil.  
 
 {{< figure src="/images/hiska_24_0.jpg" title="2012" caption="Le 16 juin (3 mois). Un air canaille 🥰" >}}
 

@@ -19,37 +19,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je crois qu'il va pleuvoir
+Je crois qu'il va pleuvoir  
+Comme le vent se lève,  
+L'automne peut avoir  
+Tant de rires sans trêve.  
 
-Comme le vent se lève,
+Chaque jour voyageur,  
+On trouve, on trie, on range,  
+L'automne rit, songeur  
+Mais sa joie est étrange.  
 
-L'automne peut avoir
+Un dandy décadent  
+Dont l'habit se relâche,  
+Qui perdrait une dent  
+Et puis d'un coup se fâche.  
 
-Tant de rires sans trêve.
-
- \
-Chaque jour voyageur,
-
-On trouve, on trie, on range,
-
-L'automne rit, songeur
-
-Mais sa joie est étrange.
-
- \
-Un dandy décadent
-
-Dont l'habit se relâche,
-
-Qui perdrait une dent
-
-Et puis d'un coup se fâche.
-
- \
-Le ciel a viré gris,
-
-La couleur est criarde,
-
-Sentiments incompris,
-
-Est-il fou du roi, barde ?
+Le ciel a viré gris,  
+La couleur est criarde,  
+Sentiments incompris,  
+Est-il fou du roi, barde ?  

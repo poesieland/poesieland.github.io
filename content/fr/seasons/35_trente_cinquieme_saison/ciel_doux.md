@@ -22,30 +22,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-A l'encre de Chine,
+A l'encre de Chine,  
+Au pochoir aussi  
+Ciel courbe l'échine,  
+Ciel fait comme si...  
 
-Au pochoir aussi
+Puis le ciel chantonne  
+De nuages beaux,  
+Doux, le ciel d'automne  
+A mis ses sabots.  
 
-Ciel courbe l'échine,
-
-Ciel fait comme si...
-
- \
-Puis le ciel chantonne
-
-De nuages beaux,
-
-Doux, le ciel d'automne
-
-A mis ses sabots.
-
- \
-Comme le ciel rêve,
-
-Ciel subliminal,
-
-Doux, le ciel sans trêve,
-
-Doux, ciel automnal.
+Comme le ciel rêve,  
+Ciel subliminal,  
+Doux, le ciel sans trêve,  
+Doux, ciel automnal.  
 
 {{< figure src="/images/ciel_doux_35_0.webp" title="2026" caption="Le 22 août" >}}

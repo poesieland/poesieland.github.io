@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-D'aussi loin que je me souvienne
+D'aussi loin que je me souvienne  
+J'ai vu chanter chaque saison,  
+S'il se pouvait qu'elle revienne,  
+L'enfance... A tort puis à raison.  
 
-J'ai vu chanter chaque saison,
+Automne, hiver, un catalogue,  
+Je ne sais qui j'étais vraiment,  
+Avec mon ancien moi, dialogue,  
+L'avoir oublié, c'est dément.  
 
-S'il se pouvait qu'elle revienne,
-
-L'enfance... A tort puis à raison.
-
- \
-Automne, hiver, un catalogue,
-
-Je ne sais qui j'étais vraiment,
-
-Avec mon ancien moi, dialogue,
-
-L'avoir oublié, c'est dément.
-
- \
-D'aussi loin que je me rappelle
-
-Cadeaux innocents à t'offrir,
-
-L'enfant fantôme m'interpelle :
-
-Oublie enfin tout, sans souffrir.
+D'aussi loin que je me rappelle  
+Cadeaux innocents à t'offrir,  
+L'enfant fantôme m'interpelle :  
+Oublie enfin tout, sans souffrir.  

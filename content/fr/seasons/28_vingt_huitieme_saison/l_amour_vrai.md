@@ -21,19 +21,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Mon amour, met ton coeur à ton aise,
+Mon amour, met ton coeur à ton aise,  
+La jeunesse, il faut en faire deuil,  
+Nous aimer, garder bon pied bon oeil  
+Comme un feu qui couve sous la braise.  
 
-La jeunesse, il faut en faire deuil,
-
-Nous aimer, garder bon pied bon oeil
-
-Comme un feu qui couve sous la braise.
-
- \
-L'amour vrai ne fait pas de quartier,
-
-Nos destins comme fils d'or se tissent
-
-Car nos corps sont les seuls qui pâtissent,
-
-Jusqu'au bout notre coeur est entier.
+L'amour vrai ne fait pas de quartier,  
+Nos destins comme fils d'or se tissent  
+Car nos corps sont les seuls qui pâtissent,  
+Jusqu'au bout notre coeur est entier.  

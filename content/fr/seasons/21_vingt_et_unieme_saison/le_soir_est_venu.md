@@ -14,29 +14,17 @@ tags = [
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le soir est venu comme un songe  
+S'ourler de rêves murmurants  
+Comme une chanson se prolonge ;  
+Les chats vadrouillent, soupirants.  
 
-Le soir est venu comme un songe
+Le soir est venu comme un pâtre  
+Rassemble ses blanches brebis,  
+Entre le réverbère et l'âtre  
+Chaque reflet cherche alibis !  
 
-S'ourler de rêves murmurants
-
-Comme une chanson se prolonge ;
-
-Les chats vadrouillent, soupirants.
-
- \
-Le soir est venu comme un pâtre
-
-Rassemble ses blanches brebis,
-
-Entre le réverbère et l'âtre
-
-Chaque reflet cherche alibis !
-
- \
-Le soir exhalé du bitume
-
-Frémit, l'ombre peine à gravir
-
-Le mur, voilà que ne s'allume...
-
-Le soir bascule à me ravir.
+Le soir exhalé du bitume  
+Frémit, l'ombre peine à gravir  
+Le mur, voilà que ne s'allume...  
+Le soir bascule à me ravir.  

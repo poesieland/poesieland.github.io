@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il se pourrait qu'il pleuve
+Il se pourrait qu'il pleuve  
+Vraiment, sans coup férir  
+Et de la source au fleuve  
+Le ciel peut tout guérir.  
 
-Vraiment, sans coup férir
+Et tu pleures exodes,  
+L'excès causa tourment  
+Pour briser nette l'ode  
+De l'onde au firmament.  
 
-Et de la source au fleuve
+Si périssait noyée  
+Grâce d'un tsunami  
+Notre terre choyée,  
+Le ciel est ton ami.  
 
-Le ciel peut tout guérir.
-
- \
-Et tu pleures exodes,
-
-L'excès causa tourment
-
-Pour briser nette l'ode
-
-De l'onde au firmament.
-
- \
-Si périssait noyée
-
-Grâce d'un tsunami
-
-Notre terre choyée,
-
-Le ciel est ton ami.
-
- \
-Si déesse est la terre
-
-Qu'entend-t-elle des pleurs ?
-
-Equilibre éphémère
-
-Et monde de douleurs.
+Si déesse est la terre  
+Qu'entend-t-elle des pleurs ?  
+Equilibre éphémère  
+Et monde de douleurs.  

@@ -8,38 +8,22 @@ tags = [ "1997", "amour", "hexasyllabe", "philosophie", "refrain" ]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+J'aime te voir marcher  
+Au gré du paysage :  
+Le plus tendre pêcher  
+N'a pas goût de voyage !  
 
-J'aime te voir marcher
+J'aime te voir courir  
+Au long de la colline,  
+D'un rire à découvrir  
+Eblouis ma rétine !  
 
-Au gré du paysage :
+J'aime te voir danser  
+Quand les arbres s'envolent,  
+De tes jambes pousser  
+Les lierres, vignes folles !  
 
-Le plus tendre pêcher
-
-N'a pas goût de voyage !
-
- \
-J'aime te voir courir
-
-Au long de la colline,
-
-D'un rire à découvrir
-
-Eblouis ma rétine !
-
- \
-J'aime te voir danser
-
-Quand les arbres s'envolent,
-
-De tes jambes pousser
-
-Les lierres, vignes folles !
-
- \
-J'aime te voir m'aimer
-
-Sur les chemins-merveille,
-
-Dans tes yeux affamer
-
-Tant la fleur que l'abeille !
+J'aime te voir m'aimer  
+Sur les chemins-merveille,  
+Dans tes yeux affamer  
+Tant la fleur que l'abeille !  

@@ -22,29 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-A tes lèvres je boirai
+A tes lèvres je boirai  
+Les reflets du temps qui passe,  
+L'arbre cache la forêt,  
+Reverdira notre trace.  
 
-Les reflets du temps qui passe,
+A ton visage enfantin,  
+Souple, le rêve s'accroche,  
+L'arbre dicte le matin  
+Comme des traits qu'il décoche.  
 
-L'arbre cache la forêt,
-
-Reverdira notre trace.
-
- \
-A ton visage enfantin,
-
-Souple, le rêve s'accroche,
-
-L'arbre dicte le matin
-
-Comme des traits qu'il décoche.
-
- \
-A tes lèvres un pardon
-
-Dans les mots qui nous rassemblent,
-
-L'arbre bruisse, Cupidon
-
-S'est assis aux jours qui tremblent.
-
+A tes lèvres un pardon  
+Dans les mots qui nous rassemblent,  
+L'arbre bruisse, Cupidon  
+S'est assis aux jours qui tremblent.  

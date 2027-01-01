@@ -24,46 +24,27 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "24 et 25 décembre : (Réveillon de) Noël"
 ---
-Un Noël n'est pas l'autre,
+Un Noël n'est pas l'autre,  
+Le renne prend le mors  
+Du traîneau de l'apôtre  
+Et puis... certains sont morts.  
 
-Le renne prend le mors
+Un Noël vrai, qui m'aille  
+Dans un frou-frou de blanc,  
+Et puis... un temps de faille  
+Où chaque jour est lent.  
 
-Du traîneau de l'apôtre
+Un Noël comme rêves  
+Déballés, empochés,  
+Et puis... Peut-être trêves  
+Aux coeurs trop amochés.  
 
-Et puis... certains sont morts.
+Un Noël où se pressent  
+Présents trop abondants  
+Et puis... tant de détresses  
+Aux jours gris des perdants.  
 
- \
-Un Noël vrai, qui m'aille
-
-Dans un frou-frou de blanc,
-
-Et puis... un temps de faille
-
-Où chaque jour est lent.
-
- \
-Un Noël comme rêves
-
-Déballés, empochés,
-
-Et puis... Peut-être trêves
-
-Aux coeurs trop amochés.
-
- \
-Un Noël où se pressent
-
-Présents trop abondants
-
-Et puis... tant de détresses
-
-Aux jours gris des perdants.
-
- \
-Un Noël où l'on donne
-
-Ce qu'on ne sait compter,
-
-A Noël se pardonne
-
-L'année avec bonté.
+Un Noël où l'on donne  
+Ce qu'on ne sait compter,  
+A Noël se pardonne  
+L'année avec bonté.  

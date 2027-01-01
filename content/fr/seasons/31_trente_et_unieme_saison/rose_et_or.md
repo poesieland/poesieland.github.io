@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le crépuscule
+Le crépuscule  
+Rose soyeux  
+Ses ors calcule,  
+Tout gai, joyeux.  
 
-Rose soyeux
+Avant les ombres  
+Tant de joyaux  
+Doucement sombrent,  
+Eclats royaux.  
 
-Ses ors calcule,
-
-Tout gai, joyeux.
-
- \
-Avant les ombres
-
-Tant de joyaux
-
-Doucement sombrent,
-
-Eclats royaux.
-
- \
-Lent comme un râle
-
-Le soir s'endort,
-
-Douce spirale
-
-De rose et d'or.
+Lent comme un râle  
+Le soir s'endort,  
+Douce spirale  
+De rose et d'or.  

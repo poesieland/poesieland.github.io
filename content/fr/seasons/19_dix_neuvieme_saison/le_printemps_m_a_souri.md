@@ -8,38 +8,22 @@ tags = ["saisons", "2024", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le rameau n'est plus nu  
+Et l'aurore est bruissante,  
+L'espoir est revenu,  
+L'ivre sève est puissante !  
 
-Le rameau n'est plus nu
+Le printemps m'a souri  
+De vertes giboulées,  
+Le ciel redécouvrit  
+Lumières coulées.  
 
-Et l'aurore est bruissante,
+Inlassable d'atours  
+L'oiseau place brindilles,  
+Les quarante-cinq tours  
+Trop usités grésillent.  
 
-L'espoir est revenu,
-
-L'ivre sève est puissante !
-
- \
-Le printemps m'a souri
-
-De vertes giboulées,
-
-Le ciel redécouvrit
-
-Lumières coulées.
-
- \
-Inlassable d'atours
-
-L'oiseau place brindilles,
-
-Les quarante-cinq tours
-
-Trop usités grésillent.
-
- \
-Le printemps, doux refrain
-
-Minaude et puis m'invite
-
-D'un coeur libre sans frein
-
-Pour vivre et danser, vite !
+Le printemps, doux refrain  
+Minaude et puis m'invite  
+D'un coeur libre sans frein  
+Pour vivre et danser, vite !  

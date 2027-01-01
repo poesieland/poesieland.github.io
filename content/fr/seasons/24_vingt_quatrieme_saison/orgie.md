@@ -11,29 +11,17 @@ description = "Voici janvier d'un coup plaintif"
 wordcloud = "Voici janvier coup plaintif"
 symbolicDays = [ "6 janvier : Épiphanie" ]
 +++
+C'est pas demain qu'on s'ra moins gros,  
+De libations en victuailles  
+Et les fêtes sont des ripailles,  
+Plus de place ? Lâchons des rots !  
 
-C'est pas demain qu'on s'ra moins gros,
+C'est pas demain que je s'rai maigre,  
+Sucré, salé, toujours vainqueur,  
+C'est une orgie, ô mon doux coeur,  
+Mais si ça tournait au vinaigre ?  
 
-De libations en victuailles
-
-Et les fêtes sont des ripailles,
-
-Plus de place ? Lâchons des rots !
-
- \
-C'est pas demain que je s'rai maigre,
-
-Sucré, salé, toujours vainqueur,
-
-C'est une orgie, ô mon doux coeur,
-
-Mais si ça tournait au vinaigre ?
-
- \
-Voici janvier d'un coup plaintif,
-
-On célèbre encor les rois mages
-
-Puis on affronte nos images,
-
-Et sur sa faim l'excès festif !
+Voici janvier d'un coup plaintif,  
+On célèbre encor les rois mages  
+Puis on affronte nos images,  
+Et sur sa faim l'excès festif !  

@@ -9,32 +9,20 @@ acrostiche = "Esprit majeur"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Epris de l'art, le bel canto  
+Sacre l'harmonie orchestrale  
+Présent vivace où théâtrale  
+Rêve la vie, un cœur bientôt  
 
-Epris de l'art, le bel canto
+Ivre, répond : chante la mienne  
+Ta note affleure à l'essentiel.  
+Mettons nos pas dans ceux du ciel  
+Ame dièse, pour que revienne  
 
-Sacre l'harmonie orchestrale
-
-Présent vivace où théâtrale
-
-Rêve la vie, un cœur bientôt
-
- \
-Ivre, répond : chante la mienne
-
-Ta note affleure à l'essentiel.
-
-Mettons nos pas dans ceux du ciel
-
-Ame dièse, pour que revienne
-
- \
-Jouxtant les croches, un soupir.
-
-En blanc et noir, à ce corsage
-
-Unis au temps l'accent volage
-
-Rythme profond de ce désir !
+Jouxtant les croches, un soupir.  
+En blanc et noir, à ce corsage  
+Unis au temps l'accent volage  
+Rythme profond de ce désir !  
 
 {{% callout style="primary" %}}
 Acrostiche : Esprit majeur.

@@ -19,37 +19,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le chant du merle
+Le chant du merle  
+Dans les soirs bleus  
+Roule, déperle,  
+Tout fabuleux.  
 
-Dans les soirs bleus
+Plus loin croasse  
+Ou bien gémit  
+Corbeau loquace  
+A son ami.  
 
-Roule, déperle,
+Les tourterelles  
+Chassent rival  
+A grands coups d'ailes,  
+Siège naval !  
 
-Tout fabuleux.
-
- \
-Plus loin croasse
-
-Ou bien gémit
-
-Corbeau loquace
-
-A son ami.
-
- \
-Les tourterelles
-
-Chassent rival
-
-A grands coups d'ailes,
-
-Siège naval !
-
- \
-Mon jardin, temple,
-
-Si bon... s'asseoir :
-
-Entends, contemple
-
-Oiseaux du soir !
+Mon jardin, temple,  
+Si bon... s'asseoir :  
+Entends, contemple  
+Oiseaux du soir !  

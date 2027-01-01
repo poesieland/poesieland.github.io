@@ -23,64 +23,37 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Eblouir
+Eblouir  
+Matinale  
+Pour ouïr  
+Automnale  
 
-Matinale
+La chanson  
+Sans parole,  
+Oraison  
+Qui s'envole,  
 
-Pour ouïr
+Et trop d'or,  
+De lumière,  
+Un ténor  
+En prière ;  
 
-Automnale
+Ton sur ton,  
+Cent visages,  
+Baryton,  
+Accords sages,  
 
- \
-La chanson
+Et trop vrai  
+C'est l'automne,  
+D'un apprêt  
+Soudain tonne,  
 
-Sans parole,
+Musicien,  
+Désinvolte,  
+Coeur ancien  
+Virevolte ;  
 
-Oraison
-
-Qui s'envole,
-
- \
-Et trop d'or,
-
-De lumière,
-
-Un ténor
-
-En prière ;
-
- \
-Ton sur ton,
-
-Cent visages,
-
-Baryton,
-
-Accords sages,
-
- \
-Et trop vrai
-
-C'est l'automne,
-
-D'un apprêt
-
-Soudain tonne,
-
- \
-Musicien,
-
-Désinvolte,
-
-Coeur ancien
-
-Virevolte ;
-
- \
-Et pour moi
-
-D'âme pure
-
-Un émoi
-
-Sans mesure !
+Et pour moi  
+D'âme pure  
+Un émoi  
+Sans mesure !  

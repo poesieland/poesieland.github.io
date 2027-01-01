@@ -17,29 +17,17 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Août est prologue"
 wordcloud = "Août prologue"
 +++
+Le jour décroît,  
+Ombres et guets,  
+Le soleil-roi  
+Flâne aux aguets.  
 
-Le jour décroît,
+Le jour décru,  
+Maudite horloge !  
+Qu'avais-tu cru ?  
+Août est prologue.  
 
-Ombres et guets,
-
-Le soleil-roi
-
-Flâne aux aguets.
-
- \
-Le jour décru,
-
-Maudite horloge !
-
-Qu'avais-tu cru ?
-
-Août est prologue.
-
- \
-Le jour plus court
-
-D'un coup soulage
-
-Le soir qui court
-
-Soudain volage.
+Le jour plus court  
+D'un coup soulage  
+Le soir qui court  
+Soudain volage.  

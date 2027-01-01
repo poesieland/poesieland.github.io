@@ -24,33 +24,20 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat d'automne
+Gare au chat d'automne  
+Qui revient jouer,  
+Au regard roué,  
+D'un bond qui détonne.  
 
-Qui revient jouer,
+Quand la chasse est bonne,  
+Succès renoué,  
+Le jour enjoué  
+D'un bond qui résonne.  
 
-Au regard roué,
+Gare au chat joyeux  
+Sauf les jours pluvieux,  
+Quand l'automne glisse  
 
-D'un bond qui détonne.
-
- \
-Quand la chasse est bonne,
-
-Succès renoué,
-
-Le jour enjoué
-
-D'un bond qui résonne.
-
- \
-Gare au chat joyeux
-
-Sauf les jours pluvieux,
-
-Quand l'automne glisse
-
- \
-Gare au chat qui sort,
-
-Son regard se plisse,
-
-Gare au chat qui dort.
+Gare au chat qui sort,  
+Son regard se plisse,  
+Gare au chat qui dort.  

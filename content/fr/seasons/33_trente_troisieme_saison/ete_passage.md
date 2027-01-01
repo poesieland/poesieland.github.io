@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Est-ce un automne, est-ce un printemps,
+Est-ce un automne, est-ce un printemps,  
+Est-ce même un été qui passe ?  
+Dans le plus fol de nos instants  
+Est-ce un rêve sans plus de trace ?  
 
-Est-ce même un été qui passe ?
+Bientôt l'été compte à rebours,  
+Bientôt l'été voudra l'automne,  
+Entends-tu rouler les tambours,  
+Entends-tu la faux qui chantonne ?  
 
-Dans le plus fol de nos instants
-
-Est-ce un rêve sans plus de trace ?
-
- \
-Bientôt l'été compte à rebours,
-
-Bientôt l'été voudra l'automne,
-
-Entends-tu rouler les tambours,
-
-Entends-tu la faux qui chantonne ?
-
- \
-Un je-ne-sais-quoi vient d'ailleurs,
-
-Drôle, cinglant bouc émissaire ;
-
-Les jours les plus longs vont, railleurs :
-
-Dis-moi pourquoi mon coeur se serre ?
+Un je-ne-sais-quoi vient d'ailleurs,  
+Drôle, cinglant bouc émissaire ;  
+Les jours les plus longs vont, railleurs :  
+Dis-moi pourquoi mon coeur se serre ?  

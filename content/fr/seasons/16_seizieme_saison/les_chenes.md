@@ -10,32 +10,20 @@ verseLength = 7
 locations = ["Bordeaux"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Chênes verts comme nos vies  
+Dressez secrète rondeur  
+Humble des feuilles, blond heur.  
+Etranges berceaux dévient :  
 
-Chênes verts comme nos vies
+Esprit des branches tend soir.  
+Surgissant le bus m'emmène...  
+Ne brisez pas sur la scène  
+Tourbillons d'un ostensoir,  
 
-Dressez secrète rondeur
-
-Humble des feuilles, blond heur.
-
-Etranges berceaux dévient :
-
- \
-Esprit des branches tend soir.
-
-Surgissant le bus m'emmène...
-
-Ne brisez pas sur la scène
-
-Tourbillons d'un ostensoir,
-
- \
-Eternels chênes. Sait-on
-
-Impudiquement votre âge ?
-
-Souffle léger berce image,
-
-Noie éther, espoir, d'un ton.
+Eternels chênes. Sait-on  
+Impudiquement votre âge ?  
+Souffle léger berce image,  
+Noie éther, espoir, d'un ton.  
 
 {{% callout style="primary" %}}
 Acrostiche croisé (lignes impaires puis paires) : Chênes / destin.

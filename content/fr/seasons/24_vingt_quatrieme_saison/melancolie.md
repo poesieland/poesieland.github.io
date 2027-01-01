@@ -10,31 +10,19 @@ verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "D'après l'opéra \"Werther\""
 +++
+Mélancolie,  
+Fin de l'hiver  
+Mêle ancolie  
+Au trèfle vert.  
 
-Mélancolie,
+Je vagabonde  
+Dans cet été,  
+Souvenir-monde  
+Loin, rejeté.  
 
-Fin de l'hiver
-
-Mêle ancolie
-
-Au trèfle vert.
-
- \
-Je vagabonde
-
-Dans cet été,
-
-Souvenir-monde
-
-Loin, rejeté.
-
- \
-Le temps respire
-
-Comme Werther[^1],
-
-Mon coeur expire,
-
-Nu, dans l'éther.
+Le temps respire  
+Comme Werther[^1],  
+Mon coeur expire,  
+Nu, dans l'éther.  
 
 [^1]: [L'opéra Werther](https://fr.wikipedia.org/wiki/Werther_(op%C3%A9ra)).

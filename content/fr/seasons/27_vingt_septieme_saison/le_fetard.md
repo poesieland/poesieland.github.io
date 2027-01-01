@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Retrouvailles
+Retrouvailles  
+Un peu tard,  
+Funérailles  
+D'un fêtard.  
 
-Un peu tard,
+La vitesse  
+A tué,  
+Jour d'ivresse  
+Embué.  
 
-Funérailles
+Insouciance  
+Et trajet,  
+Par la science  
+Fatal jet !  
 
-D'un fêtard.
-
- \
-La vitesse
-
-A tué,
-
-Jour d'ivresse
-
-Embué.
-
- \
-Insouciance
-
-Et trajet,
-
-Par la science
-
-Fatal jet !
-
- \
-Et funèbre
-
-Le remords,
-
-Dur algèbre,
-
-Trop de morts !
+Et funèbre  
+Le remords,  
+Dur algèbre,  
+Trop de morts !  

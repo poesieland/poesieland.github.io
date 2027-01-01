@@ -27,37 +27,22 @@ wordcloud: |-
     Octobre précieux
     octobre danse
 ---
-Un dernier trimestre
+Un dernier trimestre  
+Toquera trois coups  
+Doucement sénestre  
+Comme vieux coucous.  
 
-Toquera trois coups
+De lumière échue  
+Octobre est précieux,  
+La reine déchue  
+Si brillante aux cieux  
 
-Doucement sénestre
+Jette ses paillettes  
+En feuilles-bijou.  
+Passent balayettes,  
+Rêves d'acajou.  
 
-Comme vieux coucous.
-
- \
-De lumière échue
-
-Octobre est précieux,
-
-La reine déchue
-
-Si brillante aux cieux
-
- \
-Jette ses paillettes
-
-En feuilles-bijou.
-
-Passent balayettes,
-
-Rêves d'acajou.
-
- \
-Si l'octobre danse,
-
-Soupire, nanti,
-
-L'automate en transe
-
-Plonge au ralenti.
+Si l'octobre danse,  
+Soupire, nanti,  
+L'automate en transe  
+Plonge au ralenti.  

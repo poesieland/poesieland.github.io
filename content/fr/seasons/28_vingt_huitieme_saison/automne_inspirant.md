@@ -23,19 +23,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'automne est venu comme un songe
+L'automne est venu comme un songe  
+A petits pas furtifs, menus,  
+Autour du temps le regard plonge  
+Vers des rêves plus ingénus.  
 
-A petits pas furtifs, menus,
-
-Autour du temps le regard plonge
-
-Vers des rêves plus ingénus.
-
- \
-L'automne est venu, sénescence
-
-Incroyable de variété,
-
-C'est pour l'artiste renaissance
-
-Qui ne regrette pas l'été.
+L'automne est venu, sénescence  
+Incroyable de variété,  
+C'est pour l'artiste renaissance  
+Qui ne regrette pas l'été.  

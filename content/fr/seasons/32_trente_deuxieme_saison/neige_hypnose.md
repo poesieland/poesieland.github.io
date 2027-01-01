@@ -20,19 +20,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Quand la neige, hypnose
+Quand la neige, hypnose  
+D'un flot vertical  
+Me dicte la gnose  
+D'un monde bancal ;  
 
-D'un flot vertical
-
-Me dicte la gnose
-
-D'un monde bancal ;
-
- \
-Doucement s'aggrège
-
-Céleste tapis,
-
-Hypnose, la neige,
-
-Et fondra, tant pis !
+Doucement s'aggrège  
+Céleste tapis,  
+Hypnose, la neige,  
+Et fondra, tant pis !  

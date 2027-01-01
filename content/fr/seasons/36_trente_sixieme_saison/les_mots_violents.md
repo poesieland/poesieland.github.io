@@ -22,55 +22,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots sont faux,
+Les mots sont faux,  
+Des mots qui mordent  
+Comme échafauds  
+D'où pendent cordes.  
 
-Des mots qui mordent
+En gantelets  
+Mots mousquetaires  
+Jettent filets  
+Et puis enterrent.  
 
-Comme échafauds
+Les mots font morts,  
+Les mots cisaillent  
+Et sans remords  
+Les mots entaillent !  
 
-D'où pendent cordes.
+Les mots-tambours,  
+En joue ! On tire !  
+Mots à rebours,  
+Ce n'est satire.  
 
- \
-En gantelets
+Les mots violents,  
+Les mots qui blessent,  
+Aux espoirs lents  
+Les mots qui laissent !  
 
-Mots mousquetaires
-
-Jettent filets
-
-Et puis enterrent.
-
- \
-Les mots font morts,
-
-Les mots cisaillent
-
-Et sans remords
-
-Les mots entaillent !
-
- \
-Les mots-tambours,
-
-En joue ! On tire !
-
-Mots à rebours,
-
-Ce n'est satire.
-
- \
-Les mots violents,
-
-Les mots qui blessent,
-
-Aux espoirs lents
-
-Les mots qui laissent !
-
- \
-Les mots, jamais !
-
-Les mots ordonnent !
-
-Dits, désormais,
-
-Mots qui pardonnent.
+Les mots, jamais !  
+Les mots ordonnent !  
+Dits, désormais,  
+Mots qui pardonnent.  

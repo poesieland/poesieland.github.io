@@ -24,28 +24,17 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: Mi-août
 wordcloud: Mi-août
 ---
-La dernière ruée
+La dernière ruée  
+Vers l'éclat du soleil,  
+L'horloge est conspuée :  
+Le jour n'est plus pareil.  
 
-Vers l'éclat du soleil,
+Bientôt revient en piste  
+Coloris automnal,  
+Talentueux copiste  
+Peut-être un peu vénal.  
 
-L'horloge est conspuée :
-
-Le jour n'est plus pareil.
-
- \
-Bientôt revient en piste
-
-Coloris automnal,
-
-Talentueux copiste
-
-Peut-être un peu vénal.
-
- \
-On répare, on bricole,
-
-Armoire ou rêves : tri !
-
-Quand rouvrira l'école
-
-Tout sera presque écrit.
+On répare, on bricole,  
+Armoire ou rêves : tri !  
+Quand rouvrira l'école  
+Tout sera presque écrit.  

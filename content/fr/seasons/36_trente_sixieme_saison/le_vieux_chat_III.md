@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui passe
+Gare au chat qui passe  
+Doucement la main,  
+Un jour il trépasse  
+Sans dire "à demain".  
 
-Doucement la main,
+Gare au chat qui clame  
+Qu'il en avait neuf,  
+De vies, comme flamme  
+Brûle mon coeur veuf.  
 
-Un jour il trépasse
-
-Sans dire "à demain".
-
- \
-Gare au chat qui clame
-
-Qu'il en avait neuf,
-
-De vies, comme flamme
-
-Brûle mon coeur veuf.
-
- \
-Et dans sa prunelle
-
-Je vois jours comptés,
-
-Son âme éternelle
-
-A tous nos étés.
+Et dans sa prunelle  
+Je vois jours comptés,  
+Son âme éternelle  
+A tous nos étés.  

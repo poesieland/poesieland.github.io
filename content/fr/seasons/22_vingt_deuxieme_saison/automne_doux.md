@@ -8,38 +8,22 @@ tags = ["saisons", "2024", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le soleil donne  
+D'un doux soupir  
+Vie à l'automne,  
+Un tendre inspir  
 
-Le soleil donne
+Quand les romances  
+Craignent leur fin :  
+L'ombre, démences,  
+Guette, au parfum !  
 
-D'un doux soupir
+Le soleil lèche  
+Tout en suspens,  
+S'ouvre une brèche  
+A tes dépends !  
 
-Vie à l'automne,
-
-Un tendre inspir
-
- \
-Quand les romances
-
-Craignent leur fin :
-
-L'ombre, démences,
-
-Guette, au parfum !
-
- \
-Le soleil lèche
-
-Tout en suspens,
-
-S'ouvre une brèche
-
-A tes dépends !
-
- \
-Et tisse ou vole
-
-Derniers bijoux,
-
-Comme une obole
-
-L'automne doux !
+Et tisse ou vole  
+Derniers bijoux,  
+Comme une obole  
+L'automne doux !  

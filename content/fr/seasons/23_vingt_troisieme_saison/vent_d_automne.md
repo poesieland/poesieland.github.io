@@ -8,38 +8,22 @@ tags = [ "2024", "nature", "saisons", "tétrasyllabe", "refrain" ]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le vent tracasse  
+Le rameau brun,  
+Le vent jacasse,  
+Ronge son frein.  
 
-Le vent tracasse
+Le vent cliquette  
+A mon volet,  
+Le vent s'entête,  
+Mais qu'il est laid !  
 
-Le rameau brun,
+Le vent d'automne  
+Roule, incessant  
+Feuilles, entonne  
+Souffle oppressant !  
 
-Le vent jacasse,
-
-Ronge son frein.
-
- \
-Le vent cliquette
-
-A mon volet,
-
-Le vent s'entête,
-
-Mais qu'il est laid !
-
- \
-Le vent d'automne
-
-Roule, incessant
-
-Feuilles, entonne
-
-Souffle oppressant !
-
- \
-Le vent traverse
-
-D'un rire hideux
-
-Un jour d'averse,
-
-Tristes, tous deux !
+Le vent traverse  
+D'un rire hideux  
+Un jour d'averse,  
+Tristes, tous deux !  

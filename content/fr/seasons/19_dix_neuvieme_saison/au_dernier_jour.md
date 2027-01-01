@@ -16,42 +16,22 @@ info = ""
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Au dernier rang du cimetière  
+J'aurai ma tombe sous les fleurs,  
+Leurs pétales frôlent lumière,  
+Chaque pensée a ses couleurs.  
 
-Au dernier rang du cimetière
+Au dernier jour de nos romances  
+Le soir voûte ses petits pas,  
+Chaque balade a ses silences  
+Mais le terme n'est pas trépas.  
 
-J'aurai ma tombe sous les fleurs,
+Au dernier jour, toujours nouvelle,  
+Féconde, mon âme d'enfant  
+A la tienne dit l'immortelle  
+Etreinte au coeur qui se défend.  
 
-Leurs pétales frôlent lumière,
-
-Chaque pensée a ses couleurs.
-
- \
-Au dernier jour de nos romances
-
-Le soir voûte ses petits pas,
-
-Chaque balade a ses silences
-
-Mais le terme n'est pas trépas.
-
- \
-Au dernier jour, toujours nouvelle,
-
-Féconde, mon âme d'enfant
-
-A la tienne dit l'immortelle
-
-Etreinte au coeur qui se défend.
-
- \
-Au dernier jour, toute légère
-
-Volera d'un sourire heureux
-
-Notre présence sur la terre
-
-Et sans regret fermons les yeux.
-
-{{% callout style="primary" %}}
-{{% include "../../includes/au_dernier_rang_du_cimetiere" hidefirstheading %}}
-{{% /callout %}}
+Au dernier jour, toute légère  
+Volera d'un sourire heureux  
+Notre présence sur la terre  
+Et sans regret fermons les yeux.  

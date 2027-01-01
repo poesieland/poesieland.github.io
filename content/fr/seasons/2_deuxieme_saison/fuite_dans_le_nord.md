@@ -10,32 +10,20 @@ verseLength = 6
 locations = ["Où je nai pas été"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le Nord comme un hôtel  
+Au cœur, aux portes vides,  
+Vers la mer c'est l'appel  
+Dans ses fuites livides.  
 
-Le Nord comme un hôtel
+Le Nord plus loin que tout  
+Sur les routes ouvertes,  
+C'est là-bas jusqu'au bout  
+Les espoirs dans leurs pertes.  
 
-Au cœur, aux portes vides,
-
-Vers la mer c'est l'appel
-
-Dans ses fuites livides.
-
- \
-Le Nord plus loin que tout
-
-Sur les routes ouvertes,
-
-C'est là-bas jusqu'au bout
-
-Les espoirs dans leurs pertes.
-
- \
-Le Nord, ultime fin,
-
-Sans voir le paysage,
-
-Où l'abîme défunt
-
-Tourbillonne sans âge.
+Le Nord, ultime fin,  
+Sans voir le paysage,  
+Où l'abîme défunt  
+Tourbillonne sans âge.  
 
 {{% callout style="primary" %}}
 Inspiré du [film](https://fr.wikipedia.org/wiki/Flucht_in_den_Norden) homonyme basé sur le roman de Klaus Mann.

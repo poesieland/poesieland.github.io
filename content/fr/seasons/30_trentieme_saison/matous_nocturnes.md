@@ -9,38 +9,22 @@ description = "Gare aux 🐈🐈 qui **dorment**, / Rêveurs, les aimons !"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare aux chats qui dorment,  
+Rêveurs, les aimons !  
+La nuit, quelles formes  
+Prennent-ils, démons ?  
 
-Gare aux chats qui dorment,
+Voici chef de bande,  
+Jeune, fier matou,  
+Suivi, sarabande,  
+Respecté, partout !  
 
-Rêveurs, les aimons !
+Du chaton canaille  
+Il a gardé l'air,  
+Chaque nuit bataille,  
+Coup de griffe éclair !  
 
-La nuit, quelles formes
-
-Prennent-ils, démons ?
-
- \
-Voici chef de bande,
-
-Jeune, fier matou,
-
-Suivi, sarabande,
-
-Respecté, partout !
-
- \
-Du chaton canaille
-
-Il a gardé l'air,
-
-Chaque nuit bataille,
-
-Coup de griffe éclair !
-
- \
-Passent l'un puis l'autre,
-
-Royaux tour à tour,
-
-Du matin l'apôtre,
-
-Félin de retour !
+Passent l'un puis l'autre,  
+Royaux tour à tour,  
+Du matin l'apôtre,  
+Félin de retour !  

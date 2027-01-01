@@ -9,32 +9,20 @@ acrostiche = "Je t'oublierai"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Je t'oublierai sans cesse  
+Et toujours tu viendras  
+Triste où mon cœur se laisse  
+Ô combien tu prieras !  
 
-Je t'oublierai sans cesse
+Un automne me peine  
+Bercé d'un souvenir,  
+Les rives de la Seine,  
+Images, vont mourir...  
 
-Et toujours tu viendras
-
-Triste où mon cœur se laisse
-
-Ô combien tu prieras !
-
- \
-Un automne me peine
-
-Bercé d'un souvenir,
-
-Les rives de la Seine,
-
-Images, vont mourir...
-
- \
-Est-ce ainsi que la chance
-
-Rit parce qu'on se perd,
-
-Automnal par essence
-
-Images, brisé vert...
+Est-ce ainsi que la chance  
+Rit parce qu'on se perd,  
+Automnal par essence  
+Images, brisé vert...  
 
 {{% callout style="primary" %}}
 Acrostiche : Je t'oublierai.

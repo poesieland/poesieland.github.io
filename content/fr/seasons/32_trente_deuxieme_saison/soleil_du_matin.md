@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le soleil glisse
+Le soleil glisse  
+Sur le matin  
+Comme pelisse  
+Tout de satin.  
 
-Sur le matin
+Le soleil plane  
+Un peu rêveur,  
+L'ombre se fane,  
+Voici saveur  
 
-Comme pelisse
-
-Tout de satin.
-
- \
-Le soleil plane
-
-Un peu rêveur,
-
-L'ombre se fane,
-
-Voici saveur
-
- \
-Qui brille et pique
-
-Et je m'émeus
-
-Du jour épique,
-
-Soleil brumeux.
+Qui brille et pique  
+Et je m'émeus  
+Du jour épique,  
+Soleil brumeux.  

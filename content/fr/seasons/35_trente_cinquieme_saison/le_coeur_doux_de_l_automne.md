@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Avant que l'arbre ne s'endorme
+Avant que l'arbre ne s'endorme  
+L'automne demande pardon :  
+Tant de beauté qui se déforme !  
+Un coeur doux sonne le bourdon.  
 
-L'automne demande pardon :
+Avant de condamner feuillage  
+L'automne capture, voleur  
+Tant de rêve, de babillage,  
+Un coeur doux sonne sans douleur.  
 
-Tant de beauté qui se déforme !
-
-Un coeur doux sonne le bourdon.
-
- \
-Avant de condamner feuillage
-
-L'automne capture, voleur
-
-Tant de rêve, de babillage,
-
-Un coeur doux sonne sans douleur.
-
- \
-Avant que le diable m'emporte
-
-L'automne allume, renouveau,
-
-Frisson d'émoi devant ma porte ;
-
-Un coeur doux sonne, lent, dévot.
+Avant que le diable m'emporte  
+L'automne allume, renouveau,  
+Frisson d'émoi devant ma porte ;  
+Un coeur doux sonne, lent, dévot.  

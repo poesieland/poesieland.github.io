@@ -22,31 +22,20 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Cette nuit sera froide
+Cette nuit sera froide  
+Au ciel rose assagi,  
+Quelques pleurs en escouade,  
+Une enfant qui vagit !  
 
-Au ciel rose assagi,
+La nuit pousse heure blonde  
+Lorsque l'enfant paraît,  
+Elle est venue au monde,  
+Son nom n'est plus secret !  
 
-Quelques pleurs en escouade,
-
-Une enfant qui vagit !
-
- \
-La nuit pousse heure blonde
-
-Lorsque l'enfant paraît,
-
-Elle est venue au monde,
-
-Son nom n'est plus secret !
-
- \
-Du bonheur légataire,
-
-Une fille au couchant
-
-Fera chemin sur terre,
-
-Chaque pas attachant.
+Du bonheur légataire,  
+Une fille au couchant  
+Fera chemin sur terre,  
+Chaque pas attachant.  
 
 {{% callout style="primary" %}}
 A Emma.

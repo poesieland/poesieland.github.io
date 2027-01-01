@@ -27,28 +27,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Quand je vois des châtaignes
+Quand je vois des châtaignes  
+Je pense "marrons chauds !"  
+Grillés sur des réchauds,  
+Les souvenirs déteignent...  
 
-Je pense "marrons chauds !"
+Te souviens-tu, maman,  
+De nous deux, citadines,  
+Magasinant, gredines :  
+Le soir tombe vraiment !  
 
-Grillés sur des réchauds,
-
-Les souvenirs déteignent...
-
- \
-Te souviens-tu, maman,
-
-De nous deux, citadines,
-
-Magasinant, gredines :
-
-Le soir tombe vraiment !
-
- \
-L'hiver inimitable
-
-A Reims et son canal,
-
-Ce plaisir peu banal,
-
-Disparu, regrettable !
+L'hiver inimitable  
+A Reims et son canal,  
+Ce plaisir peu banal,  
+Disparu, regrettable !  

@@ -9,23 +9,15 @@ acrostiche = "Et ce sera..."
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Emmène-moi dans les champs pâles,  
+Terre brûlée, au cœur d'été,  
+Crise du vent qui souffle et tait  
+Espace des landes opales.  
 
-Emmène-moi dans les champs pâles,
-
-Terre brûlée, au cœur d'été,
-
-Crise du vent qui souffle et tait
-
-Espace des landes opales.
-
- \
-Souriantes ombres courront
-
-En éclats de nos mains liées,
-
-Rêver de nuées écriées,
-
-Ambre dégradé sur un tronc.
+Souriantes ombres courront  
+En éclats de nos mains liées,  
+Rêver de nuées écriées,  
+Ambre dégradé sur un tronc.  
 
 {{% callout style="primary" %}}
 Acrostiche : Et ce sera...

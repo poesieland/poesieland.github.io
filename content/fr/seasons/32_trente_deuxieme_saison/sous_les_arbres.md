@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Tous les vieux arbres ont des fleurs
+Tous les vieux arbres ont des fleurs  
+Puis chatoyants tombent pétales  
+Doux sous leurs branches qui s'étalent  
+Où brillent des reflets voleurs.  
 
-Puis chatoyants tombent pétales
+Ici les ombres plus profondes  
+Bercent les printaniers tapis,  
+Adieu pétales ! Les papys  
+Rêvent déjà des fruits qui fondent  
 
-Doux sous leurs branches qui s'étalent
-
-Où brillent des reflets voleurs.
-
- \
-Ici les ombres plus profondes
-
-Bercent les printaniers tapis,
-
-Adieu pétales ! Les papys
-
-Rêvent déjà des fruits qui fondent
-
- \
-Ou qui piquent, tout hérissés,
-
-Petits trésors tombés qui roulent.
-
-Sous les arbres les jours s'écoulent
-
-Gaiement aux bourgeons déplissés.
+Ou qui piquent, tout hérissés,  
+Petits trésors tombés qui roulent.  
+Sous les arbres les jours s'écoulent  
+Gaiement aux bourgeons déplissés.  

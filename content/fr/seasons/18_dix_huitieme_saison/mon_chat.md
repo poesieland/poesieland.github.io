@@ -9,58 +9,34 @@ pictures = ["2022"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Mon chat vient et s'impose,  
+Capture mon regard,  
+Décrète : c'est la pause  
+Maintenant, sans égard !  
 
-Mon chat vient et s'impose,
+La caresse fusionne  
+Posée en mon giron  
+La trêve de ma lionne,  
+Un paisible ronron.  
 
-Capture mon regard,
+"Quel mal a donc ma chasse  
+Si je capture oiseau ?  
+Mon énergie y passe  
+Et c'est si bon cadeau."  
 
-Décrète : c'est la pause
+Quand la température  
+Influence animal  
+Dehors j'en étais sûre,  
+L'été, c'est minimal !  
 
-Maintenant, sans égard !
+L'automne qui déboule  
+Habituel reprend  
+Mon chat qui dort en boule  
+Tout près de son parent.  
 
- \
-La caresse fusionne
-
-Posée en mon giron
-
-La trêve de ma lionne,
-
-Un paisible ronron.
-
- \
-"Quel mal a donc ma chasse
-
-Si je capture oiseau ?
-
-Mon énergie y passe
-
-Et c'est si bon cadeau."
-
- \
-Quand la température
-
-Influence animal
-
-Dehors j'en étais sûre,
-
-L'été, c'est minimal !
-
- \
-L'automne qui déboule
-
-Habituel reprend
-
-Mon chat qui dort en boule
-
-Tout près de son parent.
-
- \
-Elle est photogénique,
-
-Me fascine toujours,
-
-Un caractère unique,
-
-Je l'aime, heureux nos jours !
+Elle est photogénique,  
+Me fascine toujours,  
+Un caractère unique,  
+Je l'aime, heureux nos jours !  
 
 {{< figure src="/images/mon_chat_18_0.jpg" title="2022" caption="Mon chat le 3 septembre 2022" >}}

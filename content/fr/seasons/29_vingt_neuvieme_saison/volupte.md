@@ -9,20 +9,12 @@ description = "Gare aux 🐈🐈 qui **dorment**, / Ces gros patachons"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare aux chats qui dorment,  
+Ces gros patachons  
+De toutes les formes,  
+Coussins, polochons.  
 
-Gare aux chats qui dorment,
-
-Ces gros patachons
-
-De toutes les formes,
-
-Coussins, polochons.
-
- \
-Volupté sans faille,
-
-Les chats font du lard,
-
-Les troubler je n'aille !
-
-Dormir, c'est un art !
+Volupté sans faille,  
+Les chats font du lard,  
+Les troubler je n'aille !  
+Dormir, c'est un art !  

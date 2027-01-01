@@ -9,48 +9,27 @@ info = ""
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Des mots touchants,  
+Des maux-poèmes  
+Comme au couchant  
+Soleils qui s'aiment...  
 
-Des mots touchants,
+Des mots d'amour,  
+Des maux qui parlent :  
+Au bout du jour  
+Sur le pont d'Arles.  
 
-Des maux-poèmes
+Des maux-bonheurs,  
+Des mausolées,  
+Temples de fleurs,  
+Aubes volées.  
 
-Comme au couchant
+Des maux lancés,  
+Des mots-silence,  
+Songes bercés,  
+Fin d'innocence.  
 
-Soleils qui s'aiment...
-
- \
-Des mots d'amour,
-
-Des maux qui parlent :
-
-Au bout du jour
-
-Sur le pont d'Arles.
-
- \
-Des maux-bonheurs,
-
-Des mausolées,
-
-Temples de fleurs,
-
-Aubes volées.
-
- \
-Des maux lancés,
-
-Des mots-silence,
-
-Songes bercés,
-
-Fin d'innocence.
-
- \
-Des maux-savoir
-
-Au modelage,
-
-On n'y peut voir
-
-Qu'en prenant l'âge...
-
+Des maux-savoir  
+Au modelage,  
+On n'y peut voir  
+Qu'en prenant l'âge...  

@@ -9,23 +9,15 @@ acrostiche = "Vrai sens"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Vois-tu comme un spectacle  
+Révèle, immense, un chœur ?  
+A toi le tabernacle  
+Illumine bonheur.  
 
-Vois-tu comme un spectacle
-
-Révèle, immense, un chœur ?
-
-A toi le tabernacle
-
-Illumine bonheur.
-
- \
-Sur la scène, à la plage
-
-En si proche étranger
-
-Né l'artiste, esclavage
-
-Serein, tout partager.
+Sur la scène, à la plage  
+En si proche étranger  
+Né l'artiste, esclavage  
+Serein, tout partager.  
 
 {{% callout style="primary" %}}
 Acrostiche : Vrai sens.

@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Doucement se préparent
+Doucement se préparent  
+Les chemins vers l'hiver,  
+Les couleurs se séparent  
+En mémoire du vert.  
 
-Les chemins vers l'hiver,
+Les reflets se résignent,  
+Tous se planquent au chaud,  
+Les grands arbres se signent...  
+Allume ton réchaud,  
 
-Les couleurs se séparent
-
-En mémoire du vert.
-
- \
-Les reflets se résignent,
-
-Tous se planquent au chaud,
-
-Les grands arbres se signent...
-
-Allume ton réchaud,
-
- \
-Soleil d'hiver ! Vivante
-
-Nature, abonde au seuil,
-
-Une ombre passe, lente,
-
-En débris de cercueil.
+Soleil d'hiver ! Vivante  
+Nature, abonde au seuil,  
+Une ombre passe, lente,  
+En débris de cercueil.  

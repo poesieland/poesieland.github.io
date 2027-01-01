@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'été semble si long,
+L'été semble si long,  
+Qu'il me tarde, l'automne !  
+Comme il met au pilon  
+De chaleur monotone ;  
 
-Qu'il me tarde, l'automne !
+Et s'il était trop tard ?  
+Le temps d'une prière...  
+Puis retomber, fêtard ;  
+Quel retour en arrière ?  
 
-Comme il met au pilon
-
-De chaleur monotone ;
-
- \
-Et s'il était trop tard ?
-
-Le temps d'une prière...
-
-Puis retomber, fêtard ;
-
-Quel retour en arrière ?
-
- \
-L'été devient démo,
-
-Réduira tout en sable ;
-
-Il fallait, en amont
-
-Poser cartes sur table.
+L'été devient démo,  
+Réduira tout en sable ;  
+Il fallait, en amont  
+Poser cartes sur table.  

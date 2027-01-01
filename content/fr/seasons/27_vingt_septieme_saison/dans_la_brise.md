@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Estival
+Estival  
+Privilège,  
+D'un aval  
+Tout s'allège !  
 
-Privilège,
+Quand le vent  
+S'équilibre,  
+Comme avant  
+Je suis libre !  
 
-D'un aval
-
-Tout s'allège !
-
- \
-Quand le vent
-
-S'équilibre,
-
-Comme avant
-
-Je suis libre !
-
- \
-Respirer
-
-Dans la brise,
-
-S'inspirer,
-
-Je me grise !
+Respirer  
+Dans la brise,  
+S'inspirer,  
+Je me grise !  

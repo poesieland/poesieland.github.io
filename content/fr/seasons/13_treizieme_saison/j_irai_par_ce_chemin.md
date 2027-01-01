@@ -10,41 +10,25 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Où je nai pas été" ]
 +++
+J'ai ressenti l'appel  
+Insistant de Saint-Jacques,  
+Rochers, sables et flaques  
+Attendent mon pas, tel  
 
-J'ai ressenti l'appel
+Intense, ce miracle.  
+Par l'épreuve la foi  
+A son bâton bien droit  
+Rejoindra le pinacle.  
 
-Insistant de Saint-Jacques,
+Champ de l'étoile, en chœur,  
+Espérance désigne  
+Courage sur la ligne  
+Humble d'un trait majeur.  
 
-Rochers, sables et flaques
-
-Attendent mon pas, tel
-
- \
-Intense, ce miracle.
-
-Par l'épreuve la foi
-
-A son bâton bien droit
-
-Rejoindra le pinacle.
-
- \
-Champ de l'étoile, en chœur,
-
-Espérance désigne
-
-Courage sur la ligne
-
-Humble d'un trait majeur.
-
- \
-Et de la Capitale
-
-Mon jour bientôt viendra,
-
-Illuminé, prendra
-
-Nos chemins en sandale.
+Et de la Capitale  
+Mon jour bientôt viendra,  
+Illuminé, prendra  
+Nos chemins en sandale.  
 
 {{% callout style="primary" %}}
 Acrostiche : J'irai par ce chemin.

@@ -8,20 +8,12 @@ tags = ["ombres et lumières", "2025", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Lorsque l'ombre a brûlé  
+D'intime flamboyance  
+Le monde a basculé :  
+Renaissance et voyance.  
 
-Lorsque l'ombre a brûlé
-
-D'intime flamboyance
-
-Le monde a basculé :
-
-Renaissance et voyance.
-
- \
-Soleil en son berceau
-
-D'un ciel qui se déchire
-
-Révèle tout l'arceau
-
-Du jour qui peut suffire.
+Soleil en son berceau  
+D'un ciel qui se déchire  
+Révèle tout l'arceau  
+Du jour qui peut suffire.  

@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Insoutenable
+Insoutenable  
+Cagnard,  
+Interminable,  
+Geignard.  
 
-Cagnard,
+Une enveloppe,  
+Chaleur,  
+Qui développe  
+Douleur.  
 
-Interminable,
-
-Geignard.
-
- \
-Une enveloppe,
-
-Chaleur,
-
-Qui développe
-
-Douleur.
-
- \
-Le jour s'achève,
-
-Répit,
-
-La brise, trêve,
-
-Crédit.
+Le jour s'achève,  
+Répit,  
+La brise, trêve,  
+Crédit.  

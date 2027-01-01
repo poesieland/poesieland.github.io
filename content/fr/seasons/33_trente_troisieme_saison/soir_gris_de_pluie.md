@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Si le soir tombe
+Si le soir tombe  
+Sans sa lueur  
+Le ciel se plombe  
+D'un gris tueur.  
 
-Sans sa lueur
+Un aplat calme  
+Comme un bocal,  
+Triste, sans palme,  
+Faux tropical.  
 
-Le ciel se plombe
+D'une caresse,  
+Clone infini  
+L'oubli s'empresse  
+Et pousse au nid.  
 
-D'un gris tueur.
-
- \
-Un aplat calme
-
-Comme un bocal,
-
-Triste, sans palme,
-
-Faux tropical.
-
- \
-D'une caresse,
-
-Clone infini
-
-L'oubli s'empresse
-
-Et pousse au nid.
-
- \
-La pluie imprime
-
-Drôles clowns blancs,
-
-Le soir déprime
-
-Aux bras ballants.
+La pluie imprime  
+Drôles clowns blancs,  
+Le soir déprime  
+Aux bras ballants.  

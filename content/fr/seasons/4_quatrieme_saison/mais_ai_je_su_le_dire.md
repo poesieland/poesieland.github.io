@@ -9,41 +9,25 @@ acrostiche = "Mais ai-je su le dire ?"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Mais ai-je su le dire  
+Au double de mon cœur,  
+Insensé, ce bonheur  
+S'apprête à te séduire.  
 
-Mais ai-je su le dire
+Ai-je su le penser :  
+Inextricable joie !  
+Je t'aime et ne tournoie  
+Encor que pour danser.  
 
-Au double de mon cœur,
+Seras-tu, solitaire,  
+Unique diamant ?  
+Libéré, mon amant...  
+Envoûtante atmosphère !  
 
-Insensé, ce bonheur
-
-S'apprête à te séduire.
-
- \
-Ai-je su le penser :
-
-Inextricable joie !
-
-Je t'aime et ne tournoie
-
-Encor que pour danser.
-
- \
-Seras-tu, solitaire,
-
-Unique diamant ?
-
-Libéré, mon amant...
-
-Envoûtante atmosphère !
-
- \
-Dis-moi seuls quelques mots :
-
-Image tendre, intime ;
-
-Rends le joyau sublime
-
-En gestes baptismaux !
+Dis-moi seuls quelques mots :  
+Image tendre, intime ;  
+Rends le joyau sublime  
+En gestes baptismaux !  
 
 {{% callout style="primary" %}}
 Acrostiche : Mais ai-je su le dire ?

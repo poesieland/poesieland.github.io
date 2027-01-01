@@ -22,19 +22,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel est gris, sec est le foin,
+Le ciel est gris, sec est le foin,  
+Soudain, sens-tu cette odeur âcre ?  
+C'est l'incendie au galop, loin,  
+Le feu qui détruit puis qui sacre.  
 
-Soudain, sens-tu cette odeur âcre ?
-
-C'est l'incendie au galop, loin,
-
-Le feu qui détruit puis qui sacre.
-
- \
-L'été brûlant tout chahuté,
-
-Je ressens tout sauf de la joie,
-
-Ere nouvelle à tant lutter
-
-Lorsque tout fume et tout rougeoie.
+L'été brûlant tout chahuté,  
+Je ressens tout sauf de la joie,  
+Ere nouvelle à tant lutter  
+Lorsque tout fume et tout rougeoie.  

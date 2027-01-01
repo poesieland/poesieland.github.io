@@ -20,29 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Estival,
+Estival,  
+Florilège,  
+Festival,  
+Privilège !  
 
-Florilège,
+Sur ma peau  
+Le soir rose  
+D'un pipeau  
+Crée osmose.  
 
-Festival,
-
-Privilège !
-
- \
-Sur ma peau
-
-Le soir rose
-
-D'un pipeau
-
-Crée osmose.
-
- \
-Et sans fin
-
-Soir m'inspire,
-
-Doux parfum
-
-Dans sa spire.
-
+Et sans fin  
+Soir m'inspire,  
+Doux parfum  
+Dans sa spire.  

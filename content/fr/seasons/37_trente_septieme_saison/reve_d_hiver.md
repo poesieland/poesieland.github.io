@@ -24,28 +24,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il se pourrait qu'il neige
+Il se pourrait qu'il neige  
+Mais pas ce soir, mon coeur,  
+Plus rien ne nous protège  
+Du ciel glacé, moqueur.  
 
-Mais pas ce soir, mon coeur,
+Il se pourrait qu'il faille  
+Rêver d'un souvenir,  
+L'hiver trouve la faille,  
+Tôt venu pour punir.  
 
-Plus rien ne nous protège
-
-Du ciel glacé, moqueur.
-
- \
-Il se pourrait qu'il faille
-
-Rêver d'un souvenir,
-
-L'hiver trouve la faille,
-
-Tôt venu pour punir.
-
- \
-Il se pourrait qu'il vienne
-
-Pour tout recommencer,
-
-Le printemps ! Qu'il advienne
-
-Car l'hiver est lancé.
+Il se pourrait qu'il vienne  
+Pour tout recommencer,  
+Le printemps ! Qu'il advienne  
+Car l'hiver est lancé.  

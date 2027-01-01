@@ -26,28 +26,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il me frappe de plein fouet,
+Il me frappe de plein fouet,  
+Un jour de pluie, oui, c'est l'automne  
+Qui file gris à son rouet,  
+Epanche larme monotone.  
 
-Un jour de pluie, oui, c'est l'automne
+D'un air triste, moyenâgeux  
+Le ciel effleure sa détresse  
+Puis d'un rebond lourd et rageux  
+De l'arbre défait chaque tresse.  
 
-Qui file gris à son rouet,
-
-Epanche larme monotone.
-
- \
-D'un air triste, moyenâgeux
-
-Le ciel effleure sa détresse
-
-Puis d'un rebond lourd et rageux
-
-De l'arbre défait chaque tresse.
-
- \
-Est-ce qu'il aime être si laid
-
-Ce doux novembre qui s'étiole ?
-
-Le vent me prend dans son filet,
-
-Bringuebale vieille carriole.
+Est-ce qu'il aime être si laid  
+Ce doux novembre qui s'étiole ?  
+Le vent me prend dans son filet,  
+Bringuebale vieille carriole.  

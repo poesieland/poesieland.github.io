@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Allume des lampions
+Allume des lampions  
+Pour contrer la grisaille :  
+Entre deux grands champions  
+L'automne est en tenaille.  
 
-Pour contrer la grisaille :
+Et si c'était l'hiver  
+Déjà qui te surveille,  
+Comme s'éteint le vert,  
+Ultime le brun veille.  
 
-Entre deux grands champions
+Et si c'était le temps  
+Qui bifurque de route,  
+Des rêves insistants  
+Qui murmurent : écoute !  
 
-L'automne est en tenaille.
-
- \
-Et si c'était l'hiver
-
-Déjà qui te surveille,
-
-Comme s'éteint le vert,
-
-Ultime le brun veille.
-
- \
-Et si c'était le temps
-
-Qui bifurque de route,
-
-Des rêves insistants
-
-Qui murmurent : écoute !
-
- \
-Les jours ont trépassé,
-
-Partout les bêtes rampent,
-
-Face au néant glacé
-
-Allume mille lampes !
+Les jours ont trépassé,  
+Partout les bêtes rampent,  
+Face au néant glacé  
+Allume mille lampes !  

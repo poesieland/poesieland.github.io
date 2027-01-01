@@ -21,28 +21,17 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "6 janvier : Épiphanie"
 ---
-Seras-tu mon roi ?
+Seras-tu mon roi ?  
+Serais-je ta reine ?  
+En ce jour si froid  
+Gaîté nous entraîne.  
 
-Serais-je ta reine ?
+Et nous célébrons  
+Renouveau solaire  
+Quand, ivres, les troncs  
+A l'hiver vont plaire,  
 
-En ce jour si froid
-
-Gaîté nous entraîne.
-
- \
-Et nous célébrons
-
-Renouveau solaire
-
-Quand, ivres, les troncs
-
-A l'hiver vont plaire,
-
- \
-Dépouillés encor
-
-Au vent qui les mène.
-
-D'un gourmand accord
-
-Disque d'or s'étrenne !
+Dépouillés encor  
+Au vent qui les mène.  
+D'un gourmand accord  
+Disque d'or s'étrenne !  

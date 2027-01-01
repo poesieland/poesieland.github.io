@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le vent décoiffe
+Le vent décoiffe  
+L'arbre chenu  
+Comme il assoiffe  
+Le sol à nu.  
 
-L'arbre chenu
+Le vent ratisse  
+D'herbe les brins  
+Et son chant tisse  
+De longs refrains.  
 
-Comme il assoiffe
-
-Le sol à nu.
-
- \
-Le vent ratisse
-
-D'herbe les brins
-
-Et son chant tisse
-
-De longs refrains.
-
- \
-Le vent qui peigne
-
-Le printemps gris
-
-Imite, teigne,
-
-Murmures, cris !
+Le vent qui peigne  
+Le printemps gris  
+Imite, teigne,  
+Murmures, cris !  

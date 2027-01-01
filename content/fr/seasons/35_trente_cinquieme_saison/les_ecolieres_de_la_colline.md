@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Silhouette au sommet
+Silhouette au sommet  
+Veillait la matriarche,  
+les soeurs, marche par marche,  
+Vite, comme permet  
 
-Veillait la matriarche,
+La pente, vont, prudente  
+Descente à vol d'oiseau,  
+Silhouette roseau :  
+Là, ma mère, ma tante  
 
-les soeurs, marche par marche,
-
-Vite, comme permet
-
- \
-La pente, vont, prudente
-
-Descente à vol d'oiseau,
-
-Silhouette roseau :
-
-Là, ma mère, ma tante
-
- \
-Sur l'immense escalier
-
-De la colline fière
-
-Au château, leur chaumière,
-
-Pour l'école rallier.
+Sur l'immense escalier  
+De la colline fière  
+Au château, leur chaumière,  
+Pour l'école rallier.  

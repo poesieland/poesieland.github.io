@@ -9,41 +9,25 @@ acrostiche = "Sur un air, souffles"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sur un air d'opéra la pluie  
+Unit la voix du ciel au coeur  
+Rêveur... La lumière pâlie  
+Ultime berce un violon, choeur  
 
-Sur un air d'opéra la pluie
+Né des perles qui dégringolent.  
+Autrefois, un après-demain  
+Inventera les notes, folles  
+Romances aux joues de carmin.  
 
-Unit la voix du ciel au coeur
+Sur les pierres les coquillages  
+Oublieux des baisers du vent ;  
+Une goutte douce, mouillages  
+Fantasques comme fleurs d'avant.  
 
-Rêveur... La lumière pâlie
-
-Ultime berce un violon, choeur
-
- \
-Né des perles qui dégringolent.
-
-Autrefois, un après-demain
-
-Inventera les notes, folles
-
-Romances aux joues de carmin.
-
- \
-Sur les pierres les coquillages
-
-Oublieux des baisers du vent ;
-
-Une goutte douce, mouillages
-
-Fantasques comme fleurs d'avant.
-
- \
-Florilège, ciel d'abondance
-
-Lancera le soleil plus tard.
-
-Elle est belle ma ville, élance
-
-Ses airs sur un passé bâtard.
+Florilège, ciel d'abondance  
+Lancera le soleil plus tard.  
+Elle est belle ma ville, élance  
+Ses airs sur un passé bâtard.  
 
 {{% callout style="primary" %}}
 Acrostiche : Sur un air, souffles.

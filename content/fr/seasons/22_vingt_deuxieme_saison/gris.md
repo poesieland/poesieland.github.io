@@ -17,21 +17,12 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Le ciel est **gris, livide**"
 +++
+Le ciel est gris, livide,  
+Malade au fond du lit,  
+Chaque heure est impavide,  
+Jour sans relief, pâli.  
 
-Le ciel est gris, livide,
-
-Malade au fond du lit,
-
-Chaque heure est impavide,
-
-Jour sans relief, pâli.
-
- \
-Le ciel est gris, sans borne,
-
-Un jour long, ruminant,
-
-Le ciel est gris, si morne,
-
-D'un hiver imminent.
-
+Le ciel est gris, sans borne,  
+Un jour long, ruminant,  
+Le ciel est gris, si morne,  
+D'un hiver imminent.  

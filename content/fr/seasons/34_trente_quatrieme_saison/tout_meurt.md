@@ -26,37 +26,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Un bouleau blanc
+Un bouleau blanc  
+Se flétrit, jaune,  
+Rameau ballant,  
+Comme la faune  
 
-Se flétrit, jaune,
+Se meurt sans mot,  
+Se meurt sans dire,  
+Comme un marmot  
+Ne sait maudire.  
 
-Rameau ballant,
+Les bouleaux verts  
+Ne sont qu'un rêve,  
+Pris à revers  
+Tout meurt sans trêve,  
 
-Comme la faune
-
- \
-Se meurt sans mot,
-
-Se meurt sans dire,
-
-Comme un marmot
-
-Ne sait maudire.
-
- \
-Les bouleaux verts
-
-Ne sont qu'un rêve,
-
-Pris à revers
-
-Tout meurt sans trêve,
-
- \
-Tout meurt gisant,
-
-Mort imposée,
-
-Agonisant
-
-Dans la rosée.
+Tout meurt gisant,  
+Mort imposée,  
+Agonisant  
+Dans la rosée.  

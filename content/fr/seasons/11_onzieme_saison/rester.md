@@ -16,26 +16,16 @@ acrostiche = "Tu sei bello"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Trop de choses auront changé...
-
-Un jour le cœur s'était rangé
-
-Souriant d'un printemps frivole
-
-Entre les parfums, qui s'envole
-
-Ivre d'une beauté, plus vrai
-
-Butinant, le soleil rirait
-
-Ereinté par tant de caresses.
-
-Les mots perdus, les heures pressent
-
-Lancées au vent, les cheveux gris...
-
-Ombre, le ciel, tu me souris.
+Trop de choses auront changé...  
+Un jour le cœur s'était rangé  
+Souriant d'un printemps frivole  
+Entre les parfums, qui s'envole  
+Ivre d'une beauté, plus vrai  
+Butinant, le soleil rirait  
+Ereinté par tant de caresses.  
+Les mots perdus, les heures pressent  
+Lancées au vent, les cheveux gris...  
+Ombre, le ciel, tu me souris.  
 
 {{% callout style="primary" %}}
 "Tu es beau" en italien.

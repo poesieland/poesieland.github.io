@@ -17,26 +17,18 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 info = 'Inspiré par la comédie musicale "Notre-Dame de Paris".'
 description = "D'après la comédie musicale \"Notre-Dame de Paris\""
 +++
+Déchaîné, mon cœur s'éprend du tien  
+Et je tombe à genoux vers l'orage :  
+Chasse-moi, le démon me retient  
+Hurlant, fou, que l'ultime saccage  
 
-Déchaîné, mon cœur s'éprend du tien
-
-Et je tombe à genoux vers l'orage :
-
-Chasse-moi, le démon me retient
-
-Hurlant, fou, que l'ultime saccage
-
- \
-Arrache un regard percé de pleurs...
-
-Inutile, un tourment qui me brûle,
-
-Né par toi, l'ombre de mes douleurs
-
-Et j'oublierai le jour et la nuit somnambule...
+Arrache un regard percé de pleurs...  
+Inutile, un tourment qui me brûle,  
+Né par toi, l'ombre de mes douleurs  
+Et j'oublierai le jour et la nuit somnambule...  
 
 {{% callout style="primary" %}}
-Acrostiche : Déchaîné.
-
 Inspiré par la comédie musicale "Notre-Dame de Paris".
+
+Acrostiche : Déchaîné.
 {{% /callout %}}

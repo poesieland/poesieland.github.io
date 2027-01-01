@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Un petit vieux qui tremble
+Un petit vieux qui tremble  
+Disent les médisants,  
+C'était hier il me semble,  
+Demain... Quatre-vingt ans.  
 
-Disent les médisants,
+Depuis longtemps sur terre  
+Tu n'es plus, tu n'es pas,  
+Un diamant solitaire,  
+Le plus doux des papas.  
 
-C'était hier il me semble,
-
-Demain... Quatre-vingt ans.
-
- \
-Depuis longtemps sur terre
-
-Tu n'es plus, tu n'es pas,
-
-Un diamant solitaire,
-
-Le plus doux des papas.
-
- \
-Et d'un clin d'oeil plus tendre
-
-Ton sourire me fait
-
-Patienter pour attendre
-
-Un jour au ciel, parfait.
+Et d'un clin d'oeil plus tendre  
+Ton sourire me fait  
+Patienter pour attendre  
+Un jour au ciel, parfait.  

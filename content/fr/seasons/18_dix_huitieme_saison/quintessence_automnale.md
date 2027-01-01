@@ -8,29 +8,17 @@ tags = ["saisons", "2023", "octosyllabe"]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Les pas se perdent doucement  
+Sur les sentiers tapis de feutre,  
+Le vent bruisse, bavard puis pleutre  
+Soupire, et reprend bercement.  
 
-Les pas se perdent doucement
+Sous les arbres las pas s'enfoncent,  
+Le sol d'uppercut explosif  
+Lance mousses, humus au pif  
+Quand les ors se défont et fondent.  
 
-Sur les sentiers tapis de feutre,
-
-Le vent bruisse, bavard puis pleutre
-
-Soupire, et reprend bercement.
-
- \
-Sous les arbres las pas s'enfoncent,
-
-Le sol d'uppercut explosif
-
-Lance mousses, humus au pif
-
-Quand les ors se défont et fondent.
-
- \
-Nectar à l'alambic cuivré
-
-D'un tourbillon qui m'invective
-
-L'ivresse de la perspective
-
-Abat le bref jour enfiévré.
+Nectar à l'alambic cuivré  
+D'un tourbillon qui m'invective  
+L'ivresse de la perspective  
+Abat le bref jour enfiévré.  

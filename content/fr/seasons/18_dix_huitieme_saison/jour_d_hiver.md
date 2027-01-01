@@ -9,38 +9,22 @@ info = ""
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le jour se lève,  
+Début d'hiver,  
+La nuit s'enlève  
+Du brun, du vert.  
 
-Le jour se lève,
+Rien ne camoufle  
+Renard furtif,  
+Ombre est maroufle,  
+L'air pique, vif !  
 
-Début d'hiver,
+D'un gris nuage  
+Le ciel est blanc,  
+Au paysage  
+Immense élan !  
 
-La nuit s'enlève
-
-Du brun, du vert.
-
- \
-Rien ne camoufle
-
-Renard furtif,
-
-Ombre est maroufle,
-
-L'air pique, vif !
-
- \
-D'un gris nuage
-
-Le ciel est blanc,
-
-Au paysage
-
-Immense élan !
-
- \
-Ligne brisée
-
-Du nid défait,
-
-Lame irisée,
-
-Hiver parfait.
+Ligne brisée  
+Du nid défait,  
+Lame irisée,  
+Hiver parfait.  

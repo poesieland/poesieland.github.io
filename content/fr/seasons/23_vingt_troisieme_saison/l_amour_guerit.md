@@ -12,34 +12,22 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "D'après \"Pour que tu m'aimes encore\" (Céline Dion)."
 +++
+*J'irai chercher ton coeur*  
+Au gré des aventures  
+Car l'amour est vainqueur  
+Des regrets qui se turent.  
 
-*J'irai chercher ton coeur*
+Le temps d'une chanson  
+*J'irai chercher ton âme*  
+Me dire à l'unisson :  
+L'amour guérit tout drame.  
 
-Au gré des aventures
-
-Car l'amour est vainqueur
-
-Des regrets qui se turent.
-
- \
-Le temps d'une chanson
-
-*J'irai chercher ton âme*
-
-Me dire à l'unisson :
-
-L'amour guérit tout drame.
-
- \
-Et de l'aube à minuit
-
-Je guérirai blessée
-
-La vie avant la nuit,
-
-Ta tristesse chassée !
+Et de l'aube à minuit  
+Je guérirai blessée  
+La vie avant la nuit,  
+Ta tristesse chassée !  
 
 {{% callout style="primary" %}}
-
 Parce qu'une [chanson de Céline Dion](https://www.google.com/search?q=pour+que+tu+m%27aimes+encore) ne quittait pas ma tête.
+.
 {{% /callout %}}

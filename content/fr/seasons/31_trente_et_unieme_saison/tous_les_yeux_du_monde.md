@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les yeux noisette
+Les yeux noisette  
+Sont les plus beaux,  
+L'éclat reflète  
+Tant de flambeaux !  
 
-Sont les plus beaux,
+Si doux m'apaisent  
+Les yeux tout bleus  
+Comme ils ne pèsent  
+Rien, fabuleux !  
 
-L'éclat reflète
+Toujours surprise  
+Voici yeux verts,  
+Le charme a prise,  
+Mondes divers.  
 
-Tant de flambeaux !
-
- \
-Si doux m'apaisent
-
-Les yeux tout bleus
-
-Comme ils ne pèsent
-
-Rien, fabuleux !
-
- \
-Toujours surprise
-
-Voici yeux verts,
-
-Le charme a prise,
-
-Mondes divers.
-
- \
-Originelle,
-
-Noire, sans fond :
-
-Sombre prunelle.
-
-Tous voir nous font !
+Originelle,  
+Noire, sans fond :  
+Sombre prunelle.  
+Tous voir nous font !  

@@ -9,32 +9,20 @@ acrostiche = "Le ciel serait"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le ciel serait triste sans elle  
+Et les nuits ne chanteraient plus  
+Ce songe doux quand au-dessus,  
+Intense, des toits, sa chandelle  
 
-Le ciel serait triste sans elle
+Eclaire un peu d'un jaune blanc :  
+La lune à son destin de femme  
+Sacre d'un éventail le drame  
+Et le théâtre tout tremblant  
 
-Et les nuits ne chanteraient plus
-
-Ce songe doux quand au-dessus,
-
-Intense, des toits, sa chandelle
-
- \
-Eclaire un peu d'un jaune blanc :
-
-La lune à son destin de femme
-
-Sacre d'un éventail le drame
-
-Et le théâtre tout tremblant
-
- \
-Rit de cette figure ronde.
-
-Alors un voile de douceur
-
-Illumine un violon, d'un chœur
-
-Triste lune orchestre le monde.
+Rit de cette figure ronde.  
+Alors un voile de douceur  
+Illumine un violon, d'un chœur  
+Triste lune orchestre le monde.  
 
 {{% callout style="primary" %}}
 Acrostiche : Le ciel serait.

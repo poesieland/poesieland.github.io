@@ -31,46 +31,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dans un mois le solstice,
+Dans un mois le solstice,  
+Sais-tu ce qu'on en dit ?  
+Le ciel bascule et glisse  
+Et puis tout reverdit...  
 
-Sais-tu ce qu'on en dit ?
+Le grand Saint se prépare,  
+Dans un mois c'est Noël,  
+La parade démarre,  
+Un bonheur irréel !  
 
-Le ciel bascule et glisse
+Un mois de réjouissance,  
+Rêver et puis manger,  
+Remettre l'innocence  
+Dans un monde à changer.  
 
-Et puis tout reverdit...
+Le soleil est oblique,  
+Dans un mois c'est l'hiver !  
+Et ma joie oui s'explique,  
+Décembre en rouge et vert !  
 
- \
-Le grand Saint se prépare,
-
-Dans un mois c'est Noël,
-
-La parade démarre,
-
-Un bonheur irréel !
-
- \
-Un mois de réjouissance,
-
-Rêver et puis manger,
-
-Remettre l'innocence
-
-Dans un monde à changer.
-
- \
-Le soleil est oblique,
-
-Dans un mois c'est l'hiver !
-
-Et ma joie oui s'explique,
-
-Décembre en rouge et vert !
-
- \
-Si le monde s'emballe
-
-On brûle un cierge, Avent !
-
-Vers la paix, en cavale,
-
-La lumière, devant !
+Si le monde s'emballe  
+On brûle un cierge, Avent !  
+Vers la paix, en cavale,  
+La lumière, devant !  

@@ -21,32 +21,21 @@ acrostiche: L'automne venu
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'automne est venu comme un songe
+L'automne est venu comme un songe  
+Asseoir au matin frissonnant  
+Une brume qui se prolonge,  
+Trouble, d'un esprit dissonant.  
 
-Asseoir au matin frissonnant
+Ombre, chimère, la pâture  
+Mue et colchique, champignon  
+Naissent, baisers de la nature  
+Encor généreuse, un mignon  
 
-Une brume qui se prolonge,
-
-Trouble, d'un esprit dissonant.
-
- \
-Ombre, chimère, la pâture
-
-Mue et colchique, champignon
-
-Naissent, baisers de la nature
-
-Encor généreuse, un mignon
-
- \
-Vent d'est chasse murmurants mânes
-
-Et l'automne accorde son teint
-
-Neuf aux vestiges qui se fanent,
-
-Un pâle doigt traçant destin.
+Vent d'est chasse murmurants mânes  
+Et l'automne accorde son teint  
+Neuf aux vestiges qui se fanent,  
+Un pâle doigt traçant destin.  
 
 {{% callout style="primary" %}}
-Acrostiche : l'automne venu.
+Acrostiche : L'automne venu.
 {{% /callout %}}

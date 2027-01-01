@@ -8,38 +8,22 @@ tags = ["nature", "2025", "trisyllabe"]
 verseLength = 3
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Pour l'instant  
+Encor glabre  
+Se prétend  
+Candélabre  
 
-Pour l'instant
+Roi puissant  
+Le grand chêne,  
+Lors bruissant  
+Se déchaîne  
 
-Encor glabre
+Demain vif  
+Vent d'orage.  
+Et pensif  
+Sous la rage  
 
-Se prétend
-
-Candélabre
-
- \
-Roi puissant
-
-Le grand chêne,
-
-Lors bruissant
-
-Se déchaîne
-
- \
-Demain vif
-
-Vent d'orage.
-
-Et pensif
-
-Sous la rage
-
- \
-Il frémit.
-
-Autre échelle
-
-Printemps mit
-
-D'un prêche, aile !
+Il frémit.  
+Autre échelle  
+Printemps mit  
+D'un prêche, aile !  

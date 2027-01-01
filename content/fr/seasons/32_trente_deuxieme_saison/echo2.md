@@ -21,14 +21,11 @@ acrostiche: Ech
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Echo, réminiscence
-
-Comme un lent tourbillon,
-
-Heureuse une naissance
-
-Ouvre son fol sillon.
+Echo, réminiscence  
+Comme un lent tourbillon,  
+Heureuse une naissance  
+Ouvre son fol sillon.  
 
 {{% callout style="primary" %}}
-Acrostiche : Echo
+Acrostiche : Ech.
 {{% /callout %}}

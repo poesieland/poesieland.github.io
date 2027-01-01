@@ -8,29 +8,17 @@ tags = ["saisons", "2024", "dissyllabe"]
 verseLength = 2
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Accord  
+Au monde :  
+Tant d'or,  
+Faconde !  
 
-Accord
+Chassant  
+Grisaille  
+Puissant  
+M'assaille  
 
-Au monde :
-
-Tant d'or,
-
-Faconde !
-
- \
-Chassant
-
-Grisaille
-
-Puissant
-
-M'assaille
-
- \
-Venu
-
-L'automne,
-
-Ténu,
-
-Frissonne.
+Venu  
+L'automne,  
+Ténu,  
+Frissonne.  

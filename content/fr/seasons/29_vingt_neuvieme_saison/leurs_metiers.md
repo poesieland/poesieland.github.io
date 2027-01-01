@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Ma tante était bouchère,
+Ma tante était bouchère,  
+Voici joli panier !  
+Mon oncle cuisinier,  
+Tous les jours bonne chère !  
 
-Voici joli panier !
+Mon grand-père était fort,  
+Chef d'un monde agricole,  
+C'est la meilleure école,  
+Avec grand-mère, effort !  
 
-Mon oncle cuisinier,
-
-Tous les jours bonne chère !
-
- \
-Mon grand-père était fort,
-
-Chef d'un monde agricole,
-
-C'est la meilleure école,
-
-Avec grand-mère, effort !
-
- \
-Mon père journaliste,
-
-Ma mère professeur,
-
-Souvenir fier, penseur
-
-De leurs métiers persiste !
+Mon père journaliste,  
+Ma mère professeur,  
+Souvenir fier, penseur  
+De leurs métiers persiste !  

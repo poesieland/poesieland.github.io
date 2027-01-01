@@ -24,19 +24,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dimanche a dit : soleil d'abord !
+Dimanche a dit : soleil d'abord !  
+Te sens-tu l'âme marinière ?  
+Embarque vite le hors-bord  
+Vers la Moselle printanière !  
 
-Te sens-tu l'âme marinière ?
-
-Embarque vite le hors-bord
-
-Vers la Moselle printanière !
-
- \
-Glisser jusqu'au bout d'un ronron,
-
-S'arrêter, respirer la vase,
-
-Verrons-nous l'espiègle héron ?
-
-Au loin, méandre qui s'évase.
+Glisser jusqu'au bout d'un ronron,  
+S'arrêter, respirer la vase,  
+Verrons-nous l'espiègle héron ?  
+Au loin, méandre qui s'évase.  

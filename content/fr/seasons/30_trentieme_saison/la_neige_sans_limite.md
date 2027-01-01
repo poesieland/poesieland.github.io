@@ -20,32 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Et s'il neigeait sur nos amours,
+Et s'il neigeait sur nos amours,  
+Quelques flocons d'abord placides  
+Puis des torrents plus intrépides,  
+Etouffants pour nous rendre sourds ?  
 
-Quelques flocons d'abord placides
+Et s'il neigeait, blanc, sans limite,  
+Est-ce l'enfer ou paradis,  
+Un absolu de neige, dis  
+Qui tombe de plus en plus vite ?  
 
-Puis des torrents plus intrépides,
-
-Etouffants pour nous rendre sourds ?
-
- \
-Et s'il neigeait, blanc, sans limite,
-
-Est-ce l'enfer ou paradis,
-
-Un absolu de neige, dis
-
-Qui tombe de plus en plus vite ?
-
- \
-Il s'enlise, le tombereau ;
-
-On n'entend plus, je te rappelle !
-
-Un peu plus vite avec la pelle !
-
-Et s'il neigeait juste un peu trop ?
-
-{{% callout style="primary" %}}
-Reprise du premier vers d'un [poème de la quinzième saison](../15_quinzieme_saison/et_s_il_neigeait_sur).
-{{% /callout %}}
+Il s'enlise, le tombereau ;  
+On n'entend plus, je te rappelle !  
+Un peu plus vite avec la pelle !  
+Et s'il neigeait juste un peu trop ?  

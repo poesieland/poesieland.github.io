@@ -24,37 +24,22 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "En mai, variable: Pentecôte"
 ---
-Coupe et je repousse,
+Coupe et je repousse,  
+Brûle et je verdis,  
+C'est ma chanson douce  
+Aux refrains prédits.  
 
-Brûle et je verdis,
+Voici Pentecôte,  
+L'esprit saint jaillit,  
+Descendant la côte  
+Vers l'humain failli.  
 
-C'est ma chanson douce
+Coupe et le temps passe,  
+Brûle et redeviens,  
+Le faible trépasse,  
+Toujours je reviens.  
 
-Aux refrains prédits.
-
- \
-Voici Pentecôte,
-
-L'esprit saint jaillit,
-
-Descendant la côte
-
-Vers l'humain failli.
-
- \
-Coupe et le temps passe,
-
-Brûle et redeviens,
-
-Le faible trépasse,
-
-Toujours je reviens.
-
- \
-Coupe, je suis forte,
-
-Brûle, j'ai lutté,
-
-Mieux que toi j'emporte
-
-Mon air chuchoté.
+Coupe, je suis forte,  
+Brûle, j'ai lutté,  
+Mieux que toi j'emporte  
+Mon air chuchoté.  

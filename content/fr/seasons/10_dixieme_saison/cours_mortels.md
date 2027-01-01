@@ -10,59 +10,35 @@ acrostiche = "Quando il giorno sarà nostro"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Quand le soleil se lèvera  
+Un songe vrai prendra le large  
+Accostant l'ange qui dira  
+Nouveau rivage, votre barge  
 
-Quand le soleil se lèvera
+Donnera l'amour au pécheur  
+Oublié pourtant sur la route.  
+Immenses ciel et mer en chœur  
+Libèreront l'âme qui doute.  
 
-Un songe vrai prendra le large
+Gris dans vos yeux le temps est mort  
+Incertain fleuve sans rivage,  
+Ô vous ne chercherez l'accord  
+Ressuscité sur le visage,  
 
-Accostant l'ange qui dira
+Ni ne prierez, même la foi  
+Obsolète... mais vos souffrances !...  
+Sans vivre, et mourir sans émoi  
+Alors s'éteignent les romances  
 
-Nouveau rivage, votre barge
+Rimes sans fin de cœurs mortels  
+Accrochés aux incertitudes.  
+Non, car vos silences sont tels,  
+Odieuses sont vos solitudes...  
 
- \
-Donnera l'amour au pécheur
-
-Oublié pourtant sur la route.
-
-Immenses ciel et mer en chœur
-
-Libèreront l'âme qui doute.
-
- \
-Gris dans vos yeux le temps est mort
-
-Incertain fleuve sans rivage,
-
-Ô vous ne chercherez l'accord
-
-Ressuscité sur le visage,
-
- \
-Ni ne prierez, même la foi
-
-Obsolète... mais vos souffrances !...
-
-Sans vivre, et mourir sans émoi
-
-Alors s'éteignent les romances
-
- \
-Rimes sans fin de cœurs mortels
-
-Accrochés aux incertitudes.
-
-Non, car vos silences sont tels,
-
-Odieuses sont vos solitudes...
-
- \
-Serrez dans vos mains les secrets
-
-Tournés vers celui qui sur terre
-
-Ressent les signes plus discrets
-
-Offerts d'invisible prière.
+Serrez dans vos mains les secrets  
+Tournés vers celui qui sur terre  
+Ressent les signes plus discrets  
+Offerts d'invisible prière.  
 
 {{% callout style="primary" %}}
 "Quand le jour sera nôtre" en italien.

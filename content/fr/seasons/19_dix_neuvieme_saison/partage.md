@@ -8,38 +8,22 @@ tags = [ "2024", "pentasyllabe", "philosophie", "refrain" ]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Donne-moi ta main  
+Comme dans l'enfance  
+On prenait défense  
+De ton lendemain.  
 
-Donne-moi ta main
+Donne-moi tes doutes  
+A chaque moment  
+Vers le firmament  
+Pour tracer nos routes.  
 
-Comme dans l'enfance
+Donne-moi couleurs  
+Pour peindre un grand rêve,  
+La vie est trop brève  
+Pour colère et pleurs.  
 
-On prenait défense
-
-De ton lendemain.
-
- \
-Donne-moi tes doutes
-
-A chaque moment
-
-Vers le firmament
-
-Pour tracer nos routes.
-
- \
-Donne-moi couleurs
-
-Pour peindre un grand rêve,
-
-La vie est trop brève
-
-Pour colère et pleurs.
-
- \
-Donne-moi confiance
-
-En ce que tu crois,
-
-A chacun sa croix
-
-Vers la signifiance.
+Donne-moi confiance  
+En ce que tu crois,  
+A chacun sa croix  
+Vers la signifiance.  

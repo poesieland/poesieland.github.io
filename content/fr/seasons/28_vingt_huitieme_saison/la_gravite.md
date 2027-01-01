@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Trop de choses auront changé,
+Trop de choses auront changé,  
+Même les crèmes anti-rides  
+Ne pourront combler certains vides,  
+Notre pain blanc fut tout mangé.  
 
-Même les crèmes anti-rides
+La gravité fait tout descendre  
+Comme s'écaille et décrépit,  
+Aussi délave sans répit ;  
+Légère seule sera cendre.  
 
-Ne pourront combler certains vides,
+Si tu repasses dans ce lieu,  
+Un souvenir que tu ravales,  
+Tout a changé tels les ovales  
+Des visages, commun adieu.  
 
-Notre pain blanc fut tout mangé.
-
- \
-La gravité fait tout descendre
-
-Comme s'écaille et décrépit,
-
-Aussi délave sans répit ;
-
-Légère seule sera cendre.
-
- \
-Si tu repasses dans ce lieu,
-
-Un souvenir que tu ravales,
-
-Tout a changé tels les ovales
-
-Des visages, commun adieu.
-
- \
-La gravité qui te culbute
-
-Dans ton dos t'a rapetissé
-
-Mais la besace du passé
-
-Sauve le présent dans sa chute.
+La gravité qui te culbute  
+Dans ton dos t'a rapetissé  
+Mais la besace du passé  
+Sauve le présent dans sa chute.  

@@ -21,30 +21,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-En déluge l'eau rage
+En déluge l'eau rage  
+A perdre la raison,  
+C'est au coeur de l'orage  
+Un nouvel horizon.  
 
-A perdre la raison,
+La main géante gifle  
+Et déverse un tonneau  
+Puis le ciel zébré siffle,  
+Partout gronde et tonne, oh !  
 
-C'est au coeur de l'orage
-
-Un nouvel horizon.
-
- \
-La main géante gifle
-
-Et déverse un tonneau
-
-Puis le ciel zébré siffle,
-
-Partout gronde et tonne, oh !
-
- \
-Un autre ton s'impose,
-
-Silence ! Assez douché !
-
-Et comme une ode rose
-
-Soleil vient se coucher.
+Un autre ton s'impose,  
+Silence ! Assez douché !  
+Et comme une ode rose  
+Soleil vient se coucher.  
 
 {{< figure src="/images/orage_du_soir_29_0.jpg" title="2025" caption="Après l'orage ce 13 septembre" >}}

@@ -10,37 +10,23 @@ acrostiche = "Sauvée à nouveau"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Si ma foi se résume  
+Aux prières par coeur  
+Un refrain dit vainqueur  
+Vois soleil dans la brume !  
 
-Si ma foi se résume
+Et mon cierge s'allume  
+Et je me mêle au choeur  
+A nouveau, c'est sans heurt  
+Nuée à l'ange, plume  
 
-Aux prières par coeur
+Originelle, un chant  
+Uni d'accord touchant  
+Vaporeux en l'église !  
 
-Un refrain dit vainqueur
-
-Vois soleil dans la brume !
-
- \
-Et mon cierge s'allume
-
-Et je me mêle au choeur
-
-A nouveau, c'est sans heurt
-
-Nuée à l'ange, plume
-
- \
-Originelle, un chant
-
-Uni d'accord touchant
-
-Vaporeux en l'église !
-
- \
-Et mon salut doux, lent,
-
-Aspiré, s'avalise :
-
-Une chorale, élan !
+Et mon salut doux, lent,  
+Aspiré, s'avalise :  
+Une chorale, élan !  
 
 {{% callout style="primary" %}}
 Acrostiche : Sauvée à nouveau.

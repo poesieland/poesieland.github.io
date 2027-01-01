@@ -21,19 +21,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il se pourrait qu'il pleuve,
+Il se pourrait qu'il pleuve,  
+Le ciel est boutonneux,  
+Attendre est une épreuve  
+Aux vents qui font des noeuds.  
 
-Le ciel est boutonneux,
-
-Attendre est une épreuve
-
-Aux vents qui font des noeuds.
-
- \
-Les verts profonds palpitent
-
-Et les gris délicieux
-
-Chantent, se précipitent
-
-Lourdes gouttes des cieux.
+Les verts profonds palpitent  
+Et les gris délicieux  
+Chantent, se précipitent  
+Lourdes gouttes des cieux.  

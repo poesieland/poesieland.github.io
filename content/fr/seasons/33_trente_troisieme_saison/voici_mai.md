@@ -34,55 +34,32 @@ wordcloud: |-
 symbolicDays:
     - "1er mai : Fête du Travail"
 ---
-Si le soir embaumait
+Si le soir embaumait  
+D'un parfum qui m'enivre,  
+Amour, dis-moi qu'en mai  
+Notre amour serait ivre ?  
 
-D'un parfum qui m'enivre,
+Si le soir était gai  
+De lumière versée,  
+Amour, le clair muguet  
+De candeur embrassée  
 
-Amour, dis-moi qu'en mai
+Embaume et floréal  
+Dans sa gaîté s'impose :  
+Voici tendre, féal,  
+Ce mois qui prend la pose.  
 
-Notre amour serait ivre ?
+Voici mai, renouveaux,  
+Voici mai qui commence,  
+Quand par monts et par vaux  
+Le printemps danse, immense.  
 
- \
-Si le soir était gai
+Si le soir capturait  
+Le rêve en sa prunelle,  
+Mon amour, tout rirait  
+D'une joie éternelle !  
 
-De lumière versée,
-
-Amour, le clair muguet
-
-De candeur embrassée
-
- \
-Embaume et floréal
-
-Dans sa gaîté s'impose :
-
-Voici tendre, féal,
-
-Ce mois qui prend la pose.
-
- \
-Voici mai, renouveaux,
-
-Voici mai qui commence,
-
-Quand par monts et par vaux
-
-Le printemps danse, immense.
-
- \
-Si le soir capturait
-
-Le rêve en sa prunelle,
-
-Mon amour, tout rirait
-
-D'une joie éternelle !
-
- \
-Voici mai, c'est mon mois,
-
-Voici mai, le plus tendre,
-
-Amour, à nos émois,
-
-Voici mai, sans attendre !
+Voici mai, c'est mon mois,  
+Voici mai, le plus tendre,  
+Amour, à nos émois,  
+Voici mai, sans attendre !  

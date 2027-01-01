@@ -31,46 +31,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Maman, c'est quoi ces messes basses
+Maman, c'est quoi ces messes basses  
+Discrètes comme des souris ?  
+Et ces soupirs lorsque tu passes,  
+Tu te relèves, tu souris !  
 
-Discrètes comme des souris ?
+Et puis soudain je me rappelle :  
+Venez, venez Saint Nicolas !  
+Rendez-vous tous à la chapelle,  
+Oranges, biscuits, chocolats !  
 
-Et ces soupirs lorsque tu passes,
+Venez, plus sage notre ronde  
+Fera descendre bons esprits,  
+Nous rêvons de paix dans le monde  
+Et le moment nous a compris !  
 
-Tu te relèves, tu souris !
+Venez, c'est l'espoir en décembre,  
+Venez pour partager l'amour,  
+Si le soleil court et puis s'ambre  
+Sortons le fifre et le tambour !  
 
- \
-Et puis soudain je me rappelle :
-
-Venez, venez Saint Nicolas !
-
-Rendez-vous tous à la chapelle,
-
-Oranges, biscuits, chocolats !
-
- \
-Venez, plus sage notre ronde
-
-Fera descendre bons esprits,
-
-Nous rêvons de paix dans le monde
-
-Et le moment nous a compris !
-
- \
-Venez, c'est l'espoir en décembre,
-
-Venez pour partager l'amour,
-
-Si le soleil court et puis s'ambre
-
-Sortons le fifre et le tambour !
-
- \
-Venez, venez, tous en cortège
-
-Et célébrons de carillons
-
-L'hiver tout pâle avant la neige,
-
-Chantons en joyeux bataillons !
+Venez, venez, tous en cortège  
+Et célébrons de carillons  
+L'hiver tout pâle avant la neige,  
+Chantons en joyeux bataillons !  

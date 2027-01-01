@@ -20,38 +20,22 @@ Laisse janvier gémir [...] Février, désarroi"""
 info = ""
 wordcloud = "Laisse janvier gémir Laisse janvier passer Février désarroi"
 +++
+Laisse janvier gémir  
+De ses perles givrées  
+Au soleil pour frémir,  
+Hiver ! En ses livrées.  
 
-Laisse janvier gémir
+Laisse janvier passer,  
+Le givre à sa babine,  
+Tout roide et tracassé  
+Il peine et se dandine.  
 
-De ses perles givrées
+De l'hiver est-il roi ?  
+Juste le prince morne ?  
+Février, désarroi  
+Soufflera dans sa corne  
 
-Au soleil pour frémir,
-
-Hiver ! En ses livrées.
-
- \
-Laisse janvier passer,
-
-Le givre à sa babine,
-
-Tout roide et tracassé
-
-Il peine et se dandine.
-
- \
-De l'hiver est-il roi ?
-
-Juste le prince morne ?
-
-Février, désarroi
-
-Soufflera dans sa corne
-
- \
-Annoncer dissonant :
-
-Tout manque ! C'est pâlie
-
-Disette en frissonnant,
-
-Implacable ordalie.
+Annoncer dissonant :  
+Tout manque ! C'est pâlie  
+Disette en frissonnant,  
+Implacable ordalie.  

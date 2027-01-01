@@ -23,55 +23,32 @@ symbolicDays:
     - "6 janvier : Épiphanie"
     - "24 et 25 décembre : (Réveillon de) Noël"
 ---
-En ce temps de crise
+En ce temps de crise  
+Résonne bourdon  
+Comme une âme grise  
+Cherche le pardon.  
 
-Résonne bourdon
+Il tomba sans fête,  
+Noir, l'ange déchu :  
+Revoici prophète,  
+Le terme est échu !  
 
-Comme une âme grise
+Souviens-toi, Marie,  
+L'enfant annoncé :  
+Lumière il charrie,  
+Né, sans renoncer !  
 
-Cherche le pardon.
+Par une nuit fraîche  
+Un enfant naquit,  
+Une simple crèche,  
+On ne sait à qui.  
 
- \
-Il tomba sans fête,
+Viendront les hommages,  
+Béni, ce retour,  
+Après les rois mages  
+Chacun tour à tour.  
 
-Noir, l'ange déchu :
-
-Revoici prophète,
-
-Le terme est échu !
-
- \
-Souviens-toi, Marie,
-
-L'enfant annoncé :
-
-Lumière il charrie,
-
-Né, sans renoncer !
-
- \
-Par une nuit fraîche
-
-Un enfant naquit,
-
-Une simple crèche,
-
-On ne sait à qui.
-
- \
-Viendront les hommages,
-
-Béni, ce retour,
-
-Après les rois mages
-
-Chacun tour à tour.
-
- \
-Vivre le symbole
-
-En ce temps si noir,
-
-Porter la parole
-
-En ce temps d'espoir.
+Vivre le symbole  
+En ce temps si noir,  
+Porter la parole  
+En ce temps d'espoir.  

@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Est-ce qu'ils sont les mêmes,
+Est-ce qu'ils sont les mêmes,  
+Les couleurs, les parfums  
+Quand les jours se ressèment,  
+Rêves d'enfant... défunts.  
 
-Les couleurs, les parfums
+Si les coeurs trop rapides  
+Battent jusqu'au printemps  
+Une ombre voile rides,  
+Sillage à nos instants.  
 
-Quand les jours se ressèment,
-
-Rêves d'enfant... défunts.
-
- \
-Si les coeurs trop rapides
-
-Battent jusqu'au printemps
-
-Une ombre voile rides,
-
-Sillage à nos instants.
-
- \
-Ei si le rêve insiste
-
-Pour poser son lavis,
-
-C'est grâce au temps : j'existe,
-
-Et grâce au temps : je vis.
+Ei si le rêve insiste  
+Pour poser son lavis,  
+C'est grâce au temps : j'existe,  
+Et grâce au temps : je vis.  

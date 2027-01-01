@@ -20,19 +20,16 @@ acrostiche: Obliques
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Obliques les rayons
+Obliques les rayons  
+Brillants se désagrègent,  
+Lames dans leurs arpèges  
+Irradient en haillons.  
 
-Brillants se désagrègent,
+Quêteur, un chant du cygne  
+Unit puis brise soir,  
+Encens sans ostensoir,  
+Soleil blessé se signe.  
 
-Lames dans leurs arpèges
-
-Irradient en haillons.
-
- \
-Quêteur, un chant du cygne
-
-Unit puis brise soir,
-
-Encens sans ostensoir,
-
-Soleil blessé se signe.
+{{% callout style="primary" %}}
+Acrostiche : Obliques.
+{{% /callout %}}

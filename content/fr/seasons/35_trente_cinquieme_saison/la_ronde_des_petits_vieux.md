@@ -24,37 +24,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les petits vieux se donnent
+Les petits vieux se donnent  
+La main,  
+Les petits vieux pardonnent  
+Demain,  
 
-La main,
+Tant qu'ils sont de ce monde,  
+Joyeux,  
+Se formera la ronde  
+Des vieux.  
 
-Les petits vieux pardonnent
+Un petit vieux me frôle,  
+Passant,  
+Léger, à tout de rôle,  
+Dansant ;  
 
-Demain,
-
- \
-Tant qu'ils sont de ce monde,
-
-Joyeux,
-
-Se formera la ronde
-
-Des vieux.
-
- \
-Un petit vieux me frôle,
-
-Passant,
-
-Léger, à tout de rôle,
-
-Dansant ;
-
- \
-Et d'un pas chorégraphe,
-
-Défait,
-
-Ils signent d'un paraphe
-
-Parfait.
+Et d'un pas chorégraphe,  
+Défait,  
+Ils signent d'un paraphe  
+Parfait.  

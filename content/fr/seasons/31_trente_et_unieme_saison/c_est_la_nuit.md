@@ -21,19 +21,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-C'est la nuit venue en son éclat
+C'est la nuit venue en son éclat  
+Faiblissant, qui forçait à la pause  
+L'oiseau gai, le silence s'impose,  
+Plus de cri ni de coup de bec, là,  
 
-Faiblissant, qui forçait à la pause
-
-L'oiseau gai, le silence s'impose,
-
-Plus de cri ni de coup de bec, là,
-
- \
-C'est la nuit, l'arbre mature bruisse,
-
-Dans mon coeur les oiseaux font leur nid,
-
-D'un soupir, présage d'infini,
-
-C'est la nuit, qu'atteindre je ne puisse !
+C'est la nuit, l'arbre mature bruisse,  
+Dans mon coeur les oiseaux font leur nid,  
+D'un soupir, présage d'infini,  
+C'est la nuit, qu'atteindre je ne puisse !  

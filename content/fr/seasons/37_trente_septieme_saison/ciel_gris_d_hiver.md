@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel est gris si pâle,
+Le ciel est gris si pâle,  
+A moitié lumineux,  
+Le bleu s'est fait la malle,  
+Même pas moutonneux.  
 
-A moitié lumineux,
+Bientôt les soirs s'allongent,  
+L'hiver passe les plats,  
+Les heures lentes plongent,  
+Anonymes aplats.  
 
-Le bleu s'est fait la malle,
-
-Même pas moutonneux.
-
- \
-Bientôt les soirs s'allongent,
-
-L'hiver passe les plats,
-
-Les heures lentes plongent,
-
-Anonymes aplats.
-
- \
-Le ciel est triste, en ruines,
-
-Même pas un soupir,
-
-L'hiver a dit ses bruines
-
-Murmurant son expir.
+Le ciel est triste, en ruines,  
+Même pas un soupir,  
+L'hiver a dit ses bruines  
+Murmurant son expir.  

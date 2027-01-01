@@ -17,29 +17,17 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Le ciel est **gris plombé**"
 +++
+Le ciel est gris plombé,  
+La clarté s'amenuise,  
+Tout est plat, rien bombé,  
+Cherche noise qui nuise.  
 
-Le ciel est gris plombé,
+Le ciel est gris touchant   
+D'une légère brume   
+Un air glacé d'un chant   
+Laissant tomber sa plume.  
 
-La clarté s'amenuise,
-
-Tout est plat, rien bombé,
-
-Cherche noise qui nuise.
-
- \
-Le ciel est gris touchant 
-
-D'une légère brume 
-
-Un air glacé d'un chant 
-
-Laissant tomber sa plume.
-
- \
-Le ciel est gris, sans pleur,
-
-Livide, sans spectacle,
-
-Le ciel est gris, voleur,
-
-L'hiver pour réceptacle.
+Le ciel est gris, sans pleur,  
+Livide, sans spectacle,  
+Le ciel est gris, voleur,  
+L'hiver pour réceptacle.  

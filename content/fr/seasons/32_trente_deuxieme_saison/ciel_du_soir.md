@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Roses, bleus
+Roses, bleus  
+Donnent parme,  
+Fabuleux  
+Ciel se charme.  
 
-Donnent parme,
+Ondoyant  
+Quelque signe  
+Tutoyant  
+Fine ligne.  
 
-Fabuleux
-
-Ciel se charme.
-
- \
-Ondoyant
-
-Quelque signe
-
-Tutoyant
-
-Fine ligne.
-
- \
-Comme un nid
-
-Le ciel pose
-
-L'infini
-
-Bleu puis rose.
+Comme un nid  
+Le ciel pose  
+L'infini  
+Bleu puis rose.  

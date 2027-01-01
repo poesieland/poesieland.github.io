@@ -26,19 +26,12 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: Voici le plus beau mois, voici mai dans sa bulle
 wordcloud: Voici plus beau mois voici mai bulle
 ---
-Le mois le plus joli berce de ses ramures
+Le mois le plus joli berce de ses ramures  
+Les jeux des enfants gais, les cris des oisillons.  
+Les ombres font des traits ou bien des croisillons,  
+Délicates bientôt les fraises seront mûres.  
 
-Les jeux des enfants gais, les cris des oisillons.
-
-Les ombres font des traits ou bien des croisillons,
-
-Délicates bientôt les fraises seront mûres.
-
- \
-Le souffle doux s'évade à la brise, douceur,
-
-Voici le plus beau mois, voici mai dans sa bulle,
-
-Une campagne belle au loin tintinnabule
-
-Comme un rêve charmant voici le mois noceur.
+Le souffle doux s'évade à la brise, douceur,  
+Voici le plus beau mois, voici mai dans sa bulle,  
+Une campagne belle au loin tintinnabule  
+Comme un rêve charmant voici le mois noceur.  

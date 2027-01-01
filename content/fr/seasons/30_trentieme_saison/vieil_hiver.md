@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'hiver s'endeuille
+L'hiver s'endeuille  
+Givré, bruineux  
+Bien qu'on le veuille  
+Plus lumineux.  
 
-Givré, bruineux
+L'hiver s'embruine  
+Au soir tombant,  
+Frimas et ruine,  
+Frissons au ban.  
 
-Bien qu'on le veuille
+L'hiver chantonne  
+Mais il est sourd  
+Et s'il pardonne  
+C'est sans amour.  
 
-Plus lumineux.
-
- \
-L'hiver s'embruine
-
-Au soir tombant,
-
-Frimas et ruine,
-
-Frissons au ban.
-
- \
-L'hiver chantonne
-
-Mais il est sourd
-
-Et s'il pardonne
-
-C'est sans amour.
-
- \
-Comme un vieil homme
-
-Bien trop noueux
-
-L'hiver assomme
-
-L'enfant, nous, eux.
+Comme un vieil homme  
+Bien trop noueux  
+L'hiver assomme  
+L'enfant, nous, eux.  

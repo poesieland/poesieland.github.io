@@ -9,14 +9,10 @@ acrostiche = "L'air"
 verseLength = 11
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Le violon sifflote en ses bras, dénudé,
-
-Accompagne l'air d'un piano, céleste,
-
-Ivres d'aventure, bagues et jeux de dé :
-
-Rond comme l'opale un chatoiement d'un geste...
+Le violon sifflote en ses bras, dénudé,  
+Accompagne l'air d'un piano, céleste,  
+Ivres d'aventure, bagues et jeux de dé :  
+Rond comme l'opale un chatoiement d'un geste...  
 
 {{% callout style="primary" %}}
 Acrostiche : L'air.

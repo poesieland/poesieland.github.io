@@ -8,29 +8,17 @@ tags = ["saisons", "philosophie", "2004", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+L'été part, ô mission  
+Du temps qui nous est, raille  
+Un jour par omission,  
+La saison dans sa faille.  
 
-L'été part, ô mission
+ L'humain calendrier  
+ Ne décrit les nuances :  
+ Semaines sans prier  
+ Aligneront leurs stances.  
 
-Du temps qui nous est, raille
-
-Un jour par omission,
-
-La saison dans sa faille.
-
- \
- L'humain calendrier
-
- Ne décrit les nuances :
-
- Semaines sans prier
-
- Aligneront leurs stances.
-
- \
-Un jour s'est oublié
-
-Dans un matin de nacre :
-
-L'automne a rallié
-
-Trop tôt l'été d'un sacre.
+Un jour s'est oublié  
+Dans un matin de nacre :  
+L'automne a rallié  
+Trop tôt l'été d'un sacre.  

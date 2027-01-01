@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel bleu tranche
+Le ciel bleu tranche  
+Toit de maison,  
+Voici si franche  
+Belle saison.  
 
-Toit de maison,
+Le ciel cisaille  
+Soleil têtu,  
+Plus de grisaille,  
+Lors, étais-tu   
 
-Voici si franche
+Fol réceptacle  
+Un peu blasé ?  
+Voici, miracle  
+Aplat phasé :  
 
-Belle saison.
-
- \
-Le ciel cisaille
-
-Soleil têtu,
-
-Plus de grisaille,
-
-Lors, étais-tu 
-
- \
-Fol réceptacle
-
-Un peu blasé ?
-
-Voici, miracle
-
-Aplat phasé :
-
- \
-L'infini cogne
-
-Le ciel d'été,
-
-Gai, sans vergogne,
-
-Azur jeté.
+L'infini cogne  
+Le ciel d'été,  
+Gai, sans vergogne,  
+Azur jeté.  

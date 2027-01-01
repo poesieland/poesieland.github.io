@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Planter des clous sur un cercueil,
+Planter des clous sur un cercueil,  
+Une ligne fine et bornée,  
+On te fera si bon accueil,  
+La veste d'une rose ornée !  
 
-Une ligne fine et bornée,
+J'entends, précis, le vieux marteau :  
+Change de sens et retapote !  
+Pour oublier il est trop tôt,  
+Ton souvenir en moi chipote.  
 
-On te fera si bon accueil,
-
-La veste d'une rose ornée !
-
- \
-J'entends, précis, le vieux marteau :
-
-Change de sens et retapote !
-
-Pour oublier il est trop tôt,
-
-Ton souvenir en moi chipote.
-
- \
-Le bois verni lourd et replet,
-
-Planté de clous sans une écharde
-
-Me renvoie un vilain reflet :
-
-Le mien ! Me revoir il lui tarde ?
+Le bois verni lourd et replet,  
+Planté de clous sans une écharde  
+Me renvoie un vilain reflet :  
+Le mien ! Me revoir il lui tarde ?  

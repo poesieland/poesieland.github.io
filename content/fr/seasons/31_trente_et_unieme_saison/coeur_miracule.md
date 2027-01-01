@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Ecoute un coeur qui bat tout bas,
+Ecoute un coeur qui bat tout bas,  
+Tout doucement qui se redresse,  
+Ecoute un coeur qui bat sans cesse,  
+Il n'a pas dit derniers combats ;  
 
-Tout doucement qui se redresse,
+Ecoute un coeur soudain qui rate  
+Puis qui repart avec entrain,  
+Ecoute un coeur qui bat sans frein  
+Avec la force d'un pirate.  
 
-Ecoute un coeur qui bat sans cesse,
-
-Il n'a pas dit derniers combats ;
-
- \
-Ecoute un coeur soudain qui rate
-
-Puis qui repart avec entrain,
-
-Ecoute un coeur qui bat sans frein
-
-Avec la force d'un pirate.
-
- \
-Ecoute un coeur réconciliant,
-
-Galopent les projets en tête,
-
-Ecoute un coeur qui ne s'arrête,
-
-Ecoute un coeur si résilient !
+Ecoute un coeur réconciliant,  
+Galopent les projets en tête,  
+Ecoute un coeur qui ne s'arrête,  
+Ecoute un coeur si résilient !  

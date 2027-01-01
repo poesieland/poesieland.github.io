@@ -9,34 +9,20 @@ poemType = "sonnet"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Blessure indélébile  
+Les erreurs du passé  
+Sont là pour te presser  
+D'agir, rêve fragile.  
 
-Blessure indélébile
+La faiblesse débile  
+N'a pas vu le fossé,  
+Trop tard pour ressasser  
+D'un regret inutile.  
 
-Les erreurs du passé
+Un avenir cerné  
+De beaux discours, berné  
+Quand le danger redoute.  
 
-Sont là pour te presser
-
-D'agir, rêve fragile.
-
- \
-La faiblesse débile
-
-N'a pas vu le fossé,
-
-Trop tard pour ressasser
-
-D'un regret inutile.
-
- \
-Un avenir cerné
-
-De beaux discours, berné
-
-Quand le danger redoute.
-
- \
-Le monde meurt sans fard,
-
-Plus personne n'écoute
-
-Son abîme blafard.
+Le monde meurt sans fard,  
+Plus personne n'écoute  
+Son abîme blafard.  

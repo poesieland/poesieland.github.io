@@ -8,47 +8,27 @@ tags = ["ombres et lumières", "1996", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La vie est belle  
+Et dans mon cœur,  
+Mais quel malheur  
+Etend son aile ?  
 
-La vie est belle
+Car pour vouloir  
+Bien vivre encore,  
+Soleil ! Dévore  
+Ce triste soir !  
 
-Et dans mon cœur,
+En onde pure  
+Créant l'amour  
+Il faut un jour  
+Plus de verdure !  
 
-Mais quel malheur
+Sur mon jardin  
+Est-ce la robe  
+Du feu qui gobe  
+Le jour... ou bien  
 
-Etend son aile ?
-
- \
-Car pour vouloir
-
-Bien vivre encore,
-
-Soleil ! Dévore
-
-Ce triste soir !
-
- \
-En onde pure
-
-Créant l'amour
-
-Il faut un jour
-
-Plus de verdure !
-
- \
-Sur mon jardin
-
-Est-ce la robe
-
-Du feu qui gobe
-
-Le jour... ou bien
-
- \
-La clarté pâle
-
-Comme un vitrail,
-
-Lueur corail,
-
-L'aube d'opale ?
+La clarté pâle  
+Comme un vitrail,  
+Lueur corail,  
+L'aube d'opale ?  

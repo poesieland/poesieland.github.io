@@ -9,41 +9,25 @@ acrostiche = "La langue de l'amour"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+L'unique langue de l'amour  
+A bien pour trésor de grammaire  
+Les mots murmurés sans détour  
+A l'aube d'une autre nuit claire.  
 
-L'unique langue de l'amour
+Nu l'accord naît au singulier,  
+Genre pluriel qui s'adjective :  
+Un verbe pourra relier  
+En sa déclinaison furtive...  
 
-A bien pour trésor de grammaire
+Dire les cœurs pronominaux  
+Et bercer le temps qui dessine  
+Lettres de songes germinaux  
+Aux gérondifs à la sanguine.  
 
-Les mots murmurés sans détour
-
-A l'aube d'une autre nuit claire.
-
- \
-Nu l'accord naît au singulier,
-
-Genre pluriel qui s'adjective :
-
-Un verbe pourra relier
-
-En sa déclinaison furtive...
-
- \
-Dire les cœurs pronominaux
-
-Et bercer le temps qui dessine
-
-Lettres de songes germinaux
-
-Aux gérondifs à la sanguine.
-
- \
-Malgré cela tout imparfait
-
-Offense l'âme pour attendre ;
-
-Une trame qui se défait :
-
-Rien au conditionnel n'est tendre !
+Malgré cela tout imparfait  
+Offense l'âme pour attendre ;  
+Une trame qui se défait :  
+Rien au conditionnel n'est tendre !  
 
 {{% callout style="primary" %}}
 Acrostiche : La langue de l'amour.

@@ -19,37 +19,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je ne fais rien
+Je ne fais rien  
+Ou peu de chose,  
+Je le sais bien,  
+Rêver s'impose.  
 
-Ou peu de chose,
+L'été sans fin  
+Soudain s'installe  
+Comme un refrain  
+Se fait la malle.  
 
-Je le sais bien,
+Il fut vaillant,  
+L'élan scolaire,  
+Répit brillant  
+Brûle, solaire.  
 
-Rêver s'impose.
-
- \
-L'été sans fin
-
-Soudain s'installe
-
-Comme un refrain
-
-Se fait la malle.
-
- \
-Il fut vaillant,
-
-L'élan scolaire,
-
-Répit brillant
-
-Brûle, solaire.
-
- \
-Et vacancier
-
-Rêve autonome
-
-Sans se soucier :
-
-Coeur métronome.
+Et vacancier  
+Rêve autonome  
+Sans se soucier :  
+Coeur métronome.  

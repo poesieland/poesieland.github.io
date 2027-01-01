@@ -9,38 +9,22 @@ verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Mont des Cats" ]
 +++
+Le vent dans les branches  
+Calme le tempo,  
+L'été sort pipeau,  
+Lance en tiédeurs franches  
 
-Le vent dans les branches
+Un air tout joyeux.  
+Le bonheur murmure  
+La saison mature  
+Qui se perd aux cieux.  
 
-Calme le tempo,
+C'est le temps des mues,  
+Vides sont les nids !  
+Aux éclats vernis  
+Les ombres émues  
 
-L'été sort pipeau,
-
-Lance en tiédeurs franches
-
- \
-Un air tout joyeux.
-
-Le bonheur murmure
-
-La saison mature
-
-Qui se perd aux cieux.
-
- \
-C'est le temps des mues,
-
-Vides sont les nids !
-
-Aux éclats vernis
-
-Les ombres émues
-
- \
-Dessinent jours lents
-
-D'une sérénade.
-
-L'été, promenade
-
-Se berce, chaland.
+Dessinent jours lents  
+D'une sérénade.  
+L'été, promenade  
+Se berce, chaland.  

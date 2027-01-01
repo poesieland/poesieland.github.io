@@ -9,29 +9,17 @@ description = "Gare au 🐈 qui **vibre**, / Fait rire bébé"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui vibre,  
+Fait rire bébé,  
+Quel est ce bruit libre  
+Soudain retombé ?  
 
-Gare au chat qui vibre,
+Gare au chat qui presse  
+Tête contre main,  
+Encore, caresse !  
+C'est si doux, humain !  
 
-Fait rire bébé,
-
-Quel est ce bruit libre
-
-Soudain retombé ?
-
- \
-Gare au chat qui presse
-
-Tête contre main,
-
-Encore, caresse !
-
-C'est si doux, humain !
-
- \
-Gare au chat, qui, leste,
-
-Conquiert ton giron,
-
-Rêveur comme il reste,
-
-Délicat ronron.
+Gare au chat, qui, leste,  
+Conquiert ton giron,  
+Rêveur comme il reste,  
+Délicat ronron.  

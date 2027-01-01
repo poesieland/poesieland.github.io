@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Ciel d'aquarelle
+Ciel d'aquarelle  
+Comme au matin,  
+Le soir est frêle,  
+Tout doux, satin.  
 
-Comme au matin,
+Ciel qui se pose  
+Tout souriant,  
+Le soir s'impose,  
+Doré, brillant.  
 
-Le soir est frêle,
-
-Tout doux, satin.
-
- \
-Ciel qui se pose
-
-Tout souriant,
-
-Le soir s'impose,
-
-Doré, brillant.
-
- \
-Puis soudain mauve
-
-Un au revoir,
-
-Le soir rend fauve
-
-Le temps miroir.
+Puis soudain mauve  
+Un au revoir,  
+Le soir rend fauve  
+Le temps miroir.  

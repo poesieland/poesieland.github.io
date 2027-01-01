@@ -8,29 +8,17 @@ tags = [ "1997", "octosyllabe", "philosophie", "refrain" ]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Attendre dans l'œil du cyclone,  
+Calme brumeux, reflets trompeurs,  
+Loin de la ville et des rumeurs,  
+Des champs, ni du moindre pylône.  
 
-Attendre dans l'œil du cyclone,
+Attendre dans l'œuf inconnu  
+La délivrance et la matière  
+D'où surgira trop de lumière  
+Pour l'œil fœtal faible et ténu.  
 
-Calme brumeux, reflets trompeurs,
-
-Loin de la ville et des rumeurs,
-
-Des champs, ni du moindre pylône.
-
- \
-Attendre dans l'œuf inconnu
-
-La délivrance et la matière
-
-D'où surgira trop de lumière
-
-Pour l'œil fœtal faible et ténu.
-
- \
-Attendre encor... sensible germe,
-
-Que de l'espoir naisse réel
-
-Et se transmute en éternel
-
-Puis la coquille se referme.
+Attendre encor... sensible germe,  
+Que de l'espoir naisse réel  
+Et se transmute en éternel  
+Puis la coquille se referme.  

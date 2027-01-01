@@ -9,32 +9,20 @@ acrostiche = "Aube muraille"
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Aube muraille :  
+Un rêve bleu  
+Berce canaille  
+Encre de feu.  
 
-Aube muraille :
+Mes pas se taisent ;  
+Ultime cœur  
+Rit de fadaises  
+Au Dieu vainqueur.  
 
-Un rêve bleu
-
-Berce canaille
-
-Encre de feu.
-
- \
-Mes pas se taisent ;
-
-Ultime cœur
-
-Rit de fadaises
-
-Au Dieu vainqueur.
-
- \
-Il met silence,
-
-Lumière ou nuit.
-
-L'aube se lance
-
-Entre moi, lui.
+Il met silence,  
+Lumière ou nuit.  
+L'aube se lance  
+Entre moi, lui.  
 
 {{% callout style="primary" %}}
 Acrostiche : Aube muraille.

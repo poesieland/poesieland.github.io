@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Voici le temps des fenaisons,
+Voici le temps des fenaisons,  
+Voici le temps de l'amourette,  
+Voici de nos quatre saisons,  
+Paisible, une de plus, fin prête !  
 
-Voici le temps de l'amourette,
+Voici l'été dans sa splendeur,  
+Voici l'été dans sa brillance,  
+Voici pleine couleur, odeur,  
+Paisible faîte de vaillance.  
 
-Voici de nos quatre saisons,
+On fait provision pour l'hiver  
+Tandis que le soir s'éternise,  
+Voici l'été, maître du vert,  
+Voici l'abondance promise !  
 
-Paisible, une de plus, fin prête !
-
- \
-Voici l'été dans sa splendeur,
-
-Voici l'été dans sa brillance,
-
-Voici pleine couleur, odeur,
-
-Paisible faîte de vaillance.
-
- \
-On fait provision pour l'hiver
-
-Tandis que le soir s'éternise,
-
-Voici l'été, maître du vert,
-
-Voici l'abondance promise !
-
- \
-Voici le temps des examens,
-
-Voici les rêves de vacance,
-
-Voici l'été qui prend nos mains,
-
-Voici l'été qui porte chance !
+Voici le temps des examens,  
+Voici les rêves de vacance,  
+Voici l'été qui prend nos mains,  
+Voici l'été qui porte chance !  

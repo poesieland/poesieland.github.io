@@ -9,32 +9,20 @@ acrostiche = "Le peintre dit..."
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le peintre dit : tout l'univers  
+Est mon jardin de saisons ivres,  
+Pâles versets en rimes, vers,  
+En couleurs sur les mots des livres...  
 
-Le peintre dit : tout l'univers
+Ils n'existent, ces fols pinceaux  
+Noués comme correspondances,  
+Tracés dans l'âme où les ruisseaux  
+Ricochent sans trouver naissances...  
 
-Est mon jardin de saisons ivres,
-
-Pâles versets en rimes, vers,
-
-En couleurs sur les mots des livres...
-
- \
-Ils n'existent, ces fols pinceaux
-
-Noués comme correspondances,
-
-Tracés dans l'âme où les ruisseaux
-
-Ricochent sans trouver naissances...
-
- \
-Elles s'égrènent, ces saisons
-
-Douces ; Poète, ton suicide
-
-Irradie, offre aux horizons
-
-Triste palette déicide.
+Elles s'égrènent, ces saisons  
+Douces ; Poète, ton suicide  
+Irradie, offre aux horizons  
+Triste palette déicide.  
 
 {{% callout style="primary" %}}
 Acrostiche : Le peintre dit...

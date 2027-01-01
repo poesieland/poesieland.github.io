@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Insoutenable
+Insoutenable  
+D'ambre et de miel  
+L'aube intenable  
+Emplit le ciel.  
 
-D'ambre et de miel
+Comme s'enflamme  
+Pris, le fortin  
+Crie une lame,  
+Nouveau matin.  
 
-L'aube intenable
-
-Emplit le ciel.
-
- \
-Comme s'enflamme
-
-Pris, le fortin
-
-Crie une lame,
-
-Nouveau matin.
-
- \
-Parme, dorée,
-
-L'aube a rendu
-
-Vive, une orée :
-
-Temps suspendu.
+Parme, dorée,  
+L'aube a rendu  
+Vive, une orée :  
+Temps suspendu.  

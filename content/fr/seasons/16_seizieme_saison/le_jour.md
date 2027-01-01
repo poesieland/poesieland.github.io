@@ -16,29 +16,17 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Bordeaux" ]
 +++
+Le jour se lève, aurore dame  
+Trace le toit de ses amours,  
+Le jour allume, antres, les fours  
+Du ciel qui crépitent de flammes.  
 
-Le jour se lève, aurore dame
+Les oiseaux pépieront leurs heurs  
+Et nous irons semer la terre.  
+Des gens méchants, d'un chant sincère  
+Les oiseaux blesseront les coeurs !  
 
-Trace le toit de ses amours,
-
-Le jour allume, antres, les fours
-
-Du ciel qui crépitent de flammes.
-
- \
-Les oiseaux pépieront leurs heurs
-
-Et nous irons semer la terre.
-
-Des gens méchants, d'un chant sincère
-
-Les oiseaux blesseront les coeurs !
-
- \
-Le jour cherche sa prime aubade
-
-Et je m'en vais vers le travail.
-
-Le souffle m'inspire au ventail
-
-Ta rencontre en sa dérobade.
+Le jour cherche sa prime aubade  
+Et je m'en vais vers le travail.  
+Le souffle m'inspire au ventail  
+Ta rencontre en sa dérobade.  

@@ -11,33 +11,21 @@ info = """
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Il avait neigé ce matin.  
+La neige est fraîche, elle est très fine,  
+Blanche douceur comme farine,  
+Elle a recouvert mon jardin.  
 
-Il avait neigé ce matin.
+Traces de pas en symphonie,  
+Le long des bois bouquets d'oiseaux,  
+L'orgue des arbres figés, hauts,  
+Plane lumière en harmonie.  
 
-La neige est fraîche, elle est très fine,
-
-Blanche douceur comme farine,
-
-Elle a recouvert mon jardin.
-
- \
-Traces de pas en symphonie,
-
-Le long des bois bouquets d'oiseaux,
-
-L'orgue des arbres figés, hauts,
-
-Plane lumière en harmonie.
-
- \
-Pas de soleil, un air feutré
-
-Comme un enfant frôle l'extase,
-
-Ainsi qu'un rêve qui s'évase
-
-Tombe l'espoir tant désiré.
+Pas de soleil, un air feutré  
+Comme un enfant frôle l'extase,  
+Ainsi qu'un rêve qui s'évase  
+Tombe l'espoir tant désiré.  
 
 {{% callout style="primary" %}}
-{{% include "../../includes/l_orgue_des_arbres" hidefirstheading %}}
+{{% include "../../includes/l_orgue_des_arbres" hidefirstheading %}}.
 {{% /callout %}}

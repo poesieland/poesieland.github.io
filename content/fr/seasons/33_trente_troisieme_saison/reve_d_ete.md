@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Ma rêverie
+Ma rêverie  
+Chante à foison,  
+Rêve prairie  
+Puis frondaison.  
 
-Chante à foison,
+Chante et fredonne  
+Mon rêve clair,  
+L'été se donne,  
+Emplit tout l'air.  
 
-Rêve prairie
+Je suis partie  
+Suivre parfum  
+Comme une ortie  
+Brûle sans fin.  
 
-Puis frondaison.
-
- \
-Chante et fredonne
-
-Mon rêve clair,
-
-L'été se donne,
-
-Emplit tout l'air.
-
- \
-Je suis partie
-
-Suivre parfum
-
-Comme une ortie
-
-Brûle sans fin.
-
- \
-Mon rêve, extase
-
-Tracée au fer,
-
-L'été se phase,
-
-Au rêve offert.
+Mon rêve, extase  
+Tracée au fer,  
+L'été se phase,  
+Au rêve offert.  

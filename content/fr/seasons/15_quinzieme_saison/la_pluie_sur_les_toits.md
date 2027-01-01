@@ -10,46 +10,28 @@ verseLength = 8
 locations = ["Paris"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La pluie éteint tous les sourires  
+Aux ombres grises qui désirent  
 
-La pluie éteint tous les sourires
+Planer sur les toits des cités.  
+Les chants venus précipités  
+Unissent en leurs mornes rives  
+Illusoires plaintes, dérivent  
+En berceaux vides de chagrins.  
 
-Aux ombres grises qui désirent
+Seul l'amour cueille ces grains  
+Unifiés d'un ciel lointain, l'autre  
+Rivage essaime son épeautre.  
 
- \
-Planer sur les toits des cités.
+Les chants sacrés venus planer  
+Emmêlent nuages. Glaner  
+Sur les toits quelques attentes.  
 
-Les chants venus précipités
-
-Unissent en leurs mornes rives
-
-Illusoires plaintes, dérivent
-
-En berceaux vides de chagrins.
-
- \
-Seul l'amour cueille ces grains
-
-Unifiés d'un ciel lointain, l'autre
-
-Rivage essaime son épeautre.
-
- \
-Les chants sacrés venus planer
-
-Emmêlent nuages. Glaner
-
-Sur les toits quelques attentes.
-
- \
-Toi que voici, sous les charpentes,
-
-Oseras-tu dire à ces cieux
-
-Illuminés seuls par tes yeux :
-
-Tu ne sourirais qu'au poète,
-
-Seule est la ville, onde prophète.
+Toi que voici, sous les charpentes,  
+Oseras-tu dire à ces cieux  
+Illuminés seuls par tes yeux :  
+Tu ne sourirais qu'au poète,  
+Seule est la ville, onde prophète.  
 
 {{% callout style="primary" %}}
 Acrostiche : La pluie sur les toits.

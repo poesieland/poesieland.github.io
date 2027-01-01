@@ -8,29 +8,17 @@ tags = ["ombres et lumières", "2025", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le soir transite  
+Tout mordoré,  
+Comme il hésite,  
+Plonge, adoré  
 
-Le soir transite
+Dans sa nuance :  
+Le ciel grandit,  
+Ouvre nue anse,  
+Chuchotant, dit :  
 
-Tout mordoré,
-
-Comme il hésite,
-
-Plonge, adoré
-
- \
-Dans sa nuance :
-
-Le ciel grandit,
-
-Ouvre nue anse,
-
-Chuchotant, dit :
-
- \
-Le soir à l'aile
-
-Du vrai bonheur
-
-Berce astre frêle
-
-En son honneur.
+Le soir à l'aile  
+Du vrai bonheur  
+Berce astre frêle  
+En son honneur.  

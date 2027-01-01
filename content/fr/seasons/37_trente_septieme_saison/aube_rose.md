@@ -25,21 +25,14 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Intemporelle
+Intemporelle  
+Au ciel entier  
+L'aube dentelle  
+A son panier.  
 
-Au ciel entier
-
-L'aube dentelle
-
-A son panier.
-
- \
-Rose s'impose
-
-Cet immense arc,
-
-Respirer n'ose
-
-Le ciel... ce parc.
+Rose s'impose  
+Cet immense arc,  
+Respirer n'ose  
+Le ciel... ce parc.  
 
 {{< figure src="/images/aube_rose_37_0.webp" title="2026" caption="Le premier décembre" >}}

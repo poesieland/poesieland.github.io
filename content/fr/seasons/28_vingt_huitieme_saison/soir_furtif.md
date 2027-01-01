@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le soir furtif
+Le soir furtif  
+A sang se ronge  
+Comme un esquif  
+Brûlé qui plonge.  
 
-A sang se ronge
+L'air retenu  
+Très lent s'allume,  
+Un sens à nu  
+Guide ma plume.  
 
-Comme un esquif
-
-Brûlé qui plonge.
-
- \
-L'air retenu
-
-Très lent s'allume,
-
-Un sens à nu
-
-Guide ma plume.
-
- \
-Jadis bavards
-
-Oiseaux se taisent
-
-Aux cieux buvards
-
-De mille braises.
+Jadis bavards  
+Oiseaux se taisent  
+Aux cieux buvards  
+De mille braises.  

@@ -9,37 +9,23 @@ acrostiche = "Le parfum du soir"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le parfum de ce soir  
+Embaume et fait s'asseoir :  
 
-Le parfum de ce soir
+Par la fenêtre ouverte  
+Arrivent, mauve, verte  
+Riches senteurs, des fleurs  
+Frissonnantes couleurs  
+Unies à la Nature  
+Mêlées au chant mature...  
 
-Embaume et fait s'asseoir :
+Doucement change au ciel  
+Un refrain moins pastel ;  
 
- \
-Par la fenêtre ouverte
-
-Arrivent, mauve, verte
-
-Riches senteurs, des fleurs
-
-Frissonnantes couleurs
-
-Unies à la Nature
-
-Mêlées au chant mature...
-
- \
-Doucement change au ciel
-
-Un refrain moins pastel ;
-
- \
-Souple, la nuit s'approche
-
-Odeur féline, en croche
-
-Initiée au violon
-
-Rêveur le soir se fond...
+Souple, la nuit s'approche  
+Odeur féline, en croche  
+Initiée au violon  
+Rêveur le soir se fond...  
 
 {{% callout style="primary" %}}
 Acrostiche : Le parfum du soir.

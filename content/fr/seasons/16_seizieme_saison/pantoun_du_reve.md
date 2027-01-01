@@ -9,29 +9,17 @@ poemType = "pantoun"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Dis-moi, quel mal au rêve ?  
+Comme un chant peut jaillir.  
+Pour aimer sans trahir  
+La vie est pourtant brève.  
 
-Dis-moi, quel mal au rêve ?
+Comme un chant peut jaillir :  
+L'inachevé, la sève.  
+La vie est pourtant brève  
+Au coeur qui peut faillir.  
 
-Comme un chant peut jaillir.
-
-Pour aimer sans trahir
-
-La vie est pourtant brève.
-
- \
-Comme un chant peut jaillir :
-
-L'inachevé, la sève.
-
-La vie est pourtant brève
-
-Au coeur qui peut faillir.
-
- \
-L'inachevé, la sève
-
-Et l'ombre de vieillir
-
-Au coeur qui peut faillir,
-
-Dis-moi, quel mal au rêve ?
+L'inachevé, la sève  
+Et l'ombre de vieillir  
+Au coeur qui peut faillir,  
+Dis-moi, quel mal au rêve ?  

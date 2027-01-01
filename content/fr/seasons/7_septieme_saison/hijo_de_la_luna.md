@@ -9,32 +9,20 @@ acrostiche = "Hijo de la luna"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Humble, couleur du soleil,  
+Il est doux, ton beau visage  
+Juvénile en son éveil,  
+Offert d'un cœur sans partage.  
 
-Humble, couleur du soleil,
+Dis l'amour, dis le bonheur  
+Et le rêve qui s'envole,  
+La liberté fait vainqueur,  
+Ami, folle farandole.  
 
-Il est doux, ton beau visage
-
-Juvénile en son éveil,
-
-Offert d'un cœur sans partage.
-
- \
-Dis l'amour, dis le bonheur
-
-Et le rêve qui s'envole,
-
-La liberté fait vainqueur,
-
-Ami, folle farandole.
-
- \
-L'immense joie, océans,
-
-Union de mots, de rires
-
-Nous emmène à pas géants
-
-A la barque en nos délires !
+L'immense joie, océans,  
+Union de mots, de rires  
+Nous emmène à pas géants  
+A la barque en nos délires !  
 
 {{% callout style="primary" %}}
 Acrostiche : Hijo de la luna.

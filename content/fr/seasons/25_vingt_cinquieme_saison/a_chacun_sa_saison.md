@@ -9,50 +9,30 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 info = "Vers [les poèmes qui évoquent les quatre saisons](../../tags/saisons/_index#les-quatre-saisons-)"
 +++
+Un jour de funérailles  
+Qui serait presque beau :  
+Cette mise au tombeau  
+Quand les bourgeons s'écaillent !  
 
-Un jour de funérailles
+Un jour d'enterrement,  
+L'église est presque fraîche,  
+Dehors c'est sécheresse  
+D'un nubile tourment !  
 
-Qui serait presque beau :
+Et si les feuilles glissent  
+Dans leur parfum pourri  
+On sait qu'on a péri,  
+Dames ont mis pelisses !  
 
-Cette mise au tombeau
+Et puis voici la fin,  
+L'air givre le cortège,  
+Peut-être un peu de neige  
+En clin d'oeil du défunt !  
 
-Quand les bourgeons s'écaillent !
-
- \
-Un jour d'enterrement,
-
-L'église est presque fraîche,
-
-Dehors c'est sécheresse
-
-D'un nubile tourment !
-
- \
-Et si les feuilles glissent
-
-Dans leur parfum pourri
-
-On sait qu'on a péri,
-
-Dames ont mis pelisses !
-
- \
-Et puis voici la fin,
-
-L'air givre le cortège,
-
-Peut-être un peu de neige
-
-En clin d'oeil du défunt !
-
- \
-Est-elle douce, acerbe ?
-
-A chacun sa saison
-
-Pour clore un horizon :
-
-Souvenir s'exacerbe !
+Est-elle douce, acerbe ?  
+A chacun sa saison  
+Pour clore un horizon :  
+Souvenir s'exacerbe !  
 
 {{% callout style="primary" %}}
 Vers [les poèmes qui évoquent les quatre saisons](../../tags/saisons/_index#les-quatre-saisons-).

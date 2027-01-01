@@ -10,23 +10,15 @@ acrostiche = "Demain, là"
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Demain nous serons là, peut-être un peu plus seuls  
+Entre les souvenirs et tout ce qu'on oublie,  
+Mets tes plus beaux habits, prépare les linceuls  
+Ardents pour les regrets en paquets qu'on relie.  
 
-Demain nous serons là, peut-être un peu plus seuls
-
-Entre les souvenirs et tout ce qu'on oublie,
-
-Mets tes plus beaux habits, prépare les linceuls
-
-Ardents pour les regrets en paquets qu'on relie.
-
- \
-Il est un temps de joie, il est un temps pour tout
-
-Nettoyer, rajeunir notre rêve invisible,
-
-Le temps passe et le monde a changé de partout,
-
-Amour, notre chemin continue, indicible.
+Il est un temps de joie, il est un temps pour tout  
+Nettoyer, rajeunir notre rêve invisible,  
+Le temps passe et le monde a changé de partout,  
+Amour, notre chemin continue, indicible.  
 
 {{% callout style="primary" %}}
 Acrostiche : Demain, là.

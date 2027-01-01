@@ -8,38 +8,22 @@ tags = ["nature", "saisons", "2005", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sur la pierre sèche  
+La pluie a tracé  
+Le ciel en sa brèche  
+De son doigt placé.  
 
-Sur la pierre sèche
+L'odeur de la terre,  
+Pierre, sa chaleur  
+Planent sans critère.  
+Mon coeur est hâleur.  
 
-La pluie a tracé
+Branches dansent grises,  
+Printemps reverdit.  
+En sa folle église  
+Nature a prédit.  
 
-Le ciel en sa brèche
-
-De son doigt placé.
-
- \
-L'odeur de la terre,
-
-Pierre, sa chaleur
-
-Planent sans critère.
-
-Mon coeur est hâleur.
-
- \
-Branches dansent grises,
-
-Printemps reverdit.
-
-En sa folle église
-
-Nature a prédit.
-
- \
-Je reviens dans l'être
-
-Monde à contempler.
-
-Ma saison : renaître
-
-Un sens accouplé.
+Je reviens dans l'être  
+Monde à contempler.  
+Ma saison : renaître  
+Un sens accouplé.  

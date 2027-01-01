@@ -9,32 +9,20 @@ acrostiche = "D'un frôlement"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+D'un frôlement dans le vent,  
+Un seul souffle, des caresses,  
+Nue aux songes qui m'enlaissent  
+Furtive larme au levant.  
 
-D'un frôlement dans le vent,
+Réchauffe de bras-poèmes  
+Ô cœur gelé qui fut tien :  
+L'onde du ciel le retient  
+En brise, récifs bohèmes.  
 
-Un seul souffle, des caresses,
-
-Nue aux songes qui m'enlaissent
-
-Furtive larme au levant.
-
- \
-Réchauffe de bras-poèmes
-
-Ô cœur gelé qui fut tien :
-
-L'onde du ciel le retient
-
-En brise, récifs bohèmes.
-
- \
-Mets cet accord transposé
-
-En l'ardence majuscule :
-
-Noces, mots au crépuscule,
-
-Ta lèvre au vent déposé.
+Mets cet accord transposé  
+En l'ardence majuscule :  
+Noces, mots au crépuscule,  
+Ta lèvre au vent déposé.  
 
 {{% callout style="primary" %}}
 Acrostiche : D'un frôlement.

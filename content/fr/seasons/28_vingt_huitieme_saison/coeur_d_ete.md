@@ -20,29 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Estival
+Estival  
+Privilège,  
+Vers l'aval :  
+Ombre et neige ?  
 
-Privilège,
+Temps meilleurs,  
+Abondance,  
+Vers l'ailleurs  
+Souple danse.  
 
-Vers l'aval :
-
-Ombre et neige ?
-
- \
-Temps meilleurs,
-
-Abondance,
-
-Vers l'ailleurs
-
-Souple danse.
-
- \
-Vif et bref
-
-L'été charme,
-
-C'est le chef,
-
-Bleus et parme.
-
+Vif et bref  
+L'été charme,  
+C'est le chef,  
+Bleus et parme.  

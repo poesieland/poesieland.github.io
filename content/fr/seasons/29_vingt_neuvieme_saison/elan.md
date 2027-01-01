@@ -21,19 +21,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le monde m'appartient si je me lève tôt
+Le monde m'appartient si je me lève tôt  
+Quand l'aube à la fenêtre, éclose, me déloge  
+D'un rêve confortable et je pense sitôt  
+Qu'elle ne m'attend pas, la reine c'est l'horloge.  
 
-Quand l'aube à la fenêtre, éclose, me déloge
-
-D'un rêve confortable et je pense sitôt
-
-Qu'elle ne m'attend pas, la reine c'est l'horloge.
-
- \
-Quand dur à la besogne automne merveilleux
-
-M'invective gaiement, je dois saisir ma chance,
-
-Le matin clair encor trouve grâce à mes yeux,
-
-Un jour de liberté, seconde adolescence.
+Quand dur à la besogne automne merveilleux  
+M'invective gaiement, je dois saisir ma chance,  
+Le matin clair encor trouve grâce à mes yeux,  
+Un jour de liberté, seconde adolescence.  

@@ -10,43 +10,28 @@ pictures = ["2018"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui saute  
+Tout droit dans ton coeur,  
+Il a choisi l'hôte,  
+D'un regard vainqueur.  
 
-Gare au chat qui saute
+Il était si tendre,  
+On ne s'est méfié,  
+Voici sans attendre  
+Deuxième greffier.  
 
-Tout droit dans ton coeur,
+Puis on le renomme[^1],  
+Changé de maison,  
+Un sacré bonhomme[^2],  
+Ainsi, sans raison.  
 
-Il a choisi l'hôte,
-
-D'un regard vainqueur.
-
- \
-Il était si tendre,
-
-On ne s'est méfié,
-
-Voici sans attendre
-
-Deuxième greffier.
-
- \
-Puis on le renomme[^1],
-
-Changé de maison,
-
-Un sacré bonhomme[^2],
-
-Ainsi, sans raison.
-
- \
-Toujours en bataille
-
-Et tant recousu,
-
-Le matou canaille
-
-N'est plus de visu !
+Toujours en bataille  
+Et tant recousu,  
+Le matou canaille  
+N'est plus de visu !  
 
 [^1]: Il s'appelait Grisouille mais ne voulait plus retourner chez ses anciens humains, quelques maisons plus loin.
+
 [^2]: Gourmand, choyé dans tout le voisinage, un grand gabarit et presque 7kg.
 
 {{< figure src="/images/fripouille_30_0.jpg" title="2018" caption="En mars. Il nous a rejoints en juillet 2017. 🪦 26.12.2025." >}}

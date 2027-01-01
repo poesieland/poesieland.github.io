@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le soir juxtapose
+Le soir juxtapose  
+Ombreux gris souris  
+Et joyeux, le rose,  
+Ciel, tu me souris !  
 
-Ombreux gris souris
+Quand le soir s'apaise,  
+Rêve sans enjeu  
+File doux, la braise  
+A fini son jeu.  
 
-Et joyeux, le rose,
-
-Ciel, tu me souris !
-
- \
-Quand le soir s'apaise,
-
-Rêve sans enjeu
-
-File doux, la braise
-
-A fini son jeu.
-
- \
-Ciel du soir me charme,
-
-Nuages buvards,
-
-Roses, gris et parme
-
-Doucement bavards.
+Ciel du soir me charme,  
+Nuages buvards,  
+Roses, gris et parme  
+Doucement bavards.  

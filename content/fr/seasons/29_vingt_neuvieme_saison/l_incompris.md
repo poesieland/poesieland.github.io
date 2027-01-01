@@ -9,38 +9,22 @@ description = "Gare au 🐈 qui **veut** / Quelque chose encore"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui veut  
+Quelque chose encore,  
+Il a fait son voeu,  
+Miauler, il adore !  
 
-Gare au chat qui veut
+Dans un trémolo  
+Bestiole incomprise !  
+Au chat le gros lot,  
+Podium de l'emprise !  
 
-Quelque chose encore,
+Gare au chat, d'un pleur  
+Pourtant minuscule  
+Il dicte son heur,  
+L'humain capitule !  
 
-Il a fait son voeu,
-
-Miauler, il adore !
-
- \
-Dans un trémolo
-
-Bestiole incomprise !
-
-Au chat le gros lot,
-
-Podium de l'emprise !
-
- \
-Gare au chat, d'un pleur
-
-Pourtant minuscule
-
-Il dicte son heur,
-
-L'humain capitule !
-
- \
-Pars bouder en rond,
-
-Ô chat qui bougonne,
-
-D'un fougueux ronron
-
-Reviens et pardonne !
+Pars bouder en rond,  
+Ô chat qui bougonne,  
+D'un fougueux ronron  
+Reviens et pardonne !  

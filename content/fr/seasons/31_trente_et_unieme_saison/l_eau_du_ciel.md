@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-C'est décidé qu'il pleuve
+C'est décidé qu'il pleuve  
+Comme rêves prégnants,  
+Nuages à l'épreuve  
+De n'être pas feignants,  
 
-Comme rêves prégnants,
+Et d'un coeur qui s'arrache  
+En cadeau l'eau du ciel,  
+Une ondée, une drache,  
+Tambour immémoriel.  
 
-Nuages à l'épreuve
-
-De n'être pas feignants,
-
- \
-Et d'un coeur qui s'arrache
-
-En cadeau l'eau du ciel,
-
-Une ondée, une drache,
-
-Tambour immémoriel.
-
- \
-La pluie en son royaume,
-
-C'est décidé que soit
-
-Lancinant comme un psaume :
-
-L'eau du ciel ne déçoit.
+La pluie en son royaume,  
+C'est décidé que soit  
+Lancinant comme un psaume :  
+L'eau du ciel ne déçoit.  

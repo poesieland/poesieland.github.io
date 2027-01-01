@@ -23,37 +23,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui veut !
+Gare au chat qui veut !  
+Toi qui l'as vu naître,  
+De ton divin maître  
+Exauce le voeu !  
 
-Toi qui l'as vu naître,
+Maintenant me brosse,  
+Tantôt c'est jouer,  
+Comme fil noué  
+D'un destin féroce.  
 
-De ton divin maître
+Les yeux dans les yeux  
+Gare au chat qui clame  
+Qu'il a pris ton âme  
+Face à tous les dieux.  
 
-Exauce le voeu !
-
- \
-Maintenant me brosse,
-
-Tantôt c'est jouer,
-
-Comme fil noué
-
-D'un destin féroce.
-
- \
-Les yeux dans les yeux
-
-Gare au chat qui clame
-
-Qu'il a pris ton âme
-
-Face à tous les dieux.
-
- \
-Gare au chat qui vole
-
-Jours à ton cadran,
-
-D'un ronron te rend
-
-Joyeux sans parole.
+Gare au chat qui vole  
+Jours à ton cadran,  
+D'un ronron te rend  
+Joyeux sans parole.  

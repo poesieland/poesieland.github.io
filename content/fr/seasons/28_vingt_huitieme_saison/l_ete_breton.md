@@ -21,41 +21,26 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Mon coeur est libre de t'aimer
+Mon coeur est libre de t'aimer  
+Puis bâtir notre citadelle  
+Dans l'été bleu comme un acmé  
+Jusqu'à l'envol de l'hirondelle.  
 
-Puis bâtir notre citadelle
+Mon coeur est libre de planer  
+Vers l'océan comme on se grise,  
+Main dans la main, viens pour flâner,  
+Le sable scintille et s'irise.  
 
-Dans l'été bleu comme un acmé
+Mon coeur a trouvé petit port  
+Comme les moules qui s'enrochent,  
+Le ressac laisse son apport,  
+Mon coeur, ton coeur, lointains, si proches.  
 
-Jusqu'à l'envol de l'hirondelle.
-
- \
-Mon coeur est libre de planer
-
-Vers l'océan comme on se grise,
-
-Main dans la main, viens pour flâner,
-
-Le sable scintille et s'irise.
-
- \
-Mon coeur a trouvé petit port
-
-Comme les moules qui s'enrochent,
-
-Le ressac laisse son apport,
-
-Mon coeur, ton coeur, lointains, si proches.
-
- \
-Mon coeur au tien dit ton sur ton :
-
-Si la passion nous enchaîne
-
-Souviens-toi de l'été breton,
-
-Main dans la main, ris sous le chêne !
+Mon coeur au tien dit ton sur ton :  
+Si la passion nous enchaîne  
+Souviens-toi de l'été breton,  
+Main dans la main, ris sous le chêne !  
 
 {{% callout style="primary" %}}
-{{% include "../../includes/mon_coeur_est_libre" hidefirstheading %}}
+'{{% include "../../includes/mon_coeur_est_libre" hidefirstheading %}}'.
 {{% /callout %}}

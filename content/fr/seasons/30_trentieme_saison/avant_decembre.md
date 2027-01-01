@@ -26,23 +26,16 @@ wordcloud: |-
     attendant décembre peu neige
     Novembre mois ombreux bascule échoit
 ---
-En attendant décembre et puis un peu de neige
+En attendant décembre et puis un peu de neige  
+Laisse-toi transporter, libère ton cortex,  
+Imprévisibles, doux, l'automne et son vortex  
+Se tordent, se défont, le temps se désagrège  
 
-Laisse-toi transporter, libère ton cortex,
-
-Imprévisibles, doux, l'automne et son vortex
-
-Se tordent, se défont, le temps se désagrège
-
- \
-Comme la feuille vole et virevolte et choit.
-
-Il restera demain murmures en dentelle,
-
-Est-ce un automne au coeur qui chante et se révèle ?
-
-Novembre, mois ombreux où la bascule échoit.
+Comme la feuille vole et virevolte et choit.  
+Il restera demain murmures en dentelle,  
+Est-ce un automne au coeur qui chante et se révèle ?  
+Novembre, mois ombreux où la bascule échoit.  
 
 {{% callout style="primary" %}}
-Le premier vers reprend un vers assez à la fin d'un [poème de la première saison](../1_premiere_saison/fin_d_ete) tandis qu'il y a à l'avant-dernier vers un clin d'oeil au mini-thème [saison incertaine](../../tags/saison-incertaine).
+Le premier vers reprend un vers assez à la fin d'un [poème de la première saison](../1_premiere_saison/fin_d_ete) tandis qu'il y a un clin d'oeil à l'avant-dernier vers au mini-thème [saison incertaine](../../tags/saison-incertaine).
 {{% /callout %}}

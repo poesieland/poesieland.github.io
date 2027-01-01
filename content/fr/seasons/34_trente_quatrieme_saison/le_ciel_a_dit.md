@@ -24,28 +24,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel a dit pluie,
+Le ciel a dit pluie,  
+Espérons toujours,  
+Le ciel se ressuie,  
+Attends quelques jours !  
 
-Espérons toujours,
+Le ciel a dit bruine  
+Qui n'atteint le sol,  
+Assis sur la ruine  
+Espérons sol vol.  
 
-Le ciel se ressuie,
-
-Attends quelques jours !
-
- \
-Le ciel a dit bruine
-
-Qui n'atteint le sol,
-
-Assis sur la ruine
-
-Espérons sol vol.
-
- \
-Le ciel a dit larme
-
-Folle tombera,
-
-Espérons le charme,
-
-Ciel abreuvera.
+Le ciel a dit larme  
+Folle tombera,  
+Espérons le charme,  
+Ciel abreuvera.  

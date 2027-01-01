@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-On a changé de mois,
+On a changé de mois,  
+L'automne est beau, mature,  
+Vers de nouveaux émois,  
+Laisse faire nature !  
 
-L'automne est beau, mature,
+Le brun chasse le vert  
+Mais avant : farandole !  
+Doucement vers l'hiver  
+Feuilles ont la parole !  
 
-Vers de nouveaux émois,
-
-Laisse faire nature !
-
- \
-Le brun chasse le vert
-
-Mais avant : farandole !
-
-Doucement vers l'hiver
-
-Feuilles ont la parole !
-
- \
-Fier comme un coquelet
-
-L'automne dresse stèle
-
-Car c'est l'hiver, qui, laid,
-
-Aura besoin d'attelle !
+Fier comme un coquelet  
+L'automne dresse stèle  
+Car c'est l'hiver, qui, laid,  
+Aura besoin d'attelle !  

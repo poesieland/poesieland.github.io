@@ -25,37 +25,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Nature tangue
+Nature tangue  
+De chaleur,  
+Elle est exsangue  
+De douleur,  
 
-De chaleur,
+Ô sécheresse,  
+Tout flétrit !  
+Et le temps presse,  
+Sombre tri !  
 
-Elle est exsangue
+Les dieux se taisent,  
+Ils sont morts,  
+Restent des braises  
+Sans remords ;  
 
-De douleur,
-
- \
-Ô sécheresse,
-
-Tout flétrit !
-
-Et le temps presse,
-
-Sombre tri !
-
- \
-Les dieux se taisent,
-
-Ils sont morts,
-
-Restent des braises
-
-Sans remords ;
-
- \
-Le climat change,
-
-J'ai si mal,
-
-Qui donc se venge,
-
-Maximal ?
+Le climat change,  
+J'ai si mal,  
+Qui donc se venge,  
+Maximal ?  

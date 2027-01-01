@@ -9,32 +9,20 @@ acrostiche = "Soleil d'hiver"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sur les routes désertes,  
+"Ohé !" chante l'hiver,  
+Les lèvres entrouvertes,  
+Et seul le sapin vert.  
 
-Sur les routes désertes,
+Ivre, le givre coule,  
+Libère, lumineux  
+Des blancs cristaux quand roule  
+Haleine fraîche en feux.  
 
-"Ohé !" chante l'hiver,
-
-Les lèvres entrouvertes,
-
-Et seul le sapin vert.
-
- \
-Ivre, le givre coule,
-
-Libère, lumineux
-
-Des blancs cristaux quand roule
-
-Haleine fraîche en feux.
-
- \
-Ivre, le soleil trace
-
-Visages reflétés
-
-Et dans l'immense espace
-
-Retentis en gaîtés !
+Ivre, le soleil trace  
+Visages reflétés  
+Et dans l'immense espace  
+Retentis en gaîtés !  
 
 {{% callout style="primary" %}}
 Acrostiche : Soleil d'hiver.

@@ -8,38 +8,22 @@ tags = ["nature", "2024", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Déplie une corne  
+Petit escargot !  
+Grimpe d'un air morne,  
+Ta maison tangue, oh !  
 
-Déplie une corne
+Ici la limace  
+D'un chemin baveur  
+Indique, vorace  
+Le festin rêveur !  
 
-Petit escargot !
+Est-ce une chenille  
+Qui se régala ?  
+Ou bête à coquille ?  
+Quelle bamboula !  
 
-Grimpe d'un air morne,
-
-Ta maison tangue, oh !
-
- \
-Ici la limace
-
-D'un chemin baveur
-
-Indique, vorace
-
-Le festin rêveur !
-
- \
-Est-ce une chenille
-
-Qui se régala ?
-
-Ou bête à coquille ?
-
-Quelle bamboula !
-
- \
-Parfaite spirale
-
-Etonne bambin,
-
-Va vers un pétale,
-
-Chatouille ma main !
+Parfaite spirale  
+Etonne bambin,  
+Va vers un pétale,  
+Chatouille ma main !  

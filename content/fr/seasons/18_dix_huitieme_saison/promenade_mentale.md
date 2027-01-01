@@ -19,36 +19,19 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Transfigurés des juins aux mais"
 wordcloud = "Transfigurés juins mais"
 +++
-
-Sur un air bleu, sur un air blanc
-
-D'un petit pas troublé, troublant
-
-Je vous rends visites mentales
-
-Mes lieux si chers, dans mes annales !
-
-Sur toute la gamme des verts
-
-Toute une existence au travers
-
-De mes souvenirs se dessine,
-
-C'est le refrain de ma comptine !
-
-Ce sont mes jardins à jamais
-
-Transfigurés des juins aux mais,
-
-Je chéris les arbres qui furent
-
-Confidents de tant de murmures !
-
-Ô je vécus et je vivrai,
-
-J'accumule, si beau, si vrai
-
-Le sens du monde à travers l'âge,
-
-Et je ris, je rêve, partage !
-
+Sur un air bleu, sur un air blanc  
+D'un petit pas troublé, troublant  
+Je vous rends visites mentales  
+Mes lieux si chers, dans mes annales !  
+Sur toute la gamme des verts  
+Toute une existence au travers  
+De mes souvenirs se dessine,  
+C'est le refrain de ma comptine !  
+Ce sont mes jardins à jamais  
+Transfigurés des juins aux mais,  
+Je chéris les arbres qui furent  
+Confidents de tant de murmures !  
+Ô je vécus et je vivrai,  
+J'accumule, si beau, si vrai  
+Le sens du monde à travers l'âge,  
+Et je ris, je rêve, partage !  

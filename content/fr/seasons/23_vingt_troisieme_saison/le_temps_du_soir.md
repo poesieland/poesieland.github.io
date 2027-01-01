@@ -8,29 +8,17 @@ tags = ["ombres et lumières", "2024", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le soir descend,  
+Pose sa chape,  
+Pressé, pressant,  
+Soupir s'échappe.  
 
-Le soir descend,
+Le soir chineur  
+Pris de vertige  
+Se tait, mineur,  
+Rien ne l'oblige.  
 
-Pose sa chape,
-
-Pressé, pressant,
-
-Soupir s'échappe.
-
- \
-Le soir chineur
-
-Pris de vertige
-
-Se tait, mineur,
-
-Rien ne l'oblige.
-
- \
-Le soir touchant
-
-L'ombre fugace
-
-Murmure un chant
-
-Du temps qui passe.
+Le soir touchant  
+L'ombre fugace  
+Murmure un chant  
+Du temps qui passe.  

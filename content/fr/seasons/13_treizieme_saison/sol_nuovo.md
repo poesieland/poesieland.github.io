@@ -10,23 +10,15 @@ acrostiche = "Sol' nuovo"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sur un inconnu rivage  
+Où le vent s'est déposé  
+Le soleil sur mon visage  
+Ne tait la mer, chant rosé.  
 
-Sur un inconnu rivage
-
-Où le vent s'est déposé
-
-Le soleil sur mon visage
-
-Ne tait la mer, chant rosé.
-
- \
-Une barque s'évapore :
-
-Onde, un parfum m'y jeta
-
-Vers ce sable, cette flore ;
-
-Ô terra incognita !
+Une barque s'évapore :  
+Onde, un parfum m'y jeta  
+Vers ce sable, cette flore ;  
+Ô terra incognita !  
 
 {{% callout style="primary" %}}
 "Soleil nouveau" en italien.

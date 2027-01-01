@@ -22,22 +22,15 @@ acrostiche: Marie-moi
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Marions-nous de nouveau mon amour,
+Marions-nous de nouveau mon amour,  
+Ah, tu savais qu'il n'est que toi qui m'aille !  
+Remarions nos coeurs au frêle jour  
+Iridescent du mois du feu de paille,  
 
-Ah, tu savais qu'il n'est que toi qui m'aille !
-
-Remarions nos coeurs au frêle jour
-
-Iridescent du mois du feu de paille,
-
- \
-Et viens, menons la danse en sa gaîté
-
-Même si là toutes les têtes grises...
-
-Offert ce jour royal comme l'été
-
-Inspire un monde en nos âmes éprises.
+Et viens, menons la danse en sa gaîté  
+Même si là toutes les têtes grises...  
+Offert ce jour royal comme l'été  
+Inspire un monde en nos âmes éprises.  
 
 {{% callout style="primary" %}}
 Acrostiche : Marie-moi.

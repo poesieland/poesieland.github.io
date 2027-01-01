@@ -26,28 +26,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Comme un oiseau quitte une branche
+Comme un oiseau quitte une branche  
+La clarté qui s'en va  
+Rend la fraîcheur un peu plus franche,  
+Le soir fait sa diva.  
 
-La clarté qui s'en va
+Comme un oiseau lance une alarme  
+Vrombit le fol été,  
+Même un moustique aurait son charme,  
+Vol en légèreté.  
 
-Rend la fraîcheur un peu plus franche,
-
-Le soir fait sa diva.
-
- \
-Comme un oiseau lance une alarme
-
-Vrombit le fol été,
-
-Même un moustique aurait son charme,
-
-Vol en légèreté.
-
- \
-Comme un oiseau d'âme voleuse
-
-Où peut-être au départ
-
-Cette heure douce est racoleuse,
-
-L'été doucement part.
+Comme un oiseau d'âme voleuse  
+Où peut-être au départ  
+Cette heure douce est racoleuse,  
+L'été doucement part.  

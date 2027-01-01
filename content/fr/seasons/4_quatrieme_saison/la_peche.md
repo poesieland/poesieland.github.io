@@ -8,29 +8,17 @@ tags = [ "1997", "hexasyllabe", "attitudes" ]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Pêche, fruit de Jouvence  
+En fraîche volupté,  
+Chair claire : velouté,  
+Caresse d'espérance.  
 
-Pêche, fruit de Jouvence
+Mordre de chaque dent :  
+Ta douceur s'acidule,  
+Abeille noctambule  
+Aux parfums s'évadant.  
 
-En fraîche volupté,
-
-Chair claire : velouté,
-
-Caresse d'espérance.
-
- \
-Mordre de chaque dent :
-
-Ta douceur s'acidule,
-
-Abeille noctambule
-
-Aux parfums s'évadant.
-
- \
-Puis ton cœur s'ensoleille :
-
-Noyau, décor perdu,
-
-Et c'est toi qu'aurait dû
-
-Cueillir Eve, merveille !
+Puis ton cœur s'ensoleille :  
+Noyau, décor perdu,  
+Et c'est toi qu'aurait dû  
+Cueillir Eve, merveille !  

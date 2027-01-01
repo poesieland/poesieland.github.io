@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Si tu me vends du rêve
+Si tu me vends du rêve  
+Je l'achète à prix d'or  
+Car la nuit sera brève  
+Quand le monde s'endort.  
 
-Je l'achète à prix d'or
+Si tu me vends ton âme  
+Je l'achète comptant,  
+Car unique est la flamme,  
+Pour moi tu comptes tant.  
 
-Car la nuit sera brève
-
-Quand le monde s'endort.
-
- \
-Si tu me vends ton âme
-
-Je l'achète comptant,
-
-Car unique est la flamme,
-
-Pour moi tu comptes tant.
-
- \
-Jamais de marchandage
-
-Pour me vendre ton coeur,
-
-Et nul frais de courtage,
-
-L'amour gratuit vainqueur.
+Jamais de marchandage  
+Pour me vendre ton coeur,  
+Et nul frais de courtage,  
+L'amour gratuit vainqueur.  

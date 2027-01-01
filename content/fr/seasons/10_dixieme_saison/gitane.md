@@ -10,50 +10,30 @@ acrostiche = "Laisse les mots chanter"
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Laisse les mots chanter  
+Au jour qui décline,  
+Il se meurt, enchanté  
+Sur la colline.  
 
-Laisse les mots chanter
+Souviens-toi de rêver,  
+Etrange nuit belle,  
+Laisse-la te sauver  
+En toi rebelle.  
 
-Au jour qui décline,
+Sacrement dans ton cœur,  
+Murmure d'étoile  
+Oses-tu le bonheur ?  
+Tiens-le sans voile.  
 
-Il se meurt, enchanté
+Sauras-tu l'essentiel  
+Comme folle danse  
+Hurle l'arc-en-ciel  
+Au songe : errance.  
 
-Sur la colline.
-
- \
-Souviens-toi de rêver,
-
-Etrange nuit belle,
-
-Laisse-la te sauver
-
-En toi rebelle.
-
- \
-Sacrement dans ton cœur,
-
-Murmure d'étoile
-
-Oses-tu le bonheur ?
-
-Tiens-le sans voile.
-
- \
-Sauras-tu l'essentiel
-
-Comme folle danse
-
-Hurle l'arc-en-ciel
-
-Au songe : errance.
-
- \
-N'oublie un chant gitan
-
-Transmis de mémoire.
-
-Et la route t'attend
-
-Répond l'histoire.
+N'oublie un chant gitan  
+Transmis de mémoire.  
+Et la route t'attend  
+Répond l'histoire.  
 
 {{% callout style="primary" %}}
 Acrostiche : Laisse les mots chanter.

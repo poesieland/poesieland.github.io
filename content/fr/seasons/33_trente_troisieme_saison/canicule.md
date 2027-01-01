@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel s'immacule
+Le ciel s'immacule  
+D'un éclat mordant,  
+L'infini recule,  
+Qui sera perdant ?  
 
-D'un éclat mordant,
+Le ciel s'illumine,  
+Soleil ricanant,  
+Tant le bleu culmine,  
+C'est l'été crânant.  
 
-L'infini recule,
-
-Qui sera perdant ?
-
- \
-Le ciel s'illumine,
-
-Soleil ricanant,
-
-Tant le bleu culmine,
-
-C'est l'été crânant.
-
- \
-Le ciel se pavane,
-
-Tyran sans douceur,
-
-Et doucement fane
-
-Nature, ma soeur.
+Le ciel se pavane,  
+Tyran sans douceur,  
+Et doucement fane  
+Nature, ma soeur.  

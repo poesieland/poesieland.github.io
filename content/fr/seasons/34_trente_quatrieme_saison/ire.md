@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Irrémédiable,
+Irrémédiable,  
+Tout est perdu,  
+Quel est le diable  
+Qui prit son dû ?  
 
-Tout est perdu,
+Ire divine,  
+Là, depuis juin,  
+Si je devine,  
+Elle ira loin ?  
 
-Quel est le diable
-
-Qui prit son dû ?
-
- \
-Ire divine,
-
-Là, depuis juin,
-
-Si je devine,
-
-Elle ira loin ?
-
- \
-Inarrêtable
-
-L'enfer venu
-
-Cartes sur table
-
-Ricaner, nu.
+Inarrêtable  
+L'enfer venu  
+Cartes sur table  
+Ricaner, nu.  

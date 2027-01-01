@@ -9,32 +9,20 @@ acrostiche = "Une aube bleue"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Un autre souffle me réveille  
+Né comme jaillit l'opéra,  
+Est-ce le frisson de l'abeille  
+A la fleur qui découvrira  
 
-Un autre souffle me réveille
+Une caresse, aile argentée ?  
+Bénie, une vie au printemps  
+Echappée, évade enchantée  
+Brise aux troublants refrains gitans...  
 
-Né comme jaillit l'opéra,
-
-Est-ce le frisson de l'abeille
-
-A la fleur qui découvrira
-
- \
-Une caresse, aile argentée ?
-
-Bénie, une vie au printemps
-
-Echappée, évade enchantée
-
-Brise aux troublants refrains gitans...
-
- \
-Le monde est bleu dans son mystère
-
-Et renaît quand l'oiseau charmé,
-
-Un merle, chante la lumière
-
-En ce jardin vivace, aimé.
+Le monde est bleu dans son mystère  
+Et renaît quand l'oiseau charmé,  
+Un merle, chante la lumière  
+En ce jardin vivace, aimé.  
 
 {{% callout style="primary" %}}
 Acrostiche : Une aube bleue.

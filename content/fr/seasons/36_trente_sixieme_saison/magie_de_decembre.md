@@ -25,37 +25,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Me crois-tu, je pense à décembre,
+Me crois-tu, je pense à décembre,  
+L'hiver joyeux sans embarras,  
+De l'année un ultime membre  
+Gourmand, festif, qui tend les bras !  
 
-L'hiver joyeux sans embarras,
+Voici cougnous et pains d'épices,  
+Voici régal des yeux aussi,  
+Voici boudins et cent délices,  
+Je goûte à tout, je dis merci !  
 
-De l'année un ultime membre
+Revisités tous les commerces,  
+Si tu te promènes, flonflons,  
+Les rues attractives se bercent  
+Et puis soudain quelques flocons !  
 
-Gourmand, festif, qui tend les bras !
-
- \
-Voici cougnous et pains d'épices,
-
-Voici régal des yeux aussi,
-
-Voici boudins et cent délices,
-
-Je goûte à tout, je dis merci !
-
- \
-Revisités tous les commerces,
-
-Si tu te promènes, flonflons,
-
-Les rues attractives se bercent
-
-Et puis soudain quelques flocons !
-
- \
-Si beau, décembre, un mois magique,
-
-Argenté, doré, rouge, vert,
-
-Tant de scintillance qui pique
-
-Les plus longues des nuits d'hiver !
+Si beau, décembre, un mois magique,  
+Argenté, doré, rouge, vert,  
+Tant de scintillance qui pique  
+Les plus longues des nuits d'hiver !  

@@ -21,19 +21,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'accord s'envole en cuivres dièse
+L'accord s'envole en cuivres dièse  
+Puis tout joyeux quelques flonflons,  
+D'un joli tempo qui m'apaise  
+Eclora valse aux pas plus longs.  
 
-Puis tout joyeux quelques flonflons,
-
-D'un joli tempo qui m'apaise
-
-Eclora valse aux pas plus longs.
-
- \
-Comme il chantait dans l'après-guerre
-
-Le bal musette est revenu,
-
-Rendant jeunesse à ma grand-mère,
-
-Au monde un visage ingénu.
+Comme il chantait dans l'après-guerre  
+Le bal musette est revenu,  
+Rendant jeunesse à ma grand-mère,  
+Au monde un visage ingénu.  

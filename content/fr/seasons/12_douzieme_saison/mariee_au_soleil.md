@@ -10,37 +10,23 @@ acrostiche = "Mariée au soleil"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Mes battements plus forts  
+Avivent leurs espaces,  
+Résonnent quand tu traces  
+Illuminés accords,  
 
-Mes battements plus forts
+Et le piano, les cors,  
+Eclats vifs qui s'embrassent.  
+Alors tu te dépasses,  
+Unis soleil au corps.  
 
-Avivent leurs espaces,
+Sur les accents tu mêles  
+Origine, révèles  
+Le chœur enfui, lointain :  
 
-Résonnent quand tu traces
-
-Illuminés accords,
-
- \
-Et le piano, les cors,
-
-Eclats vifs qui s'embrassent.
-
-Alors tu te dépasses,
-
-Unis soleil au corps.
-
- \
-Sur les accents tu mêles
-
-Origine, révèles
-
-Le chœur enfui, lointain :
-
- \
-En sacre le mirage,
-
-Ivre soleil, matin,
-
-Le chant comme partage.
+En sacre le mirage,  
+Ivre soleil, matin,  
+Le chant comme partage.  
 
 {{% callout style="primary" %}}
 Acrostiche : Mariée au soleil.

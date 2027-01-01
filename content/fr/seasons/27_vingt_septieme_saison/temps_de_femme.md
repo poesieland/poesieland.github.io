@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-A l'orée
+A l'orée  
+De mon coeur,  
+Mijaurée,  
+Aube en choeur.  
 
-De mon coeur,
+Et puis femme,  
+Plein été,  
+Belle dame,  
+Temps prêté.  
 
-Mijaurée,
-
-Aube en choeur.
-
- \
-Et puis femme,
-
-Plein été,
-
-Belle dame,
-
-Temps prêté.
-
- \
-S'il traverse
-
-Elégant,
-
-Soir renverse
-
-Au blanc gant.
+S'il traverse  
+Elégant,  
+Soir renverse  
+Au blanc gant.  

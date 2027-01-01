@@ -9,18 +9,12 @@ acrostiche = "Légère"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Légère comme une plume
-
-Elle s'en va dans la brume
-
-Gaie ou triste, elle ne sait,
-
-Elle rêve puis se tait.
-
-Riant dans l'évanescence
-
-Elle poursuit son errance.
+Légère comme une plume  
+Elle s'en va dans la brume  
+Gaie ou triste, elle ne sait,  
+Elle rêve puis se tait.  
+Riant dans l'évanescence  
+Elle poursuit son errance.  
 
 {{% callout style="primary" %}}
 Acrostiche : Légère.

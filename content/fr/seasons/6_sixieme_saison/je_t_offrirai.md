@@ -8,38 +8,22 @@ tags = [ "1998", "hexasyllabe", "refrain", "amour" ]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Je t'offrirai des roses,  
+Des larmes du désert  
+Pour que nos cœurs éclosent  
+Au murmure ocre-vert...  
 
-Je t'offrirai des roses,
+Je t'offre l'aquarelle  
+Des songes, des parfums  
+Que tu vivras rebelle :  
+Orage aux mots défunts.  
 
-Des larmes du désert
+Je t'offrirai parure  
+L'immensité d'amour  
+Quand le voile, échancrure  
+Berce l'onde du jour.  
 
-Pour que nos cœurs éclosent
-
-Au murmure ocre-vert...
-
- \
-Je t'offre l'aquarelle
-
-Des songes, des parfums
-
-Que tu vivras rebelle :
-
-Orage aux mots défunts.
-
- \
-Je t'offrirai parure
-
-L'immensité d'amour
-
-Quand le voile, échancrure
-
-Berce l'onde du jour.
-
- \
-Je t'offre au vent de sable
-
-Nuit, brûlante blancheur,
-
-Modèle d'incréable,
-
-De passion, bonheur !
+Je t'offre au vent de sable  
+Nuit, brûlante blancheur,  
+Modèle d'incréable,  
+De passion, bonheur !  

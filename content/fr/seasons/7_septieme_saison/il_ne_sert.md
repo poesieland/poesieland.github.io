@@ -9,23 +9,15 @@ acrostiche = "Il ne sert"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Il ne sert à rien de rêver  
+La saison bercée en étrenne  
+Nouée au temps qui n'est plus mienne,  
+Elle, l'oubli doit l'enlever.  
 
-Il ne sert à rien de rêver
-
-La saison bercée en étrenne
-
-Nouée au temps qui n'est plus mienne,
-
-Elle, l'oubli doit l'enlever.
-
- \
-Silence, ombres, injures folles,
-
-En mes deux mains je clos mon cœur
-
-Rouvert d'un mot, le tentateur,
-
-Troublantes pages trop frivoles.
+Silence, ombres, injures folles,  
+En mes deux mains je clos mon cœur  
+Rouvert d'un mot, le tentateur,  
+Troublantes pages trop frivoles.  
 
 {{% callout style="primary" %}}
 Acrostiche : Il ne sert.

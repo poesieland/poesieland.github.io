@@ -20,29 +20,17 @@ wordcloud = """
 Septembre amène emporte image
 soleil mois août carbonisa"""
 +++
+Septembre qui s'amène emporte mon image,  
+Le soleil encor chaud caresse les bois verts  
+Et le vieux promeneur au gré du paysage  
+Sait que bientôt viendront les longs rudes hivers.  
 
-Septembre qui s'amène emporte mon image,
+Mais aujourd'hui les cours réparent la morsure  
+Du soleil du mois d'août qui les carbonisa,  
+Et la pluie en beauté met une note pure  
+Dans le jardinet bleu tout près de la villa.  
 
-Le soleil encor chaud caresse les bois verts
-
-Et le vieux promeneur au gré du paysage
-
-Sait que bientôt viendront les longs rudes hivers.
-
- \
-Mais aujourd'hui les cours réparent la morsure
-
-Du soleil du mois d'août qui les carbonisa,
-
-Et la pluie en beauté met une note pure
-
-Dans le jardinet bleu tout près de la villa.
-
- \
-L'automne et ses couleurs en grande symphonie
-
-Se dévoilent, furtifs, au détour d'un chemin,
-
-La forêt s'enveloppe, accueille l'harmonie
-
-Où la feuille rêveuse atterrira demain.
+L'automne et ses couleurs en grande symphonie  
+Se dévoilent, furtifs, au détour d'un chemin,  
+La forêt s'enveloppe, accueille l'harmonie  
+Où la feuille rêveuse atterrira demain.  

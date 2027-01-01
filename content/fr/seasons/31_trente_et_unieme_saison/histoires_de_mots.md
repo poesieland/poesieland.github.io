@@ -21,55 +21,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots tabous,
+Les mots tabous,  
+Les mots à dire,  
+Par petits bouts  
+Pour tout prédire.  
 
-Les mots à dire,
+Les mots des morts,  
+Les mots-mémoires,  
+Et sans remords,  
+Et cent histoires.  
 
-Par petits bouts
+Les mots pêchus,  
+Les mots qui croquent,  
+Les mots déchus,  
+Les mots qui choquent.  
 
-Pour tout prédire.
+Les mots rieurs,  
+Les mots qui louchent,  
+Mots marieurs,  
+Les mots qui douchent.  
 
- \
-Les mots des morts,
+Les mots vantés,  
+Les mots sincères,  
+Les mots hantés,  
+Les mots qui serrent.  
 
-Les mots-mémoires,
-
-Et sans remords,
-
-Et cent histoires.
-
- \
-Les mots pêchus,
-
-Les mots qui croquent,
-
-Les mots déchus,
-
-Les mots qui choquent.
-
- \
-Les mots rieurs,
-
-Les mots qui louchent,
-
-Mots marieurs,
-
-Les mots qui douchent.
-
- \
-Les mots vantés,
-
-Les mots sincères,
-
-Les mots hantés,
-
-Les mots qui serrent.
-
- \
-Voici, finauds,
-
-Mots qui racontent,
-
-Les mots finaux
-
-Comme des contes.
+Voici, finauds,  
+Mots qui racontent,  
+Les mots finaux  
+Comme des contes.  

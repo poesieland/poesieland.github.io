@@ -10,32 +10,20 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "1er mai : Fête du Travail" ]
 +++
+Parfum berceau de blanc  
+Aux clochettes légères  
+Rêveuses, printanières  
+Flûtées : un chœur troublant  
 
-Parfum berceau de blanc
+Uni : saison qui t'offre  
+Merveilleux bouquet vif.  
+Muguet au frêle esquif :  
+Un vase sur le coffre  
 
-Aux clochettes légères
-
-Rêveuses, printanières
-
-Flûtées : un chœur troublant
-
- \
-Uni : saison qui t'offre
-
-Merveilleux bouquet vif.
-
-Muguet au frêle esquif :
-
-Un vase sur le coffre
-
- \
-Garde la tige au frais.
-
-Une effluve s'envole
-
-En frémissante obole
-
-Trois brins que je t'offrais.
+Garde la tige au frais.  
+Une effluve s'envole  
+En frémissante obole  
+Trois brins que je t'offrais.  
 
 {{% callout style="primary" %}}
 Acrostiche : Parfum muguet.

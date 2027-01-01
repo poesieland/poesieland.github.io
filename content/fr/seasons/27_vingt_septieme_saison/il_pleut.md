@@ -19,46 +19,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il pleut,
+Il pleut,  
+Agapes  
+Qui frappent  
+Ciel bleu.  
 
-Agapes
+Riante  
+Est l'eau,  
+Rideau,  
+Criante.  
 
-Qui frappent
+Joyeux  
+Présage,  
+Visage  
+Sans yeux.  
 
-Ciel bleu.
+Froufroutent  
+Jardins  
+Badins  
+Aux gouttes.  
 
- \
-Riante
-
-Est l'eau,
-
-Rideau,
-
-Criante.
-
- \
-Joyeux
-
-Présage,
-
-Visage
-
-Sans yeux.
-
- \
-Froufroutent
-
-Jardins
-
-Badins
-
-Aux gouttes.
-
- \
-Turbo
-
-L'eau vive
-
-Ravive
-
-Jour beau.
+Turbo  
+L'eau vive  
+Ravive  
+Jour beau.  

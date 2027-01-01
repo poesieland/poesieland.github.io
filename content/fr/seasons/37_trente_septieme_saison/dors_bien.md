@@ -23,22 +23,15 @@ acrostiche: Dors bien
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dors, innocente étoile brille
+Dors, innocente étoile brille  
+Offerte sur un ciel clément,  
+Rêve, douce petite fille,  
+S'il suffisait, tu sais, vraiment...  
 
-Offerte sur un ciel clément,
-
-Rêve, douce petite fille,
-
-S'il suffisait, tu sais, vraiment...
-
- \
-Bercée, un soupir à l'orée
-
-Imaginaire d'un chemin
-
-Etoilé, ton âme dorée
-
-Nouvelle, ira plus loin demain.
+Bercée, un soupir à l'orée  
+Imaginaire d'un chemin  
+Etoilé, ton âme dorée  
+Nouvelle, ira plus loin demain.  
 
 {{% callout style="primary" %}}
 Acrostiche : Dors bien.

@@ -11,38 +11,22 @@ description = "De novembre la trève"
 wordcloud = "novembre trève"
 symbolicDays = [ "11 novembre : Armistice de la Première Guerre mondiale" ]
 +++
+Un clairon solennel  
+D'un seul souffle s'élève,  
+Rituel éternel,  
+De novembre la trève.  
 
-Un clairon solennel
+Rythme d'un coeur qui bat,  
+Chaque note distincte  
+Rappelle le combat,  
+Histoire trop succincte  
 
-D'un seul souffle s'élève,
+De malheurs résumés  
+Quand s'invisibilisent  
+Les souvenirs armés.  
+Les monuments s'enlisent,  
 
-Rituel éternel,
-
-De novembre la trève.
-
- \
-Rythme d'un coeur qui bat,
-
-Chaque note distincte
-
-Rappelle le combat,
-
-Histoire trop succincte
-
- \
-De malheurs résumés
-
-Quand s'invisibilisent
-
-Les souvenirs armés.
-
-Les monuments s'enlisent,
-
- \
-Ordinaires fragments
-
-Sous la mousse et l'argile.
-
-Hélas aux jours déments
-
-La paix reste fragile.
+Ordinaires fragments  
+Sous la mousse et l'argile.  
+Hélas aux jours déments  
+La paix reste fragile.  

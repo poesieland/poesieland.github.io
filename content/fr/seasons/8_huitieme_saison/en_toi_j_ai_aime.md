@@ -9,32 +9,20 @@ acrostiche = "En toi j'ai aimé"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+En toi j'ai retrouvé ce rêve  
+Naïf comme un enfant s'endort,  
+Ton sourire berce la brève  
+Oraison parfumée, accord.  
 
-En toi j'ai retrouvé ce rêve
+Intime l'automne révèle  
+Jeux de musiques, de couleurs  
+Apaisés désormais, douce aile  
+Irradiée en sa pâleur.  
 
-Naïf comme un enfant s'endort,
-
-Ton sourire berce la brève
-
-Oraison parfumée, accord.
-
- \
-Intime l'automne révèle
-
-Jeux de musiques, de couleurs
-
-Apaisés désormais, douce aile
-
-Irradiée en sa pâleur.
-
- \
-A l'heure où les arbres se miment
-
-Il reste un cœur dissimulé,
-
-Mésange aux souffles qui raniment
-
-Etreinte d'un printemps troublé.
+A l'heure où les arbres se miment  
+Il reste un cœur dissimulé,  
+Mésange aux souffles qui raniment  
+Etreinte d'un printemps troublé.  
 
 {{% callout style="primary" %}}
 Acrostiche : En toi j'ai aimé.

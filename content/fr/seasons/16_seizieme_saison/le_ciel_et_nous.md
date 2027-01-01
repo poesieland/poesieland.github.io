@@ -9,32 +9,20 @@ acrostiche = "Le ciel et nous"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le ciel tout clair en cette nuit  
+Egrenait les refrains de l'âme,  
+Cri d'être un homme, être une femme  
+Indispensable ? Au fil d'ennui  
 
-Le ciel tout clair en cette nuit
+Entrelaçons nos jours semblables.  
+Le temps n'a rien bâti de grand,  
+Espace à pas comptés, parent  
+Triste de rêves infaisables.  
 
-Egrenait les refrains de l'âme,
-
-Cri d'être un homme, être une femme
-
-Indispensable ? Au fil d'ennui
-
- \
-Entrelaçons nos jours semblables.
-
-Le temps n'a rien bâti de grand,
-
-Espace à pas comptés, parent
-
-Triste de rêves infaisables.
-
- \
-Nous nous sommes dit... presque rien.
-
-Oui, c'est avouer l'amertume
-
-Unie à l'ombre dans la brume :
-
-Se revoir : un défi vaurien.
+Nous nous sommes dit... presque rien.  
+Oui, c'est avouer l'amertume  
+Unie à l'ombre dans la brume :  
+Se revoir : un défi vaurien.  
 
 {{% callout style="primary" %}}
 Acrostiche : Le ciel et nous.

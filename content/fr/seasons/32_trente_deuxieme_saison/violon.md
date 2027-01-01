@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les violons battent
+Les violons battent  
+Comme des coeurs,  
+Ô, tant de choeurs,  
+Divines lattes !  
 
-Comme des coeurs,
+Puis un solo,  
+Presque des trilles,  
+Voici que brillent  
+Et l'air, et l'eau !  
 
-Ô, tant de choeurs,
-
-Divines lattes !
-
- \
-Puis un solo,
-
-Presque des trilles,
-
-Voici que brillent
-
-Et l'air, et l'eau !
-
- \
-Corde rebelle,
-
-L'art de l'archet,
-
-Voici cachet
-
-D'une âme belle !
+Corde rebelle,  
+L'art de l'archet,  
+Voici cachet  
+D'une âme belle !  

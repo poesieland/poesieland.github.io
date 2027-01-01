@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Et s'il gelait à pierre fendre,
+Et s'il gelait à pierre fendre,  
+Et si ne revenait l'été ?  
+Et si la guerre venait prendre  
+Ordre et justice en la cité ?  
 
-Et si ne revenait l'été ?
+Si la guerre venait détruire  
+Nos rêves de futurs meilleurs,  
+Son âme sombre vient produire  
+Chaos imaginés ailleurs.  
 
-Et si la guerre venait prendre
-
-Ordre et justice en la cité ?
-
- \
-Si la guerre venait détruire
-
-Nos rêves de futurs meilleurs,
-
-Son âme sombre vient produire
-
-Chaos imaginés ailleurs.
-
- \
-Et si ne restaient que des tombes
-
-Et des regrets, et des rumeurs,
-
-Si la guerre de mille bombes
-
-Criait : tu te soumets, ou meurs !
+Et si ne restaient que des tombes  
+Et des regrets, et des rumeurs,  
+Si la guerre de mille bombes  
+Criait : tu te soumets, ou meurs !  

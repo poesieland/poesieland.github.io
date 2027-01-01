@@ -10,32 +10,20 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Paris" ]
 +++
+Un chat si beau me rend visite,  
+Nocturne avec des chaussons blancs,  
+Curieux de voir où j'habite,  
+Humble visiteur à pas lents.  
 
-Un chat si beau me rend visite,
+Ambre du regard en prélude,  
+'Tichat, mon studio t'appartient.  
+Venu tromper la solitude  
+Où le dimanche nous retient.  
 
-Nocturne avec des chaussons blancs,
-
-Curieux de voir où j'habite,
-
-Humble visiteur à pas lents.
-
- \
-Ambre du regard en prélude,
-
-'Tichat, mon studio t'appartient.
-
-Venu tromper la solitude
-
-Où le dimanche nous retient.
-
- \
-Inspiré, ton retour assemble
-
-Simplement nos besoins d'aimer.
-
-Instant magique d'être ensemble,
-
-N'es-tu qu'un chat, pour me charmer ?
+Inspiré, ton retour assemble  
+Simplement nos besoins d'aimer.  
+Instant magique d'être ensemble,  
+N'es-tu qu'un chat, pour me charmer ?  
 
 {{% callout style="primary" %}}
 Acrostiche : Un chat voisin.

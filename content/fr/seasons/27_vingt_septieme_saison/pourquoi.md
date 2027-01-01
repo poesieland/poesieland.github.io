@@ -19,37 +19,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Pourquoi le ciel est gris,
+Pourquoi le ciel est gris,  
+Un jour calme ou tempête ?  
+Pourquoi tu me souris  
+Toujours le coeur en fête ?  
 
-Un jour calme ou tempête ?
+Sans être raisonné  
+Pourquoi le monde change ?  
+Faut-il assaisonner  
+Le bonheur, il se mange ?  
 
-Pourquoi tu me souris
+Pourquoi vit souvenir ?  
+Pourquoi l'enfant babille ?  
+Qui lira l'avenir  
+Dans une simple bille ?  
 
-Toujours le coeur en fête ?
-
- \
-Sans être raisonné
-
-Pourquoi le monde change ?
-
-Faut-il assaisonner
-
-Le bonheur, il se mange ?
-
- \
-Pourquoi vit souvenir ?
-
-Pourquoi l'enfant babille ?
-
-Qui lira l'avenir
-
-Dans une simple bille ?
-
- \
-Pourquoi le ciel attend
-
-Que le temps passe, ondule ?
-
-Pourquoi tu m'aimes tant ?
-
-Pourquoi ? Coeur incrédule !
+Pourquoi le ciel attend  
+Que le temps passe, ondule ?  
+Pourquoi tu m'aimes tant ?  
+Pourquoi ? Coeur incrédule !  

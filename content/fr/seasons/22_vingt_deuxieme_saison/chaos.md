@@ -9,29 +9,17 @@ info = "Métrique variable : 8, 6."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Trop de choses auront changé  
+D'un présent qui bascule  
+Car ton pain blanc tu l'as mangé,  
+On crie, on se bouscule !  
 
-Trop de choses auront changé
+Trop de choses auront vécu,  
+Cherché leur ressemblance,  
+Ils se sont tous botté le cul,  
+Transpercés de leur lance.  
 
-D'un présent qui bascule
-
-Car ton pain blanc tu l'as mangé,
-
-On crie, on se bouscule !
-
- \
-Trop de choses auront vécu,
-
-Cherché leur ressemblance,
-
-Ils se sont tous botté le cul,
-
-Transpercés de leur lance.
-
- \
-Trop de choses auront brisé
-
-Mon âme moribonde,
-
-C'est blanc, c'est noir, mais plus grisé,
-
-Ainsi se perd le monde.
+Trop de choses auront brisé  
+Mon âme moribonde,  
+C'est blanc, c'est noir, mais plus grisé,  
+Ainsi se perd le monde.  

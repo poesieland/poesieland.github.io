@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Toi, la lune, je te demande,
+Toi, la lune, je te demande,  
+N'es-tu donc qu'un double miroir ?  
+Une clarté pâlie amende  
+Ma planète, vaste mouroir.  
 
-N'es-tu donc qu'un double miroir ?
+Dans ma comptine puérile  
+Je grandirai pour te toucher,  
+Toi, la lune, n'es-tu stérile,  
+Que fine poussière et rocher ?  
 
-Une clarté pâlie amende
-
-Ma planète, vaste mouroir.
-
- \
-Dans ma comptine puérile
-
-Je grandirai pour te toucher,
-
-Toi, la lune, n'es-tu stérile,
-
-Que fine poussière et rocher ?
-
- \
-Toi, la lune, je te regarde
-
-Tant que je te vois bouger,
-
-Depuis l'enfance qui s'attarde
-
-Trop de choses auront changé.
+Toi, la lune, je te regarde  
+Tant que je te vois bouger,  
+Depuis l'enfance qui s'attarde  
+Trop de choses auront changé.  

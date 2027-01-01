@@ -9,41 +9,25 @@ acrostiche = "Le secret de l'arbre"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+L'arbre en un murmure d'écorce  
+Est transfiguré sous mes doigts,  
+Ses branches en douceur et force  
+Embrassent nuages en toits  
 
-L'arbre en un murmure d'écorce
+Car il ondule sous la brise,  
+Ravit l'ombre, berce soleil  
+Entre le ciel, la terre éprise...  
+Tais donc tes feuilles de vermeil !  
 
-Est transfiguré sous mes doigts,
+Danseur au faîte de nos rêves,  
+Echelle immense des saisons,  
+Libres tes bras berceaux élèvent,  
+Arbre, tes chants de déraisons !  
 
-Ses branches en douceur et force
-
-Embrassent nuages en toits
-
- \
-Car il ondule sous la brise,
-
-Ravit l'ombre, berce soleil
-
-Entre le ciel, la terre éprise...
-
-Tais donc tes feuilles de vermeil !
-
- \
-Danseur au faîte de nos rêves,
-
-Echelle immense des saisons,
-
-Libres tes bras berceaux élèvent,
-
-Arbre, tes chants de déraisons !
-
- \
-Rires les mots sous tes ramures
-
-Brisent le vent, songe amoureux :
-
-Regarde nos secrets, sculptures,
-
-Etreintes sur ton bois sans yeux.
+Rires les mots sous tes ramures  
+Brisent le vent, songe amoureux :  
+Regarde nos secrets, sculptures,  
+Etreintes sur ton bois sans yeux.  
 
 {{% callout style="primary" %}}
 Acrostiche : Le secret de l'arbre.

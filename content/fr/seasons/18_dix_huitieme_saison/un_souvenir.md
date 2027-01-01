@@ -9,43 +9,23 @@ verseLength = 6
 locations = ["Lorraine"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Un souvenir m'est tendre,
-
-A conter sans attendre :
-
-Mon enfance fuguait
-
-Chaque jour le plus gai,
-
-J'étais petite et douce
-
-Comme une feuille rousse
-
-Et ce fut fancy-fair,
-
-Emotion dans l'air,
-
-Immense répertoire
-
-Répété, de mémoire,
-
-Les textes enchaînés
-
-Histoire des aînés
-
-Qui s'imprime native
-
-Comme courait l'eau vive
-
-Et tournait le moulin.
-
-Un souvenir complaint
-
-L'innocence perdue
-
-D'une rythmique ardue,
-
-J'avais six ou sept ans...
-
-Meilleur de mes printemps.
+Un souvenir m'est tendre,  
+A conter sans attendre :  
+Mon enfance fuguait  
+Chaque jour le plus gai,  
+J'étais petite et douce  
+Comme une feuille rousse  
+Et ce fut fancy-fair,  
+Emotion dans l'air,  
+Immense répertoire  
+Répété, de mémoire,  
+Les textes enchaînés  
+Histoire des aînés  
+Qui s'imprime native  
+Comme courait l'eau vive  
+Et tournait le moulin.  
+Un souvenir complaint  
+L'innocence perdue  
+D'une rythmique ardue,  
+J'avais six ou sept ans...  
+Meilleur de mes printemps.  

@@ -8,38 +8,22 @@ tags = ["nature", "philosophie", "1996", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Tantôt de gros flocons  
+Comme des ailes blanches  
+Tombent en avalanches  
+Aux faces de poupons ;  
 
-Tantôt de gros flocons
+Masquant le paysage  
+Avec une douceur...  
+Serait-ce la candeur  
+Du fond du plus bel âge ?  
 
-Comme des ailes blanches
+Travestissant les lieux,  
+La neige maternelle  
+\- Ô fraîcheur éternelle ! -  
+Tombe du haut des cieux,  
 
-Tombent en avalanches
-
-Aux faces de poupons ;
-
- \
-Masquant le paysage
-
-Avec une douceur...
-
-Serait-ce la candeur
-
-Du fond du plus bel âge ?
-
- \
-Travestissant les lieux,
-
-La neige maternelle
-
-\- Ô fraîcheur éternelle ! -
-
-Tombe du haut des cieux,
-
- \
-Bien semblable à la femme
-
-Qui fait redécouvrir
-
-L'indicible plaisir
-
-D'avoir d'un enfant l'âme.
+Bien semblable à la femme  
+Qui fait redécouvrir  
+L'indicible plaisir  
+D'avoir d'un enfant l'âme.  

@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Estival
+Estival  
+En octobre,  
+Festival  
+Gai, pas sobre.  
 
-En octobre,
+Fabuleux  
+Décalage,  
+Tout de bleus,  
+Gai, volage.  
 
-Festival
-
-Gai, pas sobre.
-
- \
-Fabuleux
-
-Décalage,
-
-Tout de bleus,
-
-Gai, volage.
-
- \
-Demain, sot
-
-Qui s'esquive,
-
-Gai, le saut
-
-Hors d'estive.
+Demain, sot  
+Qui s'esquive,  
+Gai, le saut  
+Hors d'estive.  

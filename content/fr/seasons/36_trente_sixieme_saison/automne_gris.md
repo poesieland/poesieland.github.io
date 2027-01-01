@@ -21,37 +21,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-On dirait que l'hiver
+On dirait que l'hiver  
+D'un souffle qui se fige...  
+Quel tableau je m'inflige  
+Alors qu'il reste vert ?  
 
-D'un souffle qui se fige...
+On dit qu'il prend la pose  
+Le mystère automnal,  
+Passage peu banal :  
+Peintre ne se repose !  
 
-Quel tableau je m'inflige
+Souffle de la saison  
+Chaque jour un peu danse,  
+Aujourd'hui décadence  
+Fera perdre raison.  
 
-Alors qu'il reste vert ?
-
- \
-On dit qu'il prend la pose
-
-Le mystère automnal,
-
-Passage peu banal :
-
-Peintre ne se repose !
-
- \
-Souffle de la saison
-
-Chaque jour un peu danse,
-
-Aujourd'hui décadence
-
-Fera perdre raison.
-
- \
-De ta couleur éprise
-
-Mon automne acculé
-
-Quand désarticulé
-
-Le ciel dit l'onde grise.
+De ta couleur éprise  
+Mon automne acculé  
+Quand désarticulé  
+Le ciel dit l'onde grise.  

@@ -8,38 +8,22 @@ tags = ["philosophie", "nature", "2025", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Rôde, brouillard  
+Planant, tout danse !  
+Au coeur trouillard  
+Folle imprudence !  
 
-Rôde, brouillard
+C'est un reflet  
+Sur le qui-vive,  
+Un camouflet :  
+Ni lac ni rive !  
 
-Planant, tout danse !
+L'air distordu  
+Sans plus limite,  
+Un rire indu  
+Sait où j'habite !  
 
-Au coeur trouillard
-
-Folle imprudence !
-
- \
-C'est un reflet
-
-Sur le qui-vive,
-
-Un camouflet :
-
-Ni lac ni rive !
-
- \
-L'air distordu
-
-Sans plus limite,
-
-Un rire indu
-
-Sait où j'habite !
-
- \
-Tout en coton
-
-Jambes et souffle,
-
-C'est ton sur ton,
-
-Tout se camoufle !
+Tout en coton  
+Jambes et souffle,  
+C'est ton sur ton,  
+Tout se camoufle !  

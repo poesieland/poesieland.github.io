@@ -21,46 +21,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Estival
+Estival  
+C'est l'automne  
+Sans rival,  
+Qui s'étonne ?  
 
-C'est l'automne
+Un assaut  
+Puis s'esquive,  
+L'été sot  
+Bleu dérive.  
 
-Sans rival,
+Tout a fin  
+Débonnaire  
+D'un parfum  
+Quaternaire.  
 
-Qui s'étonne ?
+Excessif  
+Comme un rêve  
+Soleil vif  
+Puis s'enlève.  
 
- \
-Un assaut
-
-Puis s'esquive,
-
-L'été sot
-
-Bleu dérive.
-
- \
-Tout a fin
-
-Débonnaire
-
-D'un parfum
-
-Quaternaire.
-
- \
-Excessif
-
-Comme un rêve
-
-Soleil vif
-
-Puis s'enlève.
-
- \
-Deux saisons :
-
-Même danse,
-
-Horizons
-
-En cadence.
+Deux saisons :  
+Même danse,  
+Horizons  
+En cadence.  

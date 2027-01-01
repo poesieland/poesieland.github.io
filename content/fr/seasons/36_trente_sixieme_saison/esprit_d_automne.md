@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-En jaune et gris
+En jaune et gris  
+Voici contraste,  
+L'automne au prix  
+De tant de faste !  
 
-Voici contraste,
+Sans y toucher  
+Comme une idole  
+Pour approcher  
+En farandole  
 
-L'automne au prix
+L'éternité...  
+Le soupir glose  
+Sur la cité,  
+L'esprit s'appose  
 
-De tant de faste !
-
- \
-Sans y toucher
-
-Comme une idole
-
-Pour approcher
-
-En farandole
-
- \
-L'éternité...
-
-Le soupir glose
-
-Sur la cité,
-
-L'esprit s'appose
-
- \
-En longs discours,
-
-Feuilles échues,
-
-Rêves si courts,
-
-Heures déchues !
+En longs discours,  
+Feuilles échues,  
+Rêves si courts,  
+Heures déchues !  

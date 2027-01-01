@@ -19,20 +19,12 @@ description = "Voici janvier pâle et frileux"
 wordcloud = "Voici janvier pâle frileux Voici janvier chien galeux Voici janvier frileux pâle"
 symbolicDays = [ "6 janvier : Épiphanie" ]
 +++
+Voici janvier pâle et frileux,  
+Un almanach qui recommence :  
+Dans sa misère et sa démence  
+Voici janvier, ce chien galeux !  
 
-Voici janvier pâle et frileux,
-
-Un almanach qui recommence :
-
-Dans sa misère et sa démence
-
-Voici janvier, ce chien galeux !
-
- \
-Et ma grand-mère a mis son châle,
-
-Lumière : voici les trois rois,
-
-Promesse chasse désarrois,
-
-Voici janvier, frileux et pâle !
+Et ma grand-mère a mis son châle,  
+Lumière : voici les trois rois,  
+Promesse chasse désarrois,  
+Voici janvier, frileux et pâle !  

@@ -27,28 +27,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il se pourrait qu'il pleuve
+Il se pourrait qu'il pleuve  
+Enfin,  
+Terre mise à l'épreuve  
+Sans fin,  
 
-Enfin,
+Les nuages déboulent,  
+Lascifs,  
+Comme passent les foules,  
+Pensifs.  
 
-Terre mise à l'épreuve
-
-Sans fin,
-
- \
-Les nuages déboulent,
-
-Lascifs,
-
-Comme passent les foules,
-
-Pensifs.
-
- \
-Il se pourrait qu'il faille
-
-Aux cieux
-
-Encor livrer bataille
-
-Aux dieux.
+Il se pourrait qu'il faille  
+Aux cieux  
+Encor livrer bataille  
+Aux dieux.  

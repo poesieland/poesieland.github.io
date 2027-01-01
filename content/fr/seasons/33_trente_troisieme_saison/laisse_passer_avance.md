@@ -28,37 +28,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Laisse passer l'été
+Laisse passer l'été  
+Quand ta peau se colore,  
+Si l'amour t'a jeté,  
+Vis, avance, et n'implore !  
 
-Quand ta peau se colore,
+Et si ton coeur brisé  
+Chante aux feuilles d'automne  
+Laisse-le s'iriser,  
+Avance, et puis frissonne !  
 
-Si l'amour t'a jeté,
+Laisse passer l'hiver...  
+Embuscade, le doute !  
+Avance vers le vert,  
+Avance et fais ta route !  
 
-Vis, avance, et n'implore !
-
- \
-Et si ton coeur brisé
-
-Chante aux feuilles d'automne
-
-Laisse-le s'iriser,
-
-Avance, et puis frissonne !
-
- \
-Laisse passer l'hiver...
-
-Embuscade, le doute !
-
-Avance vers le vert,
-
-Avance et fais ta route !
-
- \
-Laisse jusqu'au printemps,
-
-L'amour suivant révèle,
-
-Avance, et puis le temps
-
-Doucement renouvelle.
+Laisse jusqu'au printemps,  
+L'amour suivant révèle,  
+Avance, et puis le temps  
+Doucement renouvelle.  

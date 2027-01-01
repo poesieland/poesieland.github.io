@@ -24,37 +24,22 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "Vers le 22 septembre : Équinoxe d'automne"
 ---
-Est-ce un second printemps
+Est-ce un second printemps  
+Aujourd'hui qui s'impose ?  
+De beaux jours incitants,  
+La descente sur pause.  
 
-Aujourd'hui qui s'impose ?
+Tendre frère automnal,  
+Saison que je préfère,  
+Pourquoi demain banal  
+Viendras-tu tout défaire ?  
 
-De beaux jours incitants,
+Frère automne, voyeur,  
+Reverdi, paradoxe,  
+Retour à l'envoyeur :  
+Dépasser l'équinoxe.  
 
-La descente sur pause.
-
- \
-Tendre frère automnal,
-
-Saison que je préfère,
-
-Pourquoi demain banal
-
-Viendras-tu tout défaire ?
-
- \
-Frère automne, voyeur,
-
-Reverdi, paradoxe,
-
-Retour à l'envoyeur :
-
-Dépasser l'équinoxe.
-
- \
-Frère automne, festin
-
-De ta fausse flamme, elle
-
-Entrave le destin
-
-Quand ton rire s'emmêle.
+Frère automne, festin  
+De ta fausse flamme, elle  
+Entrave le destin  
+Quand ton rire s'emmêle.  

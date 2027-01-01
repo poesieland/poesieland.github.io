@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Comme la vague lèche
+Comme la vague lèche  
+D'une insatiable faim  
+Le ressac bat en brèche  
+Lignes de sable fin.  
 
-D'une insatiable faim
+Comme l'arbre s'efforce  
+De croître et d'assagir  
+Dessin sur son écorce  
+Qu'as-tu fait pour agir ?  
 
-Le ressac bat en brèche
+Comme le temps prospère  
+Que laisses-tu demain ?  
+A l'ombre de ton père  
+Qu'as-tu fait de ta main ?  
 
-Lignes de sable fin.
-
- \
-Comme l'arbre s'efforce
-
-De croître et d'assagir
-
-Dessin sur son écorce
-
-Qu'as-tu fait pour agir ?
-
- \
-Comme le temps prospère
-
-Que laisses-tu demain ?
-
-A l'ombre de ton père
-
-Qu'as-tu fait de ta main ?
-
- \
-Un jour dans le silence
-
-Paisible et mérité
-
-Quels sont ton fer de lance
-
-Et ta postérité ?
+Un jour dans le silence  
+Paisible et mérité  
+Quels sont ton fer de lance  
+Et ta postérité ?  

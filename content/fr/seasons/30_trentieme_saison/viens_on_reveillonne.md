@@ -22,37 +22,22 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "31 décembre : Saint-Sylvestre"
 ---
-Viens, on réveillonne,
+Viens, on réveillonne,  
+On s'enivrera,  
+De satin, rayonne,  
+Valse emportera.  
 
-On s'enivrera,
+Viens comme on s'enivre  
+De nouveau récit,  
+On ferme le livre,  
+On lui dit merci.  
 
-De satin, rayonne,
+Toutes nos agapes  
+Avant l'an nouveau,  
+Les promesses frappent,  
+Peut-être caveau.  
 
-Valse emportera.
-
- \
-Viens comme on s'enivre
-
-De nouveau récit,
-
-On ferme le livre,
-
-On lui dit merci.
-
- \
-Toutes nos agapes
-
-Avant l'an nouveau,
-
-Les promesses frappent,
-
-Peut-être caveau.
-
- \
-Viens, enchanteresse
-
-Et roi des forêts,
-
-Douzième coup presse
-
-Et nous voici prêts.
+Viens, enchanteresse  
+Et roi des forêts,  
+Douzième coup presse  
+Et nous voici prêts.  

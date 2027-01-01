@@ -9,47 +9,27 @@ info = "Métrique variable : 6, 2"
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Marcher vers le soleil  
+Si pâle  
+Quand l'hiver est vermeil,  
+Chorale  
 
-Marcher vers le soleil
+Des oiseaux pas partis :  
+Volètent !  
+Avant que planent nuits  
+Violettes.  
 
-Si pâle
+Les jours déroulent leur  
+Antienne  
+Pour qu'aucune couleur  
+Ne tienne !  
 
-Quand l'hiver est vermeil,
+Et serait ma photo  
+Si terne,  
+La nuit tombe bientôt  
+En berne.  
 
-Chorale
-
- \
-Des oiseaux pas partis :
-
-Volètent !
-
-Avant que planent nuits
-
-Violettes.
-
- \
-Les jours déroulent leur
-
-Antienne
-
-Pour qu'aucune couleur
-
-Ne tienne !
-
- \
-Et serait ma photo
-
-Si terne,
-
-La nuit tombe bientôt
-
-En berne.
-
- \
-Transposé, mon pas vers
-
-Ma mère,
-
-Promenade-univers,
-
-Chimère.
+Transposé, mon pas vers  
+Ma mère,  
+Promenade-univers,  
+Chimère.  

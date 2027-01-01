@@ -9,23 +9,15 @@ info = "Reprise du premier vers d'un [poème de la vingt-troisième saison](../2
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le soir descend,  
+On se prépare,  
+Appel pressant,  
+Bleu se dépare.  
 
-Le soir descend,
-
-On se prépare,
-
-Appel pressant,
-
-Bleu se dépare.
-
- \
-Reflets au mur,
-
-Couleur charnelle,
-
-Le soir est mûr
-
-En sa prunelle.
+Reflets au mur,  
+Couleur charnelle,  
+Le soir est mûr  
+En sa prunelle.  
 
 {{% callout style="primary" %}}
 Reprise du premier vers d'un [poème de la vingt-troisième saison](../23_vingt_troisieme_saison/le_temps_du_soir).

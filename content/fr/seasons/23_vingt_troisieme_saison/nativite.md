@@ -9,29 +9,17 @@ verseLength = 2
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "24 et 25 décembre : (Réveillon de) Noël" ]
 +++
+La nuit  
+Si belle,  
+Minuit,  
+C'est elle !  
 
-La nuit
+Tout droit  
+La crèche  
+Au froid  
+Si fraîche.  
 
-Si belle,
-
-Minuit,
-
-C'est elle !
-
- \
-Tout droit
-
-La crèche
-
-Au froid
-
-Si fraîche.
-
- \
-Joyeux
-
-Message
-
-Aux yeux
-
-Du sage !
+Joyeux  
+Message  
+Aux yeux  
+Du sage !  

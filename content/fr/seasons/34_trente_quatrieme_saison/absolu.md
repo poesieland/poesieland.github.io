@@ -24,28 +24,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Filant droit vers la tombe
+Filant droit vers la tombe  
+L'été sans repentir,  
+Nulle goutte il ne tombe,  
+On ne va se mentir,  
 
-L'été sans repentir,
+Aride, la Faucheuse  
+Aux sables infinis  
+Ricane, bienheureuse,  
+Et nous, on est finis !  
 
-Nulle goutte il ne tombe,
-
-On ne va se mentir,
-
- \
-Aride, la Faucheuse
-
-Aux sables infinis
-
-Ricane, bienheureuse,
-
-Et nous, on est finis !
-
- \
-Filant droit vers l'abîme
-
-Les déserts absolus
-
-Rêvent d'un monde ultime
-
-Où nul vivant n'est plus.
+Filant droit vers l'abîme  
+Les déserts absolus  
+Rêvent d'un monde ultime  
+Où nul vivant n'est plus.  

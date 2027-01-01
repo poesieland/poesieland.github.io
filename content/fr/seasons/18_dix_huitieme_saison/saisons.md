@@ -28,31 +28,20 @@ verseLength: 8
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: "Est-ce un automne, est-ce un printemps / Qui dans mon coeur se renouvelle ?"
 ---
-Est-ce un automne, est-ce un printemps
+Est-ce un automne, est-ce un printemps  
+Qui dans mon coeur se renouvelle ?  
+Je n'ai pas vu passer le temps  
+Et la saison se fait plus belle.  
 
-Qui dans mon coeur se renouvelle ?
+Est-ce un hiver, est-ce un été  
+Engluant l'air dans leur bohème,  
+Trop d'incertitude a jeté  
+Hors de mon rêve leur extrême.  
 
-Je n'ai pas vu passer le temps
-
-Et la saison se fait plus belle.
-
- \
-Est-ce un hiver, est-ce un été
-
-Engluant l'air dans leur bohème,
-
-Trop d'incertitude a jeté
-
-Hors de mon rêve leur extrême.
-
- \
-L'indiscernable s'anima
-
-Dans chaque ressenti, c'est vivre
-
-Intenses phases du climat,
-
-Ainsi m'attache et me délivre.
+L'indiscernable s'anima  
+Dans chaque ressenti, c'est vivre  
+Intenses phases du climat,  
+Ainsi m'attache et me délivre.  
 
 {{% callout style="primary" %}}
 Vers [les poèmes qui évoquent les quatre saisons](../../tags/saisons/_index#les-quatre-saisons-).

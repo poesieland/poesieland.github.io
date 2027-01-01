@@ -11,49 +11,29 @@ pictures = ["2024"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le chat surveille  
+L'insecte au sol :  
+Reprends ton vol  
+Que je m'éveille !  
 
-Le chat surveille
+Le chat posé  
+S'étire et baille,  
+Très reposé,  
+Regard canaille.  
 
-L'insecte au sol :
+Changé soudain  
+Le chat s'active,  
+File au lointain :  
+Le soir arrive !  
 
-Reprends ton vol
+En éclairs d'or  
+Drôle de diode,  
+Félin accord,  
+C'est la période.  
 
-Que je m'éveille !
-
- \
-Le chat posé
-
-S'étire et baille,
-
-Très reposé,
-
-Regard canaille.
-
- \
-Changé soudain
-
-Le chat s'active,
-
-File au lointain :
-
-Le soir arrive !
-
- \
-En éclairs d'or
-
-Drôle de diode,
-
-Félin accord,
-
-C'est la période.
-
- \
-Vite passé
-
-Par l'antichambre
-
-Un chat pressé :
-
-Voici septembre.
+Vite passé  
+Par l'antichambre  
+Un chat pressé :  
+Voici septembre.  
 
 {{< figure src="/images/vie_de_chat_21_0.jpg" title="2024" caption="En août" >}}

@@ -10,23 +10,15 @@ acrostiche = "L'amor e tu"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Là, tu ne sais pas encor,  
+A travers le vent son râle,  
+Mis doucement, un pétale  
+Ô s'échappe, flore à mort  
 
-Là, tu ne sais pas encor,
-
-A travers le vent son râle,
-
-Mis doucement, un pétale
-
-Ô s'échappe, flore à mort
-
- \
-Rejoignant l'oiseau, l'immense
-
-Etreinte ciel, terre, bis
-
-Trace d'un parfum, l'ibis
-
-Unique cueille l'essence.
+Rejoignant l'oiseau, l'immense  
+Etreinte ciel, terre, bis  
+Trace d'un parfum, l'ibis  
+Unique cueille l'essence.  
 
 {{% callout style="primary" %}}
 "L'amour et toi" en portugais, reprise du titre d'une chanson.

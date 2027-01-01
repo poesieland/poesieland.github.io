@@ -17,47 +17,27 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "C'est un jour / De novembre / Sans ajour"
 wordcloud = "jour novembre ajour"
 +++
+Il fait nuit  
+D'un ciel triste,  
+Lent ennui  
+Qui persiste.  
 
-Il fait nuit
+Sombre et gris  
+Tout est morne,  
+De ses bris  
+Pluie écorne !  
 
-D'un ciel triste,
+Sans attrait  
+Le ciel fume  
+D'un long trait,  
+Presque brume.  
 
-Lent ennui
+C'est un jour  
+De novembre  
+Sans ajour,  
+Antichambre  
 
-Qui persiste.
-
- \
-Sombre et gris
-
-Tout est morne,
-
-De ses bris
-
-Pluie écorne !
-
- \
-Sans attrait
-
-Le ciel fume
-
-D'un long trait,
-
-Presque brume.
-
- \
-C'est un jour
-
-De novembre
-
-Sans ajour,
-
-Antichambre
-
- \
-De ces temps
-
-Qui ruminent
-
-Airs partants,
-
-Sombres mines.
+De ces temps  
+Qui ruminent  
+Airs partants,  
+Sombres mines.  

@@ -9,29 +9,17 @@ info = "Métrique variable : 3, 2."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sous le toit  
+Soupente  
+Rêve à toi  
+Rampante.  
 
-Sous le toit
+La clameur  
+S'avive,  
+Ciel d'humeur  
+Si vive !  
 
-Soupente
-
-Rêve à toi
-
-Rampante.
-
- \
-La clameur
-
-S'avive,
-
-Ciel d'humeur
-
-Si vive !
-
- \
-C'est Paris
-
-Peut-être,
-
-Je souris :
-
-Fenêtre !
+C'est Paris  
+Peut-être,  
+Je souris :  
+Fenêtre !  

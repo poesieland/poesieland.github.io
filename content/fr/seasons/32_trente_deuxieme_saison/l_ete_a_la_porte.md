@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Virevoltent
+Virevoltent  
+Moucherons,  
+Désinvoltes,  
+Jouent aux troncs.  
 
-Moucherons,
+Babillages  
+Au soleil  
+Des feuillages  
+Sans pareil.  
 
-Désinvoltes,
-
-Jouent aux troncs.
-
- \
-Babillages
-
-Au soleil
-
-Des feuillages
-
-Sans pareil.
-
- \
-Tombe pluche,
-
-Volupté,
-
-C'est à l'huche
-
-Tôt l'été.
+Tombe pluche,  
+Volupté,  
+C'est à l'huche  
+Tôt l'été.  

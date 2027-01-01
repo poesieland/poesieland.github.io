@@ -9,47 +9,27 @@ info = "Métrique variable : 6, 2."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Il se pourrait qu'il pleuve  
+Encor,  
+Pluvinerie ou fleuve,  
+Accord !  
 
-Il se pourrait qu'il pleuve
+Pour abreuver le monde  
+Meurtri  
+Qui pleure à l'heure blonde,  
+Contrit !  
 
-Encor,
+Il se pourrait qu'il tonne  
+Sans fin  
+Dans l'été qui s'étonne  
+Enfin !  
 
-Pluvinerie ou fleuve,
+Il se pourrait qu'il lâche  
+Le ciel  
+Au monde qui se fâche,  
+Ô fiel !  
 
-Accord !
-
- \
-Pour abreuver le monde
-
-Meurtri
-
-Qui pleure à l'heure blonde,
-
-Contrit !
-
- \
-Il se pourrait qu'il tonne
-
-Sans fin
-
-Dans l'été qui s'étonne
-
-Enfin !
-
- \
-Il se pourrait qu'il lâche
-
-Le ciel
-
-Au monde qui se fâche,
-
-Ô fiel !
-
- \
-Il se pourrait qu'il flaire
-
-Puissant
-
-Le monde sans repère
-
-Bruissant.
+Il se pourrait qu'il flaire  
+Puissant  
+Le monde sans repère  
+Bruissant.  

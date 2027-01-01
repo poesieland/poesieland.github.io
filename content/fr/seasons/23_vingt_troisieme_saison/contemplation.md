@@ -11,24 +11,16 @@ info = """
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+De tes soucis pose valise,  
+Contemple avec moi l'éclat doux  
+Comme un murmure vocalise  
+D'un hiver gai dans son redoux.  
 
-De tes soucis pose valise,
-
-Contemple avec moi l'éclat doux
-
-Comme un murmure vocalise
-
-D'un hiver gai dans son redoux.
-
- \
-Dans l'air plus vif l'orgue des arbres
-
-Et brindille perle cristal,
-
-Des troncs d'acajous et de marbres,
-
-Vois avec moi rêve natal.
+Dans l'air plus vif l'orgue des arbres  
+Et brindille perle cristal,  
+Des troncs d'acajous et de marbres,  
+Vois avec moi rêve natal.  
 
 {{% callout style="primary" %}}
-{{% include "../../includes/l_orgue_des_arbres" hidefirstheading %}}
+{{% include "../../includes/l_orgue_des_arbres" hidefirstheading %}}.
 {{% /callout %}}

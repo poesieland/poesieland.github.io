@@ -9,18 +9,12 @@ acrostiche = "Il faro"
 verseLength = 14
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Illuminé le phare au cœur de la nuit douce, belle
-
-Lance le chant de l'ancien monde en son faisceau rebelle...
-
-Fuir pour pouvoir renaître un jour au-delà du péché,
-
-Atteindre l'immortelle aurore où l'arbre desséché
-
-Reverdira comme une étrave entre rochers et vent,
-
-Ô le temps change ombre en verre et brise un phare au levant...
+Illuminé le phare au cœur de la nuit douce, belle  
+Lance le chant de l'ancien monde en son faisceau rebelle...  
+Fuir pour pouvoir renaître un jour au-delà du péché,  
+Atteindre l'immortelle aurore où l'arbre desséché  
+Reverdira comme une étrave entre rochers et vent,  
+Ô le temps change ombre en verre et brise un phare au levant...  
 
 {{% callout style="primary" %}}
 Acrostiche : Il faro.

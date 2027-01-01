@@ -20,17 +20,12 @@ acrostiche: Trèfle
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Tapis tout frais dans les étés brûlants,
-
-Rond de ta feuille à tes pompons tout blancs
-
-Et je m'assied pour chercher quatre lobes
-
-Fragiles quand les ombres se dérobent.
-
-Là ! J'ai trouvé ! Pour moi chance et bonheur !
-
-Exquis, tout vert, prairie a son meneur !
+Tapis tout frais dans les étés brûlants,  
+Rond de ta feuille à tes pompons tout blancs  
+Et je m'assied pour chercher quatre lobes  
+Fragiles quand les ombres se dérobent.  
+Là ! J'ai trouvé ! Pour moi chance et bonheur !  
+Exquis, tout vert, prairie a son meneur !  
 
 {{% callout style="primary" %}}
 Acrostiche : Trèfle.

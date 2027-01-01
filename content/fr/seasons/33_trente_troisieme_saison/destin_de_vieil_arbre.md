@@ -23,30 +23,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Tous les vieux arbres ont des fleurs
+Tous les vieux arbres ont des fleurs  
+Puis de fruits lourds leurs branches s'arment  
+Quand le printemps de muets pleurs  
+Jette pétales comme larmes.  
 
-Puis de fruits lourds leurs branches s'arment
+L'été rêve de touffus verts  
+Et chuchote dans les vieux arbres,  
+Une feuille tombe à travers,  
+Soupirante comme les marbres  
 
-Quand le printemps de muets pleurs
-
-Jette pétales comme larmes.
-
- \
-L'été rêve de touffus verts
-
-Et chuchote dans les vieux arbres,
-
-Une feuille tombe à travers,
-
-Soupirante comme les marbres
-
- \
-Froids dessinent drôle chemin,
-
-Et puis voici route barrée,
-
-Un vieil arbre sans lendemain
-
-Forme une clairière carrée.
+Froids dessinent drôle chemin,  
+Et puis voici route barrée,  
+Un vieil arbre sans lendemain  
+Forme une clairière carrée.  
 
 {{< figure src="/images/destin_de_vieil_arbre_33_0.webp" title="2026" caption="Crédit photo Angèle Post - 4 juillet, France" >}}

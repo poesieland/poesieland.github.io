@@ -23,19 +23,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Retiens le reflet qui succombe,
+Retiens le reflet qui succombe,  
+En dernier c'est le bleu qui part,  
+Comme un enfant qui court et tombe  
+Le soir voleur a pris sa part.  
 
-En dernier c'est le bleu qui part,
-
-Comme un enfant qui court et tombe
-
-Le soir voleur a pris sa part.
-
- \
-Retiens s'il vaut le coup septembre,
-
-Le ciel a salué, bouffon :
-
-Drôles comme un chat qui se cambre
-
-Soupirs d'automne se défont.
+Retiens s'il vaut le coup septembre,  
+Le ciel a salué, bouffon :  
+Drôles comme un chat qui se cambre  
+Soupirs d'automne se défont.  

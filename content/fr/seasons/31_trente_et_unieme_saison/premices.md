@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-La nuit s'approche
+La nuit s'approche  
+Tout doucement  
+Quand s'effiloche  
+Le firmament.  
 
-Tout doucement
+Couleur bercée  
+Au jour glissant  
+Ma traversée :  
+Rêve passant  
 
-Quand s'effiloche
-
-Le firmament.
-
- \
-Couleur bercée
-
-Au jour glissant
-
-Ma traversée :
-
-Rêve passant
-
- \
-Sans invective
-
-Au jour tombal,
-
-La nuit festive
-
-Ouvre son bal !
+Sans invective  
+Au jour tombal,  
+La nuit festive  
+Ouvre son bal !  

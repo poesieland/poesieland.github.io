@@ -21,56 +21,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots berceaux,
+Les mots berceaux,  
+Les mots d'envie,  
+Les mots sursauts,  
+Les mots survie.  
 
-Les mots d'envie,
+Les mots d'été,  
+Brûlants, féroces,  
+Un mot jeté  
+Tombe en la fosse.  
 
-Les mots sursauts,
+Les mots d'hiver  
+Boisés, cannelle  
+Quand reste vert  
+Midi, prunelle.  
 
-Les mots survie.
+Les mots joyaux  
+A reconnaître,  
+Les mots royaux  
+Venus renaître.  
 
- \
-Les mots d'été,
+Les mots meilleurs,  
+Les mots miracle,  
+Les mots veilleurs,  
+Clou du spectacle.  
 
-Brûlants, féroces,
-
-Un mot jeté
-
-Tombe en la fosse.
-
- \
-Les mots d'hiver
-
-Boisés, cannelle
-
-Quand reste vert
-
-Midi, prunelle.
-
- \
-Les mots joyaux
-
-A reconnaître,
-
-Les mots royaux
-
-Venus renaître.
-
- \
-Les mots meilleurs,
-
-Les mots miracle,
-
-Les mots veilleurs,
-
-Clou du spectacle.
-
- \
-Les mots aimants
-
-Pour tout prédire,
-
-En sentiments
-
-Les mots, pour dire.
-
+Les mots aimants  
+Pour tout prédire,  
+En sentiments  
+Les mots, pour dire.  

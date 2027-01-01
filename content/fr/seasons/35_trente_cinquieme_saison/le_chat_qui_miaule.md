@@ -23,46 +23,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat bruyant
+Gare au chat bruyant  
+Devant sa gamelle,  
+Pas de faux-fuyant !  
+Il miaule et grommelle !  
 
-Devant sa gamelle,
+Il faut toujours mieux !  
+Gare au chat pénible  
+Et droit dans mes yeux,  
+Il miaule, me cible !  
 
-Pas de faux-fuyant !
+C'est une heure après  
+Moins bon dans sa bouche,  
+Et j'en fais les frais,  
+Mais... botter en touche ?  
 
-Il miaule et grommelle !
+Gare au chat qui veut  
+Parfaite pitance  
+Et me dit son voeu,  
+Puis miaule et me tance !  
 
- \
-Il faut toujours mieux !
-
-Gare au chat pénible
-
-Et droit dans mes yeux,
-
-Il miaule, me cible !
-
- \
-C'est une heure après
-
-Moins bon dans sa bouche,
-
-Et j'en fais les frais,
-
-Mais... botter en touche ?
-
- \
-Gare au chat qui veut
-
-Parfaite pitance
-
-Et me dit son voeu,
-
-Puis miaule et me tance !
-
- \
-Gare au chat gourmet,
-
-Toujours difficile,
-
-Gare au chat qui met
-
-La pression... futile ?
+Gare au chat gourmet,  
+Toujours difficile,  
+Gare au chat qui met  
+La pression... futile ?  

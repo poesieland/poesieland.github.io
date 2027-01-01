@@ -10,32 +10,20 @@ acrostiche = "Quanto tempo è"
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Quand je ne saurai plus si vivre  
+Une histoire était vrai,  
+Avant-hier découvrait  
+Nourritures de l'ancien Livre...  
 
-Quand je ne saurai plus si vivre
+Te dirai-je : promis,  
+On ne me verra plus écrire,  
+Toutes ces pages peuvent dire  
+En leurs mots compromis...  
 
-Une histoire était vrai,
-
-Avant-hier découvrait
-
-Nourritures de l'ancien Livre...
-
- \
-Te dirai-je : promis,
-
-On ne me verra plus écrire,
-
-Toutes ces pages peuvent dire
-
-En leurs mots compromis...
-
- \
-Mais plus loin que l'indispensable
-
-Paraître, et puis mourir
-
-Ou sans plus goût chérir
-
-Erreurs venant de l'incréable.
+Mais plus loin que l'indispensable  
+Paraître, et puis mourir  
+Ou sans plus goût chérir  
+Erreurs venant de l'incréable.  
 
 {{% callout style="primary" %}}
 Acrostiche : Quanto tempo è.

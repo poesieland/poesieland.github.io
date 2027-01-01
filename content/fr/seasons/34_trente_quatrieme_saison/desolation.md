@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les pissenlits par la racine,
+Les pissenlits par la racine,  
+Ce n'est pas très bon paraît-il,  
+Drôle, mais pas vraiment subtil  
+Or c'est ainsi que tout termine.  
 
-Ce n'est pas très bon paraît-il,
+Il n'a pas plu depuis un mois,  
+Tragiquement les arbres meurent  
+Tandis que nous avons demeures  
+Se figent de sombres émois.  
 
-Drôle, mais pas vraiment subtil
-
-Or c'est ainsi que tout termine.
-
- \
-Il n'a pas plu depuis un mois,
-
-Tragiquement les arbres meurent
-
-Tandis que nous avons demeures
-
-Se figent de sombres émois.
-
- \
-L'écosystème entier décroche,
-
-Tout désolé de part en part,
-
-Aurons-nous un nouveau départ ?
-
-Roussi, le silence ricoche.
+L'écosystème entier décroche,  
+Tout désolé de part en part,  
+Aurons-nous un nouveau départ ?  
+Roussi, le silence ricoche.  

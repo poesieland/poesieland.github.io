@@ -24,37 +24,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je repense à l'été,
+Je repense à l'été,  
+La saison pécheresse,  
+Souvenir rejeté  
+De peine et sécheresse.  
 
-La saison pécheresse,
+Il s'approche, l'hiver,  
+Tout d'hermines, de martres,  
+Ton âme à découvert  
+D'engelures, de dartres.  
 
-Souvenir rejeté
+L'automne a trépassé  
+Comme un cheval recule,  
+Un galop dépassé  
+D'une saison bascule.  
 
-De peine et sécheresse.
-
- \
-Il s'approche, l'hiver,
-
-Tout d'hermines, de martres,
-
-Ton âme à découvert
-
-D'engelures, de dartres.
-
- \
-L'automne a trépassé
-
-Comme un cheval recule,
-
-Un galop dépassé
-
-D'une saison bascule.
-
- \
-Plus de feuilles aux nefs
-
-Des forêts qui culminent,
-
-Voici les trois coups brefs
-
-En ces jours qui ruminent.
+Plus de feuilles aux nefs  
+Des forêts qui culminent,  
+Voici les trois coups brefs  
+En ces jours qui ruminent.  

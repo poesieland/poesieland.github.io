@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je cherche le soleil
+Je cherche le soleil  
+Qui chaque jour se voile,  
+Je le peins sans pareil  
+Tout vibrant sur ma toile !  
 
-Qui chaque jour se voile,
+Et chaque jour j'attends  
+Muse de la peinture  
+Comme éternel printemps,  
+Mon âme à sa mesure.  
 
-Je le peins sans pareil
+Si l'infini des cieux  
+M'attire et me transporte  
+Tout détail à mes yeux  
+M'ouvre divine porte.  
 
-Tout vibrant sur ma toile !
-
- \
-Et chaque jour j'attends
-
-Muse de la peinture
-
-Comme éternel printemps,
-
-Mon âme à sa mesure.
-
- \
-Si l'infini des cieux
-
-M'attire et me transporte
-
-Tout détail à mes yeux
-
-M'ouvre divine porte.
-
- \
-Et chaque jour captant
-
-Le monde en sa prière
-
-Vers mon rêve exaltant
-
-Je peins tant de lumière !
+Et chaque jour captant  
+Le monde en sa prière  
+Vers mon rêve exaltant  
+Je peins tant de lumière !  

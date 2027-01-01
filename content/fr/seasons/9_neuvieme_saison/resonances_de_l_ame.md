@@ -9,41 +9,25 @@ acrostiche = "Résonances de l'âme"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Ressusciter la nuit,  
+Eteindre les étoiles :  
+Silence de l'ennui  
+Ondoyant sous les voiles...  
 
-Ressusciter la nuit,
+Nés sans cœur tous ces gens  
+Arment des joies moroses,  
+Nos chemins indigents  
+Cachent le monde aux choses,  
 
-Eteindre les étoiles :
+Et ne sauraient prier :  
+Sourires de Madones.  
+Du ciel on peut crier :  
+Espoir, tu m'abandonnes !  
 
-Silence de l'ennui
-
-Ondoyant sous les voiles...
-
- \
-Nés sans cœur tous ces gens
-
-Arment des joies moroses,
-
-Nos chemins indigents
-
-Cachent le monde aux choses,
-
- \
-Et ne sauraient prier :
-
-Sourires de Madones.
-
-Du ciel on peut crier :
-
-Espoir, tu m'abandonnes !
-
- \
-Le vent répondra t-il
-
-Aux ombres qui trépassent ?
-
-Mariage subtil
-
-Entre les cœur de glaces.
+Le vent répondra t-il  
+Aux ombres qui trépassent ?  
+Mariage subtil  
+Entre les cœur de glaces.  
 
 {{% callout style="primary" %}}
 Acrostiche : Résonances de l'âme.

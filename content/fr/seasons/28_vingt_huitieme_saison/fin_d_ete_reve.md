@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Comme un rêve s'en va
+Comme un rêve s'en va  
+D'un petit saut rapide  
+Sous un dernier vivat  
+L'été s'étend, placide.  
 
-D'un petit saut rapide
+Comme un rêve interdit  
+De trop belles louanges  
+L'été chuchote et dit :  
+Je suis toujours doux, ange ?  
 
-Sous un dernier vivat
-
-L'été s'étend, placide.
-
- \
-Comme un rêve interdit
-
-De trop belles louanges
-
-L'été chuchote et dit :
-
-Je suis toujours doux, ange ?
-
- \
-Comme un rêve, au début
-
-S'il te plaît, recommence !
-
-Le roi sans attribut
-
-Sage, abdique, imminence.
+Comme un rêve, au début  
+S'il te plaît, recommence !  
+Le roi sans attribut  
+Sage, abdique, imminence.  

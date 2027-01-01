@@ -8,20 +8,12 @@ tags = ["nature", "2005", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Les très vieux marroniers  
+Ne savent quelle bogue  
+Etait encore en vogue  
+Aux automnes derniers.  
 
-Les très vieux marroniers
-
-Ne savent quelle bogue
-
-Etait encore en vogue
-
-Aux automnes derniers.
-
- \
-Flétris et ridicules
-
-Quelques rameaux roussis
-
-Epointent leurs soucis :
-
-Tribut de canicules.
+Flétris et ridicules  
+Quelques rameaux roussis  
+Epointent leurs soucis :  
+Tribut de canicules.  

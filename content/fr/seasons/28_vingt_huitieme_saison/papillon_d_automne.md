@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Virevolte
+Virevolte  
+Imprécis,  
+Désinvolte,  
+Indécis.  
 
-Imprécis,
+De blanc sale  
+Papillon,  
+Faux pétale,  
+Bref haillon.  
 
-Désinvolte,
+Vire, frêle,  
+Un lambeau,  
+Tire-d'aile  
+Au jour beau.  
 
-Indécis.
-
- \
-De blanc sale
-
-Papillon,
-
-Faux pétale,
-
-Bref haillon.
-
- \
-Vire, frêle,
-
-Un lambeau,
-
-Tire-d'aile
-
-Au jour beau.
-
- \
-Dans l'automne
-
-Il repart
-
-Et chantonne
-
-Son départ.
+Dans l'automne  
+Il repart  
+Et chantonne  
+Son départ.  

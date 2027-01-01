@@ -9,41 +9,25 @@ acrostiche = "Offre-moi des roses"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Offre-moi des roses,  
+Florales gaîtés,  
+Flocons enchantés,  
+Rêves qui m'arrosent.  
 
-Offre-moi des roses,
+Et cette douceur  
+Me lance ton âme  
+Où le cœur déclame  
+Intimité sœur.  
 
-Florales gaîtés,
+Doux, clair, ton visage  
+Etreint le bouquet,  
+Sourire discret  
+Ravi d'un présage.  
 
-Flocons enchantés,
-
-Rêves qui m'arrosent.
-
- \
-Et cette douceur
-
-Me lance ton âme
-
-Où le cœur déclame
-
-Intimité sœur.
-
- \
-Doux, clair, ton visage
-
-Etreint le bouquet,
-
-Sourire discret
-
-Ravi d'un présage.
-
- \
-Offre-moi ton cœur
-
-Serti de pétales
-
-Et ses parfums pâles
-
-Sont l'amour vainqueur !
+Offre-moi ton cœur  
+Serti de pétales  
+Et ses parfums pâles  
+Sont l'amour vainqueur !  
 
 {{% callout style="primary" %}}
 Acrostiche : Offre-moi des roses.

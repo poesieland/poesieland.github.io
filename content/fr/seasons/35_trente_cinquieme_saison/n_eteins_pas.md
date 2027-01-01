@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-N'éteins pas le soleil,
+N'éteins pas le soleil,  
+Comme le soir est tendre !  
+Si je n'ai pas sommeil  
+Je vais devoir attendre ?  
 
-Comme le soir est tendre !
+Le soir plus tôt revient,  
+Entre deux qui tâtonne,  
+On le dirait indien,  
+L'été... plus tard, l'automne ?  
 
-Si je n'ai pas sommeil
-
-Je vais devoir attendre ?
-
- \
-Le soir plus tôt revient,
-
-Entre deux qui tâtonne,
-
-On le dirait indien,
-
-L'été... plus tard, l'automne ?
-
- \
-Si je veux me lever,
-
-Non, n'éteins pas ma lampe,
-
-Et si je veux rêver
-
-Tôt le soir se détrempe.
+Si je veux me lever,  
+Non, n'éteins pas ma lampe,  
+Et si je veux rêver  
+Tôt le soir se détrempe.  

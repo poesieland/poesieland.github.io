@@ -9,38 +9,22 @@ info = "Métrique variable : 2, 3, 4, 5, 4, 3, 2, 1."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le vent  
+D'automne,  
+Comme avant  
+Tout t'étonne.  
 
-Le vent
+Une tiédeur  
+Souffle de l'arbre  
+Mêlée à l'odeur,  
+Aux veines de marbre.  
 
-D'automne,
+La saison d'or  
+Entérinée  
+– Hier s'endort –  
+Est ruinée,  
 
-Comme avant
-
-Tout t'étonne.
-
- \
-Une tiédeur
-
-Souffle de l'arbre
-
-Mêlée à l'odeur,
-
-Aux veines de marbre.
-
- \
-La saison d'or
-
-Entérinée
-
-– Hier s'endort –
-
-Est ruinée,
-
- \
-Attends !
-
-Silence :
-
-Temps
-
-Lance.
+Attends !  
+Silence :  
+Temps  
+Lance.  

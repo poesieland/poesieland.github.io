@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'automne est guet-apens
+L'automne est guet-apens  
+Un peu plus vers la tombe,  
+Feuilles aux jours frappants,  
+Chutent telle une bombe.  
 
-Un peu plus vers la tombe,
+L'automne au coeur piégeux  
+Tend les bras du mystère :  
+Un jour sera neigeux  
+Pour recouvrir la terre.  
 
-Feuilles aux jours frappants,
+Un jour d'un gris banal  
+Quand les forêts s'enlisent  
+D'un soupir automnal  
+Et la plus belle élisent.  
 
-Chutent telle une bombe.
-
- \
-L'automne au coeur piégeux
-
-Tend les bras du mystère :
-
-Un jour sera neigeux
-
-Pour recouvrir la terre.
-
- \
-Un jour d'un gris banal
-
-Quand les forêts s'enlisent
-
-D'un soupir automnal
-
-Et la plus belle élisent.
-
- \
-L'automne est sans douleur
-
-Le chant du temps qui passe,
-
-Voici tant de couleur
-
-Au jour, qui, las, t'enlace.
+L'automne est sans douleur  
+Le chant du temps qui passe,  
+Voici tant de couleur  
+Au jour, qui, las, t'enlace.  

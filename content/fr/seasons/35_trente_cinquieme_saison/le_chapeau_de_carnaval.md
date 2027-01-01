@@ -23,32 +23,21 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "En février, variable : Carnaval, Mardi gras"
 ---
-Quatre bandes à mon chapeau...
+Quatre bandes à mon chapeau...  
+Que sont les couleurs de l'enfance ?  
+Carnaval n'est pas du pipeau,  
+Ris et pleure pour ta défense !  
 
-Que sont les couleurs de l'enfance ?
+Noire comme l'encre d'un mot,  
+Jaune soleil, plus longue orange,  
+La dernière fortissimo  
+Blanche, non peinte, ça dérange ?  
 
-Carnaval n'est pas du pipeau,
-
-Ris et pleure pour ta défense !
-
- \
-Noire comme l'encre d'un mot,
-
-Jaune soleil, plus longue orange,
-
-La dernière fortissimo
-
-Blanche, non peinte, ça dérange ?
-
- \
-Ici sur la pointe des pieds
-
-A mon chapeau sont quatre bandes
-
-De fragiles jolis papiers
-
-A carnaval en sarabandes.
+Ici sur la pointe des pieds  
+A mon chapeau sont quatre bandes  
+De fragiles jolis papiers  
+A carnaval en sarabandes.  
 
 {{% callout style="primary" %}}
-Petite confusion, il y avait bien des bosses sur ce chapeau et non des bandes !
+Petite confusion, il y avait bien des bosses sur ce chapeau et non des bandes !.
 {{% /callout %}}

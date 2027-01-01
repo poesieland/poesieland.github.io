@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Viens avec moi sur le terril,
+Viens avec moi sur le terril,  
+Ce n'est pas un soir ordinaire,  
+Viens voir une ogresse lunaire  
+Dévorer soleil, c'est écrit !  
 
-Ce n'est pas un soir ordinaire,
+Tout doucement le jour s'abaisse,  
+Le roi soleil est un croissant !  
+Un instant suspendu puissant  
+Tout apaisé, le coeur s'y laisse.  
 
-Viens voir une ogresse lunaire
-
-Dévorer soleil, c'est écrit !
-
- \
-Tout doucement le jour s'abaisse,
-
-Le roi soleil est un croissant !
-
-Un instant suspendu puissant
-
-Tout apaisé, le coeur s'y laisse.
-
- \
-Je rêve l'homme primitif,
-
-Vivre l'éclipse ; suis émue,
-
-Chance géométrique mue
-
-Au ciel de ce monde captif.
+Je rêve l'homme primitif,  
+Vivre l'éclipse ; suis émue,  
+Chance géométrique mue  
+Au ciel de ce monde captif.  

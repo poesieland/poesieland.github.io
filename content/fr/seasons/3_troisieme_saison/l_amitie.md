@@ -9,19 +9,13 @@ acrostiche = "Amitié"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Auprès de toi mon cœur  
+Mêle toute tendresse :  
+Irréelle sagesse.  
 
-Auprès de toi mon cœur
-
-Mêle toute tendresse :
-
-Irréelle sagesse.
-
- \
-Tu m'apportes bonheur,
-
-Intimité morale
-
-En complice lustrale !
+Tu m'apportes bonheur,  
+Intimité morale  
+En complice lustrale !  
 
 {{% callout style="primary" %}}
 Acrostiche : Amitié.

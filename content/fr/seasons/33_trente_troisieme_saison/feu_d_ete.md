@@ -24,37 +24,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il se pourrait qu'il faille
+Il se pourrait qu'il faille  
+Retenir ce moment  
+Avant le feu de paille  
+Qui monte au firmament ;  
 
-Retenir ce moment
+Il se pourrait qu'il vienne,  
+Bercé, souffle d'été,  
+Que l'enfant se souvienne,  
+Rire précipité ;  
 
-Avant le feu de paille
+Il se pourrait qu'il pleuve  
+Des escarbilles d'or,  
+Comme runes, épreuves,  
+Un mantra qui s'endort ;  
 
-Qui monte au firmament ;
-
- \
-Il se pourrait qu'il vienne,
-
-Bercé, souffle d'été,
-
-Que l'enfant se souvienne,
-
-Rire précipité ;
-
- \
-Il se pourrait qu'il pleuve
-
-Des escarbilles d'or,
-
-Comme runes, épreuves,
-
-Un mantra qui s'endort ;
-
- \
-Il se pourrait qu'il reste
-
-Un rêve plus rêveur
-
-Sans plus guerre ou bien peste
-
-Dans le soir orpailleur.
+Il se pourrait qu'il reste  
+Un rêve plus rêveur  
+Sans plus guerre ou bien peste  
+Dans le soir orpailleur.  

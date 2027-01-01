@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Tout silencieux
+Tout silencieux  
+Flocons s'étalent,  
+Beautés fractales,  
+Soufflés des cieux.  
 
-Flocons s'étalent,
+Toutes les formes,  
+Un seul éclat,  
+Ils sont tous là,  
+Fins ou difformes.  
 
-Beautés fractales,
+Flocons rêveurs,  
+Joyeuses frasques,  
+Vifs, en bourrasques,  
+D'hiver saveurs.  
 
-Soufflés des cieux.
-
- \
-Toutes les formes,
-
-Un seul éclat,
-
-Ils sont tous là,
-
-Fins ou difformes.
-
- \
-Flocons rêveurs,
-
-Joyeuses frasques,
-
-Vifs, en bourrasques,
-
-D'hiver saveurs.
-
- \
-Flocons volages
-
-Mes pas crissants
-
-Soudain bruissants :
-
-Vos bavardages.
+Flocons volages  
+Mes pas crissants  
+Soudain bruissants :  
+Vos bavardages.  

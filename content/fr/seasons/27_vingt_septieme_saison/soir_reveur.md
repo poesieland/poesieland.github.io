@@ -19,19 +19,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Tout est parfait,
+Tout est parfait,  
+A l'équilibre,  
+Le soir défait  
+Lumière libre.  
 
-A l'équilibre,
-
-Le soir défait
-
-Lumière libre.
-
- \
-Tout en saveur
-
-Le soir se pâme,
-
-Très doux, rêveur,
-
-Berce mon âme.
+Tout en saveur  
+Le soir se pâme,  
+Très doux, rêveur,  
+Berce mon âme.  

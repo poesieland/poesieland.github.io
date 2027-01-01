@@ -8,29 +8,17 @@ tags = ["saisons", "philosophie", "2023", "octosyllabe"]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Et puis soudain l'automne est là,  
+Couleurs et brumes mélangées,  
+L'enfant se réveilla, héla :  
+Feuilles, odeurs... pourquoi changées ?  
 
-Et puis soudain l'automne est là,
+Mon innocence a toujours cours  
+Quand le rêve lance chamade,  
+L'ombre sur les jardins et cours  
+Chasse soleil d'une tirade.  
 
-Couleurs et brumes mélangées,
-
-L'enfant se réveilla, héla :
-
-Feuilles, odeurs... pourquoi changées ?
-
- \
-Mon innocence a toujours cours
-
-Quand le rêve lance chamade,
-
-L'ombre sur les jardins et cours
-
-Chasse soleil d'une tirade.
-
- \
-C'est mon enfance et mon présent,
-
-C'est inépuisable, l'automne
-
-Transforme l'heure en la brisant
-
-D'un murmure doux qui chantonne.
+C'est mon enfance et mon présent,  
+C'est inépuisable, l'automne  
+Transforme l'heure en la brisant  
+D'un murmure doux qui chantonne.  

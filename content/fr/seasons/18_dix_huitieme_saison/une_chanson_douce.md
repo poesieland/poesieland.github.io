@@ -14,38 +14,22 @@ tags = [
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Une chanson douce  
+Traînait dans mon coeur,  
+Un air qui repousse  
+L'ombre, la noirceur.  
 
-Une chanson douce
+Une chanson belle  
+Envole au sillon  
+Larme d'hirondelle,  
+S'enfuit papillon !  
 
-Traînait dans mon coeur,
+Une chanson lente  
+Pose son accord,  
+Ce qu'elle dit plante  
+L'envers du décor.  
 
-Un air qui repousse
-
-L'ombre, la noirceur.
-
- \
-Une chanson belle
-
-Envole au sillon
-
-Larme d'hirondelle,
-
-S'enfuit papillon !
-
- \
-Une chanson lente
-
-Pose son accord,
-
-Ce qu'elle dit plante
-
-L'envers du décor.
-
- \
-Une chanson parle
-
-A mon sentiment,
-
-Un texte mû par le
-
-Bonheur ne me ment.
+Une chanson parle  
+A mon sentiment,  
+Un texte mû par le  
+Bonheur ne me ment.  

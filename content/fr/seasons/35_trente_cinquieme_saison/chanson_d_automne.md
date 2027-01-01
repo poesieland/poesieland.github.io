@@ -22,46 +22,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'automne rougeoie,
+L'automne rougeoie,  
+Il chante à tâtons,  
+Et sur tous les tons  
+L'automne s'enjoie !  
 
-Il chante à tâtons,
+L'automne enjôleur  
+Est tout à ma porte,  
+Venu de la sorte  
+En joli voleur.  
 
-Et sur tous les tons
+L'automne s'apprête  
+A rire gaiement,  
+Ton âme vraiment  
+Surtout ne lui prête !  
 
-L'automne s'enjoie !
+Sachez, mes amis  
+Que ce faux timide  
+Lâchera la bride,  
+Automne insoumis !  
 
- \
-L'automne enjôleur
-
-Est tout à ma porte,
-
-Venu de la sorte
-
-En joli voleur.
-
- \
-L'automne s'apprête
-
-A rire gaiement,
-
-Ton âme vraiment
-
-Surtout ne lui prête !
-
- \
-Sachez, mes amis
-
-Que ce faux timide
-
-Lâchera la bride,
-
-Automne insoumis !
-
- \
-Le chant de l'automne
-
-Résonne si grand,
-
-Quand mon coeur il prend
-
-Plus rien ne m'étonne !
+Le chant de l'automne  
+Résonne si grand,  
+Quand mon coeur il prend  
+Plus rien ne m'étonne !  

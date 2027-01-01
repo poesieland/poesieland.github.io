@@ -9,29 +9,17 @@ description = "Gare au 🐈 qui **rêve** / D'un air innocent"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui rêve  
+D'un air innocent,  
+La sieste sans trêve  
+Un jour comme cent.  
 
-Gare au chat qui rêve
+Gare au chat qui clame :  
+Mignon ! Tout vainqueur  
+Il est dans ton âme,  
+Il est dans ton coeur.  
 
-D'un air innocent,
-
-La sieste sans trêve
-
-Un jour comme cent.
-
- \
-Gare au chat qui clame :
-
-Mignon ! Tout vainqueur
-
-Il est dans ton âme,
-
-Il est dans ton coeur.
-
- \
-Gare au chat qui joue
-
-En moments joyeux,
-
-Ronron contre joue,
-
-Prunelle des yeux !
+Gare au chat qui joue  
+En moments joyeux,  
+Ronron contre joue,  
+Prunelle des yeux !  

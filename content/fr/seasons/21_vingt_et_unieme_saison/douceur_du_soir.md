@@ -8,29 +8,17 @@ tags = ["ombres et lumières", "2024", "heptasyllabe"]
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Un jour je serai comme elle,  
+Quelques rides sur la peau,  
+Elle jardine, elle est belle,  
+Elle a posé son chapeau.  
 
-Un jour je serai comme elle,
+Un par un les chats s'éveillent,  
+Le soir se tait doucement,  
+La brise me dit merveilles,  
+Voici le bonheur, vraiment !  
 
-Quelques rides sur la peau,
-
-Elle jardine, elle est belle,
-
-Elle a posé son chapeau.
-
- \
-Un par un les chats s'éveillent,
-
-Le soir se tait doucement,
-
-La brise me dit merveilles,
-
-Voici le bonheur, vraiment !
-
- \
-Toujours je serai vivace,
-
-Quand le soir ose rosir
-
-Puis le soleil bas trépasse
-
-Et je frémis de plaisir.
+Toujours je serai vivace,  
+Quand le soir ose rosir  
+Puis le soleil bas trépasse  
+Et je frémis de plaisir.  

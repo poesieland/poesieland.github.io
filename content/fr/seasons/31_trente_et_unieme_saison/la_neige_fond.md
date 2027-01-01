@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dès demain les couleurs
+Dès demain les couleurs  
+Reviendront, car, magique  
+Sous mes pas lents, fouleurs  
+La neige fond, tactique.  
 
-Reviendront, car, magique
+Retrouver les troncs noirs,  
+Dès demain le vert tendre,  
+Partout des entonnoirs  
+Débordent sans attendre.  
 
-Sous mes pas lents, fouleurs
-
-La neige fond, tactique.
-
- \
-Retrouver les troncs noirs,
-
-Dès demain le vert tendre,
-
-Partout des entonnoirs
-
-Débordent sans attendre.
-
- \
-La neige fond, ce blanc
-
-Disparaît en murmure
-
-Et c'est désopilant,
-
-Couleurs sans plus d'armure.
+La neige fond, ce blanc  
+Disparaît en murmure  
+Et c'est désopilant,  
+Couleurs sans plus d'armure.  

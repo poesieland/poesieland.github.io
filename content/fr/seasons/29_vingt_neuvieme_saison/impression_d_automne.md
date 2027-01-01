@@ -22,46 +22,27 @@ doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: "Est-ce un automne, est-ce un printemps / Qui dans mon coeur se veut rebelle ?"
 ---
-Est-ce un automne, est-ce un printemps
+Est-ce un automne, est-ce un printemps  
+Qui dans mon coeur se veut rebelle ?  
+Il suffit de quelques instants  
+Pour confondre leur âme belle.  
 
-Qui dans mon coeur se veut rebelle ?
+L'automne au printemps décadent,  
+Ce fou du roi, soupire et plonge  
+Vers l'intérieur, se transcendant  
+Quand chaque jour le soir s'allonge.  
 
-Il suffit de quelques instants
+Si le printemps est cavalier  
+Galant d'autant de giboulées  
+Il escalade en escalier  
+Nouvelles clartés déboulées.  
 
-Pour confondre leur âme belle.
+Les meilleures saisons, voici  
+Tant de facettes subreptices,  
+Mes sentiments à leur merci :  
+Chorégraphes, les fils se tissent.  
 
- \
-L'automne au printemps décadent,
-
-Ce fou du roi, soupire et plonge
-
-Vers l'intérieur, se transcendant
-
-Quand chaque jour le soir s'allonge.
-
- \
-Si le printemps est cavalier
-
-Galant d'autant de giboulées
-
-Il escalade en escalier
-
-Nouvelles clartés déboulées.
-
- \
-Les meilleures saisons, voici
-
-Tant de facettes subreptices,
-
-Mes sentiments à leur merci :
-
-Chorégraphes, les fils se tissent.
-
- \
-Comme mon rêve est un vieux puits
-
-Je suis assise à sa margelle,
-
-Le printemps vert rit gaiement puis
-
-Le vent d'automne me flagelle.
+Comme mon rêve est un vieux puits  
+Je suis assise à sa margelle,  
+Le printemps vert rit gaiement puis  
+Le vent d'automne me flagelle.  

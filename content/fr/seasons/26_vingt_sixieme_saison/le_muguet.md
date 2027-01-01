@@ -22,23 +22,16 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "1er mai : Fête du Travail"
 ---
-Le beau muguet dans mon jardin
+Le beau muguet dans mon jardin  
+Emplit tout l'air de son arôme,  
+Minuscule clochette embaume  
+Un jour joyeux tout baladin.  
 
-Emplit tout l'air de son arôme,
-
-Minuscule clochette embaume
-
-Un jour joyeux tout baladin.
-
- \
-Gai revoici le printemps faste,
-
-Ultime roi par tant de blanc
-
-Et je fredonne en m'en allant :
-
-Tenez, pour vous mon bouquet chaste !
+Gai revoici le printemps faste,  
+Ultime roi par tant de blanc  
+Et je fredonne en m'en allant :  
+Tenez, pour vous mon bouquet chaste !  
 
 {{% callout style="primary" %}}
-Acrostiche : Le muguet
+Acrostiche : Le muguet.
 {{% /callout %}}

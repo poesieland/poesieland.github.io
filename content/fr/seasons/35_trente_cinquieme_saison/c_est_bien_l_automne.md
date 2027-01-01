@@ -24,28 +24,17 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "Vers le 22 septembre : Équinoxe d'automne"
 ---
-Est-ce un automne, est-ce un printemps
+Est-ce un automne, est-ce un printemps  
+Si les beaux jours se renouvellent ?  
+Que dit ton rêve, qui prétends  
+Que les légendes se révèlent  
 
-Si les beaux jours se renouvellent ?
+Suaves comme esprits flatteurs ?  
+En ton coeur renié, philodoxe  
+Les reflets se brisent, menteurs  
+Vers le marais de l'équinoxe.  
 
-Que dit ton rêve, qui prétends
-
-Que les légendes se révèlent
-
- \
-Suaves comme esprits flatteurs ?
-
-En ton coeur renié, philodoxe
-
-Les reflets se brisent, menteurs
-
-Vers le marais de l'équinoxe.
-
- \
-Observe et sens, désaccouplés
-
-Tout se corrompt ou bien se tache,
-
-Débris, regrets, tôt centuplés,
-
-C'est bien l'automne qui se fâche.
+Observe et sens, désaccouplés  
+Tout se corrompt ou bien se tache,  
+Débris, regrets, tôt centuplés,  
+C'est bien l'automne qui se fâche.  

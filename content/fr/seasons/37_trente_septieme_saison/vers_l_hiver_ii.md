@@ -25,32 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Un chat rit d'ombres mauves,
+Un chat rit d'ombres mauves,  
+Est-ce déjà l'hiver  
+Qui jette ses traits fauves  
+Pour gommer tout le vert ?  
 
-Est-ce déjà l'hiver
+Un chat rebondit, souple  
+Vers un rêve incertain,  
+Demain le givre accouple  
+Brume au petit matin.  
 
-Qui jette ses traits fauves
-
-Pour gommer tout le vert ?
-
- \
-Un chat rebondit, souple
-
-Vers un rêve incertain,
-
-Demain le givre accouple
-
-Brume au petit matin.
-
- \
-Un chat noir, un prétexte
-
-Pour allumer lampion,
-
-L'hiver trouve contexte,
-
-S'avance, grand champion.
-
-{{% callout style="primary" %}}
-Reprise du dernier vers d'un [poème de la quinzième saison](../15_quinzieme_saison/case_depart).
-{{% /callout %}}
+Un chat noir, un prétexte  
+Pour allumer lampion,  
+L'hiver trouve contexte,  
+S'avance, grand champion.  

@@ -23,33 +23,20 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le soleil cru
+Le soleil cru  
+D'un coup se donne,  
+Il abandonne  
+Sa robe écru.  
 
-D'un coup se donne,
+Au jardin crû,  
+Vert, tout bourdonne,  
+Printemps pardonne  
+Qui ne l'eut cru.  
 
-Il abandonne
+En harmoniques  
+Polyphoniques  
+Printemps royal  
 
-Sa robe écru.
-
- \
-Au jardin crû,
-
-Vert, tout bourdonne,
-
-Printemps pardonne
-
-Qui ne l'eut cru.
-
- \
-En harmoniques
-
-Polyphoniques
-
-Printemps royal
-
- \
-Doucement vibre
-
-Au coeur loyal,
-
-Le rêve est libre.
+Doucement vibre  
+Au coeur loyal,  
+Le rêve est libre.  

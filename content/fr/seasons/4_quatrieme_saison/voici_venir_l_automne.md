@@ -9,38 +9,22 @@ info = "Métrique variable : 6, 8"
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Voici venir l'automne  
+En un rêve désespérant,  
+C'est sans fleur ni couronne  
+Un au revoir à l'arrivant.  
 
-Voici venir l'automne
+Dans nos cœurs tout s'estompe :  
+Trop fugitif est le pastel,  
+Puis d'un cargo la trompe  
+Laisse les regrets sans appel.  
 
-En un rêve désespérant,
+Retrouver l'habitude  
+Dans l'automne plus féminin  
+De quitter l'été rude  
+Car tout sanglot n'est que venin.  
 
-C'est sans fleur ni couronne
-
-Un au revoir à l'arrivant.
-
- \
-Dans nos cœurs tout s'estompe :
-
-Trop fugitif est le pastel,
-
-Puis d'un cargo la trompe
-
-Laisse les regrets sans appel.
-
- \
-Retrouver l'habitude
-
-Dans l'automne plus féminin
-
-De quitter l'été rude
-
-Car tout sanglot n'est que venin.
-
- \
-Chaque arbre immortalise
-
-Les coloris du souvenir,
-
-En chanson folle éprise,
-
-Bonheur au clos de l'avenir !
+Chaque arbre immortalise  
+Les coloris du souvenir,  
+En chanson folle éprise,  
+Bonheur au clos de l'avenir !  

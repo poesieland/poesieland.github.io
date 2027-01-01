@@ -9,47 +9,27 @@ info = "Métrique variable : 8, 3."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sur la colline on bâtira  
+Son église  
+Puis le prophète s'en ira  
+Sans valise.  
 
-Sur la colline on bâtira
+Il a traversé le marché,  
+Multitude,  
+Quand l'a laissé passer l'archer :  
+Solitude.  
 
-Son église
+Ceux qui le vénéraient avant  
+S'indiffèrent,  
+Quand vient la nuit, tombe le vent  
+Aux affaires.  
 
-Puis le prophète s'en ira
+Le prophète arme ses bâtons :  
+La montagne  
+Soupire et s'offre à lui, montons !  
+Sans castagne.  
 
-Sans valise.
-
- \
-Il a traversé le marché,
-
-Multitude,
-
-Quand l'a laissé passer l'archer :
-
-Solitude.
-
- \
-Ceux qui le vénéraient avant
-
-S'indiffèrent,
-
-Quand vient la nuit, tombe le vent
-
-Aux affaires.
-
- \
-Le prophète arme ses bâtons :
-
-La montagne
-
-Soupire et s'offre à lui, montons !
-
-Sans castagne.
-
- \
-Et le sommet dans ses exils,
-
-Crépuscule
-
-L'accueille et fait trembler ses cils :
-
-Ne recule !
+Et le sommet dans ses exils,  
+Crépuscule  
+L'accueille et fait trembler ses cils :  
+Ne recule !  

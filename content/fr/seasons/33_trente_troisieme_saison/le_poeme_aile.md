@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Jette un poème aux terres, mers
+Jette un poème aux terres, mers  
+Comme s'écrie âme innocente,  
+Jette un poème aux vents amers,  
+Divine plume en sa descente.  
 
-Comme s'écrie âme innocente,
+Jette un poème en son parfum,  
+Jette un poème à l'âme offerte,  
+Jette un poème ailé, sans fin,  
+Qui t'accompagne, découverte.  
 
-Jette un poème aux vents amers,
-
-Divine plume en sa descente.
-
- \
-Jette un poème en son parfum,
-
-Jette un poème à l'âme offerte,
-
-Jette un poème ailé, sans fin,
-
-Qui t'accompagne, découverte.
-
- \
-Jette un poème à tes tracas,
-
-Jette un poème, un jour septembre
-
-Reviendra briser sans fracas
-
-Ton âme bleue en son coeur d'ambre.
+Jette un poème à tes tracas,  
+Jette un poème, un jour septembre  
+Reviendra briser sans fracas  
+Ton âme bleue en son coeur d'ambre.  

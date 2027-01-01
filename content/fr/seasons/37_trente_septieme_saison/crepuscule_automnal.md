@@ -24,19 +24,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Au soir le ciel flamboie
+Au soir le ciel flamboie  
+Comme un oiseau passeur,  
+Lointaine l'ombre aboie,  
+Ode à l'esprit chasseur.  
 
-Comme un oiseau passeur,
-
-Lointaine l'ombre aboie,
-
-Ode à l'esprit chasseur.
-
- \
-Au soir mon âme brûle
-
-Un peu comme un chagrin,
-
-Lointain le crépuscule,
-
-Ode à l'automne brun.
+Au soir mon âme brûle  
+Un peu comme un chagrin,  
+Lointain le crépuscule,  
+Ode à l'automne brun.  

@@ -26,37 +26,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il se pourrait qu'il pleuve
+Il se pourrait qu'il pleuve  
+Crois-tu,  
+Mais le chant d'onde neuve  
+S'est tu.  
 
-Crois-tu,
+Puis-je encor d'une larme  
+Pleurer  
+Même si tout a charme  
+Doré ?  
 
-Mais le chant d'onde neuve
+A jamais agonise  
+Parfum  
+D'un temps qui s'éternise  
+Sans fin.  
 
-S'est tu.
-
- \
-Puis-je encor d'une larme
-
-Pleurer
-
-Même si tout a charme
-
-Doré ?
-
- \
-A jamais agonise
-
-Parfum
-
-D'un temps qui s'éternise
-
-Sans fin.
-
- \
-Très doux l'automne passe
-
-Flâneur,
-
-Sans bruit quand tout trépasse,
-
-Mineur.
+Très doux l'automne passe  
+Flâneur,  
+Sans bruit quand tout trépasse,  
+Mineur.  

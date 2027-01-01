@@ -13,33 +13,17 @@ Aussi publié sur [Société secrète des chats conspirateurs pour l'asservissem
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le chat fait miaou pour demander  
+Une caresse,  
+Le chat fait miaou pour quémander,  
+C'est que ça presse !  
 
-Le chat fait miaou pour demander
+Le chat me frôle dans mon dos  
+Et je sursaute,  
+Viens avec moi pour mes dodos,  
+Et que ça saute !  
 
-Une caresse,
-
-Le chat fait miaou pour quémander,
-
-C'est que ça presse !
-
- \
-Le chat me frôle dans mon dos
-
-Et je sursaute,
-
-Viens avec moi pour mes dodos,
-
-Et que ça saute !
-
- \
-Le chat tous les jours m'asservit
-
-Sans y paraître,
-
-Heureux l'esclave qui survit
-
-Soumis au maître !
-
-{{% callout style="primary" %}}
-Aussi publié sur [Société secrète des chats conspirateurs pour l'asservissement de l'humanité {{% icon icon="fa-brands fa-facebook" %}}](https://www.facebook.com/groups/lovecat.fr).
-{{% /callout %}}
+Le chat tous les jours m'asservit  
+Sans y paraître,  
+Heureux l'esclave qui survit  
+Soumis au maître !  

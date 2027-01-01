@@ -9,32 +9,20 @@ acrostiche = "Peur de la nuit"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Pour la fin du millénaire  
+Espérances, craintes, peur  
+Uniront l'ombre au bonheur,  
+Rêves des cieux sur la Terre.  
 
-Pour la fin du millénaire
+Donné, le cœur a souffert,  
+Effleure le chant du monde  
+Libéré du mal immonde,  
+Ardent sous l'astre couvert.  
 
-Espérances, craintes, peur
-
-Uniront l'ombre au bonheur,
-
-Rêves des cieux sur la Terre.
-
- \
-Donné, le cœur a souffert,
-
-Effleure le chant du monde
-
-Libéré du mal immonde,
-
-Ardent sous l'astre couvert.
-
- \
-Ne crains pas la nuit si proche,
-
-Un soleil vivra bientôt,
-
-Il verra l'amour s'éclot,
-
-Tes mains berceront leur cloche...
+Ne crains pas la nuit si proche,  
+Un soleil vivra bientôt,  
+Il verra l'amour s'éclot,  
+Tes mains berceront leur cloche...  
 
 {{% callout style="primary" %}}
 Acrostiche : Peur de la nuit.

@@ -9,29 +9,17 @@ info = "Métrique variable : 4, 2."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le soir est rose,  
+Douceur,  
+Il prend la pose,  
+Passeur.  
 
-Le soir est rose,
+Le soir m'embarque  
+Sans fin  
+Comme doux s'arque  
+Couffin.  
 
-Douceur,
-
-Il prend la pose,
-
-Passeur.
-
- \
-Le soir m'embarque
-
-Sans fin
-
-Comme doux s'arque
-
-Couffin.
-
- \
-Le soir murmure
-
-Ouest, nord,
-
-Son âme mûre,
-
-Ténor.
+Le soir murmure  
+Ouest, nord,  
+Son âme mûre,  
+Ténor.  

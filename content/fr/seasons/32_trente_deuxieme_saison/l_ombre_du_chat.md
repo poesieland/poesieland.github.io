@@ -18,29 +18,17 @@ Gare au 🐈 qui **pire** / Qu'ombre dans la nuit [...] tous les chats sont gris
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui pire  
+Qu'ombre dans la nuit  
+Disparaît, conspire,  
+Sans jamais d'ennui.  
 
-Gare au chat qui pire
+Gare au chat qui file  
+Derrière une fleur,  
+Souple, volubile,  
+Curieux, renifleur.  
 
-Qu'ombre dans la nuit
-
-Disparaît, conspire,
-
-Sans jamais d'ennui.
-
- \
-Gare au chat qui file
-
-Derrière une fleur,
-
-Souple, volubile,
-
-Curieux, renifleur.
-
- \
-Gare au chat qui chasse
-
-Discrète souris,
-
-Dans la nuit qui passe
-
-Tous les chats sont gris.
+Gare au chat qui chasse  
+Discrète souris,  
+Dans la nuit qui passe  
+Tous les chats sont gris.  

@@ -21,46 +21,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-A petits pas lassés
+A petits pas lassés  
+Les petits vieux se disent  
+Qu'on les voit tout tassés  
+Comme des ombres grises.  
 
-Les petits vieux se disent
+Sont-ils un peu rêveurs,  
+Les petits vieux fragiles,  
+L'autrefois des saveurs  
+Et des châteaux d'argiles...  
 
-Qu'on les voit tout tassés
+Ils vont jusqu'au jardin,  
+Des petits pas qui frottent,  
+Un escargot gredin,  
+Voici chansons qui trottent !  
 
-Comme des ombres grises.
+Souvenirs cultivés,  
+Les petits vieux fredonnent,  
+Leurs émois sont privés,  
+Les fadas se pardonnent.  
 
- \
-Sont-ils un peu rêveurs,
-
-Les petits vieux fragiles,
-
-L'autrefois des saveurs
-
-Et des châteaux d'argiles...
-
- \
-Ils vont jusqu'au jardin,
-
-Des petits pas qui frottent,
-
-Un escargot gredin,
-
-Voici chansons qui trottent !
-
- \
-Souvenirs cultivés,
-
-Les petits vieux fredonnent,
-
-Leurs émois sont privés,
-
-Les fadas se pardonnent.
-
- \
-A petits pas pesants
-
-Ils s'assoient pour attendre
-
-Rêves satisfaisants,
-
-Petits vieux au coeur tendre.
+A petits pas pesants  
+Ils s'assoient pour attendre  
+Rêves satisfaisants,  
+Petits vieux au coeur tendre.  

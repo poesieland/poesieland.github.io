@@ -10,49 +10,29 @@ verseLength = 2
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 locations = [ "Mont des Cats" ]
 +++
+Un ange  
+Grandit,  
+Ciel dit  
+Mélange.  
 
-Un ange
+Soyeux  
+Voilage,  
+Filage  
+Aux yeux.  
 
-Grandit,
+Silhouette  
+Emeut,  
+Se meut  
+Girouette.  
 
-Ciel dit
+Ailé  
+L'espace  
+Se place  
+Brûlé  
 
-Mélange.
-
- \
-Soyeux
-
-Voilage,
-
-Filage
-
-Aux yeux.
-
- \
-Silhouette
-
-Emeut,
-
-Se meut
-
-Girouette.
-
- \
-Ailé
-
-L'espace
-
-Se place
-
-Brûlé
-
- \
-De rose
-
-Au soir,
-
-S'asseoir
-
-S'impose.
+De rose  
+Au soir,  
+S'asseoir  
+S'impose.  
 
 {{< figure src="/images/l_ange_dans_le_ciel_21_0.jpg" title="Mont des Cats, 2024" caption="Le 1er août" >}}

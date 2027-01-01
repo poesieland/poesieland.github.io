@@ -8,29 +8,17 @@ tags = ["nature", "2025", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le vent qui lance  
+Comme fétu  
+L'oiseau têtu  
+Chante et balance.  
 
-Le vent qui lance
+Le vent si fort  
+Rôde, tempête,  
+Explore et pète  
+Au pied du fort.  
 
-Comme fétu
-
-L'oiseau têtu
-
-Chante et balance.
-
- \
-Le vent si fort
-
-Rôde, tempête,
-
-Explore et pète
-
-Au pied du fort.
-
- \
-Le vent circule
-
-Sur terre et mer
-
-Et triste, amer
-
-Soudain s'annule.
+Le vent circule  
+Sur terre et mer  
+Et triste, amer  
+Soudain s'annule.  

@@ -9,22 +9,14 @@ acrostiche = "Ave Maria"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Avant que je m'en aille
-
-Vers l'ombre, la grisaille,
-
-Ecoute donc mon cœur,
-
-Marie, et la douleur
-
-Apaisée en prière...
-
-Retiens dans ta lumière
-
-Ivre, blanche, la paix,
-
-Aube, exhale souhaits...
+Avant que je m'en aille  
+Vers l'ombre, la grisaille,  
+Ecoute donc mon cœur,  
+Marie, et la douleur  
+Apaisée en prière...  
+Retiens dans ta lumière  
+Ivre, blanche, la paix,  
+Aube, exhale souhaits...  
 
 {{% callout style="primary" %}}
 Acrostiche : Ave Maria.

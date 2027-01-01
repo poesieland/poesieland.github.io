@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dans l'aube enchantée
+Dans l'aube enchantée  
+Laisser ses douleurs,  
+Morsure plantée  
+De mille couleurs !  
 
-Laisser ses douleurs,
+Dame lune est fière  
+Du grand ciel sorcier :  
+Projette lumière  
+En maître drapier !  
 
-Morsure plantée
-
-De mille couleurs !
-
- \
-Dame lune est fière
-
-Du grand ciel sorcier :
-
-Projette lumière
-
-En maître drapier !
-
- \
-L'aube qui résonne
-
-D'un trop grand éclat
-
-Le rêve arraisonne
-
-Et je reste là.
+L'aube qui résonne  
+D'un trop grand éclat  
+Le rêve arraisonne  
+Et je reste là.  

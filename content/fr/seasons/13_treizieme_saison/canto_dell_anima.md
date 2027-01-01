@@ -18,36 +18,22 @@ verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Ecce horae nostrae"
 +++
+Comment viendrai-je enfin pour chanter tes louanges ?  
+Au-delà de ce temps si cher que je loue, anges  
+Naissent dans la chapelle où le chœur grégorien  
+Tend vers l'infini bleu d'une bougie et rien,  
+Offenses et pardons, en vain ne se répète.  
 
-Comment viendrai-je enfin pour chanter tes louanges ?
+Désirs et passions, notre cœur, notre tête  
+Enchaînés, ô mon Père, écoute, si précieux,  
+L'air de cette supplique ! Un parfum monte aux cieux  
+Libéré de la peine en ce miserere :  
 
-Au-delà de ce temps si cher que je loue, anges
-
-Naissent dans la chapelle où le chœur grégorien
-
-Tend vers l'infini bleu d'une bougie et rien,
-
-Offenses et pardons, en vain ne se répète.
-
- \
-Désirs et passions, notre cœur, notre tête
-
-Enchaînés, ô mon Père, écoute, si précieux,
-
-L'air de cette supplique ! Un parfum monte aux cieux
-
-Libéré de la peine en ce miserere :
-
- \
-A cela tu réponds : "Ecce horae nostrae"...
-
-Nos pas te suivent, l'âme est prête à pardonner,
-
-Intime, quand la cloche absolvant, vient donner
-
-Message plus fidèle à l'étoile, lumière...
-
-Anima dans l'éclat élevé de prière.
+A cela tu réponds : "Ecce horae nostrae"...  
+Nos pas te suivent, l'âme est prête à pardonner,  
+Intime, quand la cloche absolvant, vient donner  
+Message plus fidèle à l'étoile, lumière...  
+Anima dans l'éclat élevé de prière.  
 
 {{% callout style="primary" %}}
 "Chant de l'âme" en italien.

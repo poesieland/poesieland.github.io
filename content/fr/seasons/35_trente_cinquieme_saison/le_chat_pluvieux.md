@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat pluvieux
+Gare au chat pluvieux  
+Saupoudré de perles,  
+Diamants des envieux  
+Jaseraient les merles ;  
 
-Saupoudré de perles,
+Gare au chat mouillé  
+D'un manteau de bruine,  
+Gare au chat rouillé  
+Par la pluie, en ruine !  
 
-Diamants des envieux
-
-Jaseraient les merles ;
-
- \
-Gare au chat mouillé
-
-D'un manteau de bruine,
-
-Gare au chat rouillé
-
-Par la pluie, en ruine !
-
- \
-Gare au chat qui sort,
-
-Juste une balade,
-
-Vite, d'un essor,
-
-Rentre en marmelade !
+Gare au chat qui sort,  
+Juste une balade,  
+Vite, d'un essor,  
+Rentre en marmelade !  

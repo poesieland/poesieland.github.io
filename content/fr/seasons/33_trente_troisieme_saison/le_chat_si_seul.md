@@ -9,33 +9,21 @@ info = "Entendez-vous aussi \"Stone, le monde est stone...\" ?"
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Un dernier chat s'ennuie, un dernier chat se traîne,  
+*Seul, le chat si seul* miaule, un air sinistre, hagard,  
+A la fenêtre au loin se porte son regard,  
+Un oiseau ? Le ciel morne, une absence le freine,  
 
-Un dernier chat s'ennuie, un dernier chat se traîne,
+*Seul, le chat si seul* tremble, à son coeur délaissé  
+A la fenêtre encore un rêve minuscule  
+S'endort ; reviendront l'aube et puis le crépuscule,  
+*Seul, le chat si seul* sort, va faire un tour pressé.  
 
-*Seul, le chat si seul* miaule, un air sinistre, hagard,
-
-A la fenêtre au loin se porte son regard,
-
-Un oiseau ? Le ciel morne, une absence le freine,
-
- \
-*Seul, le chat si seul* tremble, à son coeur délaissé
-
-A la fenêtre encore un rêve minuscule
-
-S'endort ; reviendront l'aube et puis le crépuscule,
-
-*Seul, le chat si seul* sort, va faire un tour pressé.
-
- \
-Un dernier chat soupire et puis se roule en boule,
-
-Dormir pour oublier l'équilibre cassé,
-
-*Seul, le chat si seul* un jour pluvieux fracassé
-
-Attendra le soleil au printemps qui s'écoule.
+Un dernier chat soupire et puis se roule en boule,  
+Dormir pour oublier l'équilibre cassé,  
+*Seul, le chat si seul* un jour pluvieux fracassé  
+Attendra le soleil au printemps qui s'écoule.  
 
 {{% callout style="primary" %}}
-Entendez-vous aussi "Stone, le monde est stone..." ?
+Entendez-vous aussi "Stone, le monde est stone..." ?.
 {{% /callout %}}

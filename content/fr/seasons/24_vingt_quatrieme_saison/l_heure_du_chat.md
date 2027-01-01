@@ -8,29 +8,17 @@ tags = ["attitudes", "2025", "dissyllabe"]
 verseLength = 2
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le chat  
+Chatouille,  
+Lèche, ah,  
+Ca mouille !  
 
-Le chat
+Au roi  
+Servile,  
+Me croit  
+Utile ?  
 
-Chatouille,
-
-Lèche, ah,
-
-Ca mouille !
-
- \
-Au roi
-
-Servile,
-
-Me croit
-
-Utile ?
-
- \
-Matou
-
-Demeure :
-
-C'est tout ?
-
-C'est l'heure !
+Matou  
+Demeure :  
+C'est tout ?  
+C'est l'heure !  

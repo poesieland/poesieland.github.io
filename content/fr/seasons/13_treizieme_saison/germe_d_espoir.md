@@ -9,32 +9,20 @@ acrostiche = "Germe d'espoir"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Guéris nos cœurs de la souillure  
+Et prie, ô Vierge, ton enfant  
+Revient vers Toi pour maintenant  
+Miracle, foi, te chanter pure  
 
-Guéris nos cœurs de la souillure
+Et libérer l'ancien péché.  
+Donnant l'amour tu lui pardonnes,  
+Ecoute ! Paisibles résonnent  
+Ses pas au dallage ébréché.  
 
-Et prie, ô Vierge, ton enfant
-
-Revient vers Toi pour maintenant
-
-Miracle, foi, te chanter pure
-
- \
-Et libérer l'ancien péché.
-
-Donnant l'amour tu lui pardonnes,
-
-Ecoute ! Paisibles résonnent
-
-Ses pas au dallage ébréché.
-
- \
-Par l'oratorio de lumière
-
-Offre à nos âmes, plus vivant,
-
-Intime énergie, et devant,
-
-Reine, le souffle de prière.
+Par l'oratorio de lumière  
+Offre à nos âmes, plus vivant,  
+Intime énergie, et devant,  
+Reine, le souffle de prière.  
 
 {{% callout style="primary" %}}
 Acrostiche : Germe d'espoir.

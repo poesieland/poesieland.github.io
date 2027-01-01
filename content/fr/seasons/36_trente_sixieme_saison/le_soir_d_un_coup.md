@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je ne saurais le dire en prose :
+Je ne saurais le dire en prose :  
+D'un coup le soir fait sa diva,  
+A l'unisson, juste du rose,  
+Entends-tu le premier vivat ?  
 
-D'un coup le soir fait sa diva,
+Le soir frissonne et s'abandonne,  
+Une fugue en mode majeur,  
+Il a sombré, le ciel d'automne,  
+Le chef d'orchestre était rageur.  
 
-A l'unisson, juste du rose,
-
-Entends-tu le premier vivat ?
-
- \
-Le soir frissonne et s'abandonne,
-
-Une fugue en mode majeur,
-
-Il a sombré, le ciel d'automne,
-
-Le chef d'orchestre était rageur.
-
- \
-Adieu, la couleur ingénue,
-
-Hélas la nuit vient ici-bas,
-
-Ai-je rêvé ? Je vois la nue
-
-Triste, pensive à ses ébats.
+Adieu, la couleur ingénue,  
+Hélas la nuit vient ici-bas,  
+Ai-je rêvé ? Je vois la nue  
+Triste, pensive à ses ébats.  

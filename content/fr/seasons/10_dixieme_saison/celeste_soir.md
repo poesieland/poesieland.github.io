@@ -9,32 +9,20 @@ acrostiche = "Le ciel du soir"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le ciel était clair tout à l'heure,  
+Etrange, métamorphosé,  
+Cyan sur le toit de ma demeure  
+Il a perdu son chant rosé.  
 
-Le ciel était clair tout à l'heure,
+Et parmi tous ces gens qui passent,  
+Libres, de plus en plus furtifs,  
+Disparaissent contours et traces  
+Unis dans l'outremer, plaintifs.  
 
-Etrange, métamorphosé,
-
-Cyan sur le toit de ma demeure
-
-Il a perdu son chant rosé.
-
- \
-Et parmi tous ces gens qui passent,
-
-Libres, de plus en plus furtifs,
-
-Disparaissent contours et traces
-
-Unis dans l'outremer, plaintifs.
-
- \
-Sur les toits quand viendra la lune
-
-Osant bercer l'angle d'un mur
-
-Ivres, peintes une par une,
-
-Rieuses étoiles : soir pur !
+Sur les toits quand viendra la lune  
+Osant bercer l'angle d'un mur  
+Ivres, peintes une par une,  
+Rieuses étoiles : soir pur !  
 
 {{% callout style="primary" %}}
 Acrostiche : Le ciel du soir.

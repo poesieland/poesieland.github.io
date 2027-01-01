@@ -8,38 +8,22 @@ tags = ["ombres et lumières", "1997", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Lune de nacelle,  
+Ma lune en berceau,  
+Une conque belle,  
+Un reflet sur l'eau.  
 
-Lune de nacelle,
+La nuit s'amourache  
+Des pleurs d'un enfant.  
+Mon esprit se cache  
+En son firmament.  
 
-Ma lune en berceau,
+Lune, lune brune  
+Avant le matin,  
+Mystère de rune,  
+Perle au cœur mutin.  
 
-Une conque belle,
-
-Un reflet sur l'eau.
-
- \
-La nuit s'amourache
-
-Des pleurs d'un enfant.
-
-Mon esprit se cache
-
-En son firmament.
-
- \
-Lune, lune brune
-
-Avant le matin,
-
-Mystère de rune,
-
-Perle au cœur mutin.
-
- \
-Ton esprit s'amuse
-
-Au gré du profil,
-
-Sois ma douce muse
-
-Fine comme un cil.
+Ton esprit s'amuse  
+Au gré du profil,  
+Sois ma douce muse  
+Fine comme un cil.  

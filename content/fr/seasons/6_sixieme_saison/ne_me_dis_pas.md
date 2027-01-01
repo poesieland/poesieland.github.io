@@ -9,26 +9,16 @@ acrostiche = "Ne me dis pas"
 verseLength = 10
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Ne me dis pas ce que ton cœur cachait
-
-En son silence, et ton âme cherchait...
-
-Mets la musique andante sous ta plume,
-
-Ecris d'un geste où ton regard s'allume
-
-De rêverie, et recrée un décor
-
-Illumineur d'une page ténor !
-
-Sous ta main douce apaise donc la fièvre
-
-Pour effleurer le papier sous ta lèvre :
-
-Ardents ton souffle et les mots écrivains ;
-
-Surtout ne dis l'âme que tu retiens.
+Ne me dis pas ce que ton cœur cachait  
+En son silence, et ton âme cherchait...  
+Mets la musique andante sous ta plume,  
+Ecris d'un geste où ton regard s'allume  
+De rêverie, et recrée un décor  
+Illumineur d'une page ténor !  
+Sous ta main douce apaise donc la fièvre  
+Pour effleurer le papier sous ta lèvre :  
+Ardents ton souffle et les mots écrivains ;  
+Surtout ne dis l'âme que tu retiens.  
 
 {{% callout style="primary" %}}
 Acrostiche : Ne me dis pas.

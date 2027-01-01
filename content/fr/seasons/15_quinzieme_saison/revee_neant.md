@@ -9,27 +9,17 @@ acrostiche = "Rêvée, néant"
 verseLength = 10
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Reprends ton cœur, je vais me rendormir,  
+Et je me tais mais je pourrais gémir,  
+Vive, méchante, ayant giflé ton âme.  
+En jour meilleur je connaîtrai la flamme,  
+Elle sera plus que tendresse : émoi.  
 
-Reprends ton cœur, je vais me rendormir,
-
-Et je me tais mais je pourrais gémir,
-
-Vive, méchante, ayant giflé ton âme.
-
-En jour meilleur je connaîtrai la flamme,
-
-Elle sera plus que tendresse : émoi.
-
- \
-Ne me regarde ou n'imagine, moi,
-
-Eclat de vie au lieu de solitude,
-
-Adieu, n'ai pas trouvé ma plénitude ;
-
-Néant nous mange, et demain pour chacun
-
-Tisse fils d'un sombre destin taquin.
+Ne me regarde ou n'imagine, moi,  
+Eclat de vie au lieu de solitude,  
+Adieu, n'ai pas trouvé ma plénitude ;  
+Néant nous mange, et demain pour chacun  
+Tisse fils d'un sombre destin taquin.  
 
 {{% callout style="primary" %}}
 Acrostiche : Rêvée, néant.

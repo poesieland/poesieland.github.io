@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots se mêlent,
+Les mots se mêlent,  
+Bulles de voeux,  
+Les mots s'emmêlent  
+De mille noeuds !  
 
-Bulles de voeux,
+Les mots sans trêve,  
+Les mots venus,  
+Bulles de rêve,  
+Sucrés, charnus !  
 
-Les mots s'emmêlent
-
-De mille noeuds !
-
- \
-Les mots sans trêve,
-
-Les mots venus,
-
-Bulles de rêve,
-
-Sucrés, charnus !
-
- \
-Les mots-arpèges
-
-Comme forêts
-
-Qui nous protègent,
-
-Les mots sont prêts !
+Les mots-arpèges  
+Comme forêts  
+Qui nous protègent,  
+Les mots sont prêts !  

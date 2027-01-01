@@ -9,50 +9,30 @@ info = "Reprise du premier vers d'un [poème de la cinquième saison](../5_cinqu
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Si j'ai du sable au fond du coeur  
+Comme dans l'océan si vaste  
+C'est pour y tracer dessin chaste,  
+Effacer l'ombre de rancoeur.  
 
-Si j'ai du sable au fond du coeur
+S'il suffisait d'un grain de sable  
+Pour détraquer et dérailler,  
+Pour parvenir à s'éveiller  
+Il en faudrait dune ineffable.  
 
-Comme dans l'océan si vaste
+S'il suffisait d'un grain de sel  
+Pour rendre vérité piquante  
+Il en faut dix au plat qui chante,  
+Travestir rites et missel.  
 
-C'est pour y tracer dessin chaste,
+S'il suffit d'un grain de folie,  
+Il est fragile, il est fêlé,  
+Il peut soudain se desceller,  
+Sombrer comme mélancolie.  
 
-Effacer l'ombre de rancoeur.
-
- \
-S'il suffisait d'un grain de sable
-
-Pour détraquer et dérailler,
-
-Pour parvenir à s'éveiller
-
-Il en faudrait dune ineffable.
-
- \
-S'il suffisait d'un grain de sel
-
-Pour rendre vérité piquante
-
-Il en faut dix au plat qui chante,
-
-Travestir rites et missel.
-
- \
-S'il suffit d'un grain de folie,
-
-Il est fragile, il est fêlé,
-
-Il peut soudain se desceller,
-
-Sombrer comme mélancolie.
-
- \
-Si j'ai la mer au bord des yeux
-
-C'est trop d'amour, reconnaissance :
-
-Gratitude de ma naissance
-
-File au sablier merveilleux.
+Si j'ai la mer au bord des yeux  
+C'est trop d'amour, reconnaissance :  
+Gratitude de ma naissance  
+File au sablier merveilleux.  
 
 {{% callout style="primary" %}}
 Reprise du premier vers d'un [poème de la cinquième saison](../5_cinquieme_saison/si_j_ai_du_sable).

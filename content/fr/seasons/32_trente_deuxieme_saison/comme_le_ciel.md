@@ -22,40 +22,25 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Comme le ciel est dans le coeur
+Comme le ciel est dans le coeur  
+Je vois ton âme souriante,  
+Comme le temps n'a pas rancoeur  
+Je vois ton âme si brillante ;  
 
-Je vois ton âme souriante,
+Comme le ciel est dans le vent  
+J'entends les arbres qui babillent,  
+Comme le temps aux jours d'avant  
+Je t'entends siffler quelques trilles ;  
 
-Comme le temps n'a pas rancoeur
+Comme le ciel de part en part  
+Je sais la lumière infinie,  
+Comme ton âme en son départ  
+Je sais toute douleur bannie.  
 
-Je vois ton âme si brillante ;
-
- \
-Comme le ciel est dans le vent
-
-J'entends les arbres qui babillent,
-
-Comme le temps aux jours d'avant
-
-Je t'entends siffler quelques trilles ;
-
- \
-Comme le ciel de part en part
-
-Je sais la lumière infinie,
-
-Comme ton âme en son départ
-
-Je sais toute douleur bannie.
-
- \
-Comme le ciel en ce printemps
-
-Tellement vert qui t'a vu naître
-
-Un souvenir quelques instants
-
-Comme le ciel te fait paraître.
+Comme le ciel en ce printemps  
+Tellement vert qui t'a vu naître  
+Un souvenir quelques instants  
+Comme le ciel te fait paraître.  
 
 {{% callout style="primary" %}}
 A mon papa.

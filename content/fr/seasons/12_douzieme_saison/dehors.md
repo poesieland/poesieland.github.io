@@ -15,18 +15,12 @@ acrostiche = "Dehors"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Dehors le ciel se couche
-
-Et l'ombre neuve accouche
-
-Humaine, d'un lutin,
-
-Ô la fée à son teint
-
-Rassemble une berceuse
-
-Sur les toits, amoureuse...
+Dehors le ciel se couche  
+Et l'ombre neuve accouche  
+Humaine, d'un lutin,  
+Ô la fée à son teint  
+Rassemble une berceuse  
+Sur les toits, amoureuse...  
 
 {{% callout style="primary" %}}
 Acrostiche : Dehors.

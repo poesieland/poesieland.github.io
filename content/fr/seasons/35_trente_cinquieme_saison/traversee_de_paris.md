@@ -23,49 +23,30 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'hautaine basilique
+L'hautaine basilique  
+Par un jour de printemps  
+Me fit d'une mimique :  
+Tu le sais, il est temps.  
 
-Par un jour de printemps
+Alors, quittant le centre  
+Je montais en métro,  
+Tout Paris, sous son ventre,  
+Chuchoté, comme au trot.  
 
-Me fit d'une mimique :
+Me voici, je dévale,  
+Paris chante avec moi,  
+Citadine s'étale !  
+Au soleil tant d'émoi.  
 
-Tu le sais, il est temps.
+J'aurais marché deux heures,  
+Traversé mon Paris ;  
+Les souvenirs demeurent  
+Attachants, un peu gris,  
 
- \
-Alors, quittant le centre
-
-Je montais en métro,
-
-Tout Paris, sous son ventre,
-
-Chuchoté, comme au trot.
-
- \
-Me voici, je dévale,
-
-Paris chante avec moi,
-
-Citadine s'étale !
-
-Au soleil tant d'émoi.
-
- \
-J'aurais marché deux heures,
-
-Traversé mon Paris ;
-
-Les souvenirs demeurent
-
-Attachants, un peu gris,
-
- \
-D'un dernier pas tranquille.
-
-Un autre soir aux Champs
-
-On célébra deux mille
-
-De rires et de chants.
+D'un dernier pas tranquille.  
+Un autre soir aux Champs  
+On célébra deux mille  
+De rires et de chants.  
 
 {{< figure src="/images/traversee_de_paris_35_0.jpg" title="Paris, 2004" caption="Vue vers le nord depuis la place d'Italie, le 14 mars. Au centre gauche, l'immense Panthéon. Sur la droite, si loin... la basilique du Sacré-Coeur (Montmartre). Cette vue est remarquable car elle couvre un grand nombre d'édifices religieux majeurs : à gauche du Panthéon : Saint-Sulpice, Saint-Germain-des-Prés, et à sa droite : Notre-Dame de Paris." >}}
 

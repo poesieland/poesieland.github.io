@@ -9,41 +9,25 @@ acrostiche = "La musique des mots"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La musique des mots,  
+Arpège sans paroles  
+Murmure cabrioles  
+Uniques comme émaux.  
 
-La musique des mots,
+Sais-tu que le silence  
+Irradie entre-temps ?  
+Qu'au bout de ce printemps  
+Un autre chœur commence ?  
 
-Arpège sans paroles
+Ecoute les accords  
+De nos orgues nouvelles,  
+Etre... juste hirondelles,  
+Sculpter dans les voix d'ors.  
 
-Murmure cabrioles
-
-Uniques comme émaux.
-
- \
-Sais-tu que le silence
-
-Irradie entre-temps ?
-
-Qu'au bout de ce printemps
-
-Un autre chœur commence ?
-
- \
-Ecoute les accords
-
-De nos orgues nouvelles,
-
-Etre... juste hirondelles,
-
-Sculpter dans les voix d'ors.
-
- \
-Mets ta main sur ma lèvre,
-
-Offre de nouveaux sons
-
-Troublés que nous blessons
-
-Sur l'autel de l'orfèvre.
+Mets ta main sur ma lèvre,  
+Offre de nouveaux sons  
+Troublés que nous blessons  
+Sur l'autel de l'orfèvre.  
 
 {{% callout style="primary" %}}
 Acrostiche : La musique des mots.

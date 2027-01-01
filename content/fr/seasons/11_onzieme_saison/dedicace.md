@@ -9,23 +9,15 @@ acrostiche = "Dédicace"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Dédiée au théâtre, une belle  
+Esquisse effleure, illuminant  
+De son timbre l'âme rebelle  
+Invitée où le chœur menant  
 
-Dédiée au théâtre, une belle
-
-Esquisse effleure, illuminant
-
-De son timbre l'âme rebelle
-
-Invitée où le chœur menant
-
- \
-Cette danse séduit d'emblée
-
-Altissimo le trémolo
-
-Caché. En un parfum troublée
-
-Eclats, dédicace solo.
+Cette danse séduit d'emblée  
+Altissimo le trémolo  
+Caché. En un parfum troublée  
+Eclats, dédicace solo.  
 
 {{% callout style="primary" %}}
 Acrostiche : Dédicace.

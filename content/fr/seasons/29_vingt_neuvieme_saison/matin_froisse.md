@@ -23,28 +23,17 @@ doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: Le ciel est **calme, floconneux**
 ---
-Le ciel est calme, floconneux
+Le ciel est calme, floconneux  
+Comme il a fumé le cigare,  
+Au matin froissé, boutonneux,  
+Un maquillage qui s'égare.  
 
-Comme il a fumé le cigare,
+Un jour nouveau rebalbutie  
+Son appel à l'oisiveté,  
+Déchire ciel en calvitie  
+Artistique au temps breveté.  
 
-Au matin froissé, boutonneux,
-
-Un maquillage qui s'égare.
-
- \
-Un jour nouveau rebalbutie
-
-Son appel à l'oisiveté,
-
-Déchire ciel en calvitie
-
-Artistique au temps breveté.
-
- \
-Regarde bien, retrouve l'ange
-
-Soufflé de ton rêve éveillé,
-
-Chaque couleur qui se mélange
-
-Respire au coeur émerveillé.
+Regarde bien, retrouve l'ange  
+Soufflé de ton rêve éveillé,  
+Chaque couleur qui se mélange  
+Respire au coeur émerveillé.  

@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel est gris sans trépidance,
+Le ciel est gris sans trépidance,  
+Peut-être même un peu bouché,  
+Douce, légère décadence  
+Du matin qui reste couché.  
 
-Peut-être même un peu bouché,
+Le ciel est gris comme s'arrange  
+Un faux désespoir à surseoir,  
+Sans crier gare une heure change,  
+Et puis, soudain, déjà le soir ?  
 
-Douce, légère décadence
-
-Du matin qui reste couché.
-
- \
-Le ciel est gris comme s'arrange
-
-Un faux désespoir à surseoir,
-
-Sans crier gare une heure change,
-
-Et puis, soudain, déjà le soir ?
-
- \
-Le ciel est gris comme rocaille,
-
-C'est bien l'automne que voilà,
-
-Brumeux de son aplat sans faille,
-
-Il s'est dit, faisons ce choix-là.
+Le ciel est gris comme rocaille,  
+C'est bien l'automne que voilà,  
+Brumeux de son aplat sans faille,  
+Il s'est dit, faisons ce choix-là.  

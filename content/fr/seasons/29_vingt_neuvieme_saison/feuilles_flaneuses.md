@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Virevoltant
+Virevoltant  
+Au coeur d'automne  
+Flâne, frissonne  
+Jaune pétant :  
 
-Au coeur d'automne
+La feuille emporte  
+Rêves ailleurs  
+Venus meilleurs  
+Choir à ta porte.  
 
-Flâne, frissonne
-
-Jaune pétant :
-
- \
-La feuille emporte
-
-Rêves ailleurs
-
-Venus meilleurs
-
-Choir à ta porte.
-
- \
-Flânent menus
-
-Bris et volutes,
-
-Les feuilles luttent,
-
-Rêves ténus.
+Flânent menus  
+Bris et volutes,  
+Les feuilles luttent,  
+Rêves ténus.  

@@ -25,19 +25,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dis-moi, es-tu déjà mort, l'arbre ?
+Dis-moi, es-tu déjà mort, l'arbre ?  
+Sur ton tronc je pose mes mains  
+Mais ce soupir reste de marbre,  
+Quels rêves à nos lendemains ?  
 
-Sur ton tronc je pose mes mains
-
-Mais ce soupir reste de marbre,
-
-Quels rêves à nos lendemains ?
-
- \
-Et si, guetteur, l'hiver nous croque,
-
-Ecoute un coeur qui bat tout bas,
-
-Le mien ? Le tien ? L'arbre baroque
-
-A t-il perdu tout ses combats ?
+Et si, guetteur, l'hiver nous croque,  
+Ecoute un coeur qui bat tout bas,  
+Le mien ? Le tien ? L'arbre baroque  
+A t-il perdu tout ses combats ?  

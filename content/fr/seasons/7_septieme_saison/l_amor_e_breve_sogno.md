@@ -17,41 +17,25 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "D'après la chanson \"Lucifero, quel giorno\" (Emma Shapplin)"
 +++
+L'amour est aussi bref qu'un songe,  
+Ainsi que d'aile un battement,  
+Mais quelquefois c'est un mensonge  
+Oser le croire fou vraiment.  
 
-L'amour est aussi bref qu'un songe,
+Rêver, c'est lui qu'on crucifie  
+En papillon, palpite encor ;  
+Brisé son cœur pourtant défie  
+Rires et pleurs, désirs plus forts.  
 
-Ainsi que d'aile un battement,
+Entre nos doigts le vent s'échappe,  
+Vouloir le suivre c'est périr,  
+Et ne veut-il que l'on l'attrape  
+Singé d'un cri : "Je veux mourir".  
 
-Mais quelquefois c'est un mensonge
-
-Oser le croire fou vraiment.
-
- \
-Rêver, c'est lui qu'on crucifie
-
-En papillon, palpite encor ;
-
-Brisé son cœur pourtant défie
-
-Rires et pleurs, désirs plus forts.
-
- \
-Entre nos doigts le vent s'échappe,
-
-Vouloir le suivre c'est périr,
-
-Et ne veut-il que l'on l'attrape
-
-Singé d'un cri : "Je veux mourir".
-
- \
-Oser le voir à jamais libre
-
-Grisé de nouvelles couleurs
-
-Né d'immortel souffle qui vibre
-
-Où ne répondent que douleurs...
+Oser le voir à jamais libre  
+Grisé de nouvelles couleurs  
+Né d'immortel souffle qui vibre  
+Où ne répondent que douleurs...  
 
 {{% callout style="primary" %}}
 D'après la chanson "Lucifero, quel giorno" d'Emma Shapplin.

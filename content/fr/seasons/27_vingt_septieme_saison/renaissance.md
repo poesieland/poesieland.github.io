@@ -9,47 +9,27 @@ info = "Métrique variable : 4, 3."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Jamais n'oublie  
+D'où tu viens  
+Quand l'ombre plie  
+Rêves tiens.  
 
-Jamais n'oublie
+Jamais ne mâche  
+Tes remords  
+Quand l'ombre lâche  
+Les temps morts.  
 
-D'où tu viens
+Aujourd'hui vivre  
+Tout, vraiment,  
+La joie enivre  
+Firmament.  
 
-Quand l'ombre plie
+Aujourd'hui naître  
+A son ciel,  
+Libérer l'être,  
+Miel ou fiel.  
 
-Rêves tiens.
-
- \
-Jamais ne mâche
-
-Tes remords
-
-Quand l'ombre lâche
-
-Les temps morts.
-
- \
-Aujourd'hui vivre
-
-Tout, vraiment,
-
-La joie enivre
-
-Firmament.
-
- \
-Aujourd'hui naître
-
-A son ciel,
-
-Libérer l'être,
-
-Miel ou fiel.
-
- \
-Aujourd'hui chante,
-
-Danse et cours,
-
-L'ombre méchante
-
-N'a plus cours.
+Aujourd'hui chante,  
+Danse et cours,  
+L'ombre méchante  
+N'a plus cours.  

@@ -9,32 +9,20 @@ acrostiche = "Aube d'un coeur"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Avec toi j'ai revu l'aube  
+Un jour d'un matin nouveau.  
+Bénite de sa bulle, aube  
+En crinière de louve, eau  
 
-Avec toi j'ai revu l'aube
+Diaphane puis vers les roses.  
+Une Rome éveille aux temps  
+Nus le temple : Dieu des choses  
+Contemple, urnes et portants  
 
-Un jour d'un matin nouveau.
-
-Bénite de sa bulle, aube
-
-En crinière de louve, eau
-
- \
-Diaphane puis vers les roses.
-
-Une Rome éveille aux temps
-
-Nus le temple : Dieu des choses
-
-Contemple, urnes et portants
-
- \
-Où le soleil qui traverse
-
-Effleure colonne et toit.
-
-Un vieil homme prie, il berce
-
-Rêves immortels en toi.
+Où le soleil qui traverse  
+Effleure colonne et toit.  
+Un vieil homme prie, il berce  
+Rêves immortels en toi.  
 
 {{% callout style="primary" %}}
 Acrostiche : Aube d'un coeur.

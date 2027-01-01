@@ -9,18 +9,12 @@ acrostiche = "Tu sais"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Tous les mots que l'on pourrait dire
-
-Uniront leur sens, à s'écrire...
-
-Sans musique, sur le papier
-
-Attendent-ils de s'écrier ?
-
-Inanimés les mots se meurent
-
-Sur le grand livre de nos heures.
+Tous les mots que l'on pourrait dire  
+Uniront leur sens, à s'écrire...  
+Sans musique, sur le papier  
+Attendent-ils de s'écrier ?  
+Inanimés les mots se meurent  
+Sur le grand livre de nos heures.  
 
 {{% callout style="primary" %}}
 Acrostiche : Tu sais.

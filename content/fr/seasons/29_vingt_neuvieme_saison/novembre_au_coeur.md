@@ -25,31 +25,20 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: Novembre au coeur torpille
 wordcloud: Novembre coeur torpille
 ---
-Tout doucement dernière
+Tout doucement dernière  
+Avec son coeur gélif  
+Mets-la d'un geste vif  
+Franche, à ta boutonnière,  
 
-Avec son coeur gélif
+Et reviens avec moi  
+Marcher sur cette allée.  
+Amère ou bien salée  
+L'ombre de notre émoi  
 
-Mets-la d'un geste vif
-
-Franche, à ta boutonnière,
-
- \
-Et reviens avec moi
-
-Marcher sur cette allée.
-
-Amère ou bien salée
-
-L'ombre de notre émoi
-
- \
-D'un éclat s'éparpille.
-
-Viens donc, mon âme soeur,
-
-Une fausse douceur,
-
-Novembre au coeur torpille.
+D'un éclat s'éparpille.  
+Viens donc, mon âme soeur,  
+Une fausse douceur,  
+Novembre au coeur torpille.  
 
 {{% callout style="primary" %}}
 En pensant à la rose à la boutonnière de [ce poème de la vingt-deuxième saison](../22_vingt_deuxieme_saison/parfum_d_octobre).

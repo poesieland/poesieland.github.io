@@ -10,41 +10,25 @@ acrostiche = "Una pagina si torna"
 verseLength = 11
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Un sourire qui ne veut plus rien me dire  
+Non ! Le cœur est mort. Adieu sans un retour.  
+Aimé sans doute, on ne pourra plus traduire  
+Passage éphémère, inventé de l'amour.  
 
-Un sourire qui ne veut plus rien me dire
+Aujourd'hui le monde est devenu trop vaste  
+Grise joie, il ment pour oublier le ciel  
+Immense abîme où j'ai noyé l'amour chaste  
+Nu. Le rêve plus ne songe l'essentiel...  
 
-Non ! Le cœur est mort. Adieu sans un retour.
+Au temps maudit mais pourtant si salutaire  
+Souris toujours ! Vis ! Un jour je t'ai capté  
+Invisible et vrai, tu m'as croisée et j'erre :  
+Ton destin c'était l'immortel à dompter.  
 
-Aimé sans doute, on ne pourra plus traduire
-
-Passage éphémère, inventé de l'amour.
-
- \
-Aujourd'hui le monde est devenu trop vaste
-
-Grise joie, il ment pour oublier le ciel
-
-Immense abîme où j'ai noyé l'amour chaste
-
-Nu. Le rêve plus ne songe l'essentiel...
-
- \
-Au temps maudit mais pourtant si salutaire
-
-Souris toujours ! Vis ! Un jour je t'ai capté
-
-Invisible et vrai, tu m'as croisée et j'erre :
-
-Ton destin c'était l'immortel à dompter.
-
- \
-Oublions, s'enfuir, solution peut-être
-
-Renier l'ombre amère où surgit une voix
-
-Nécrose de l'âme au rocher du non-être
-
-Adieu ! Tu ne sais que je ne te revois !
+Oublions, s'enfuir, solution peut-être  
+Renier l'ombre amère où surgit une voix  
+Nécrose de l'âme au rocher du non-être  
+Adieu ! Tu ne sais que je ne te revois !  
 
 {{% callout style="primary" %}}
 "Une page se tourne" en italien.

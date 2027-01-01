@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Matin failli,
+Matin failli,  
+Langueur d'automne,  
+Langueur jaillit,  
+Matin m'étonne ;  
 
-Langueur d'automne,
+Matin vénal,  
+Langueur et ruine,  
+Tout automnal,  
+Matin de bruine ;  
 
-Langueur jaillit,
+Et démembré  
+Par litanie,  
+Langueur... Ambré  
+D'une avanie  
 
-Matin m'étonne ;
-
- \
-Matin vénal,
-
-Langueur et ruine,
-
-Tout automnal,
-
-Matin de bruine ;
-
- \
-Et démembré
-
-Par litanie,
-
-Langueur... Ambré
-
-D'une avanie
-
- \
-Matin, remords
-
-De couche tiède,
-
-Langueur des morts
-
-Sans intermède.
+Matin, remords  
+De couche tiède,  
+Langueur des morts  
+Sans intermède.  

@@ -9,23 +9,15 @@ acrostiche = "Esquisse"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Esquisse d'un sourire  
+Signé d'un geste éclair,  
+Quelle danse peut dire  
+Une ombre au ciel si clair ?  
 
-Esquisse d'un sourire
-
-Signé d'un geste éclair,
-
-Quelle danse peut dire
-
-Une ombre au ciel si clair ?
-
- \
-Image qui s'attarde,
-
-Silence, bat ton cœur
-
-Secret : l'oubli regarde
-
-En mémoire... bonheur...
+Image qui s'attarde,  
+Silence, bat ton cœur  
+Secret : l'oubli regarde  
+En mémoire... bonheur...  
 
 {{% callout style="primary" %}}
 Acrostiche : Esquisse.

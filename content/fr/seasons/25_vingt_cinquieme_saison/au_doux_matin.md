@@ -8,29 +8,17 @@ tags = ["nature", "2025", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Au doux matin  
+Ciel d'aquarelle  
+D'un bleuté frêle,  
+Ourlé, satin.  
 
-Au doux matin
+La nuit pluvieuse,  
+Est-ce un printemps ?  
+Sur quatre temps  
+Lumière envieuse.  
 
-Ciel d'aquarelle
-
-D'un bleuté frêle,
-
-Ourlé, satin.
-
- \
-La nuit pluvieuse,
-
-Est-ce un printemps ?
-
-Sur quatre temps
-
-Lumière envieuse.
-
- \
-Ce matin clair
-
-Projette vie
-
-Et donne envie
-
-D'humer son air.
+Ce matin clair  
+Projette vie  
+Et donne envie  
+D'humer son air.  

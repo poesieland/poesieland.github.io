@@ -9,32 +9,20 @@ acrostiche = "Le soir, trésor"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le soir tient sa promesse  
+Et tu clignes de l'oeil  
+Soleil quand ta kermesse  
+Offre naissance ou deuil.  
 
-Le soir tient sa promesse
+Il est ombre qui passe  
+Rêveuse, un air félin :  
+Tu vois, c'est moi ! Tracasse !  
+Rose au zéphyr malin.  
 
-Et tu clignes de l'oeil
-
-Soleil quand ta kermesse
-
-Offre naissance ou deuil.
-
- \
-Il est ombre qui passe
-
-Rêveuse, un air félin :
-
-Tu vois, c'est moi ! Tracasse !
-
-Rose au zéphyr malin.
-
- \
-Et ce trésor d'or mire
-
-Sur la dalle un éclat
-
-Où je promène et vire
-
-Rieuse : un soir est là.
+Et ce trésor d'or mire  
+Sur la dalle un éclat  
+Où je promène et vire  
+Rieuse : un soir est là.  
 
 {{% callout style="primary" %}}
 Acrostiche : Le soir, trésor.

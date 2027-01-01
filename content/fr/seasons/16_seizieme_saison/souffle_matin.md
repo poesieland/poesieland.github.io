@@ -9,32 +9,20 @@ acrostiche = "Souffle : matin"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sous la lune je marche,  
+Où l'ombre dit : matin  
+Unique revient. L'arche  
+Flétrira nuit catin  
 
-Sous la lune je marche,
+Feuilletée à l'aurore.  
+L'encens blanchi, d'apprêt,  
+Etre brillant, décore  
+Matin dans son coffret.  
 
-Où l'ombre dit : matin
-
-Unique revient. L'arche
-
-Flétrira nuit catin
-
- \
-Feuilletée à l'aurore.
-
-L'encens blanchi, d'apprêt,
-
-Etre brillant, décore
-
-Matin dans son coffret.
-
- \
-Ame voyageuse aime
-
-Toucher l'impudibond
-
-Insensé jour qui sème
-
-Nuées vives d'un bond.
+Ame voyageuse aime  
+Toucher l'impudibond  
+Insensé jour qui sème  
+Nuées vives d'un bond.  
 
 {{% callout style="primary" %}}
 Acrostiche : Souffle : matin.

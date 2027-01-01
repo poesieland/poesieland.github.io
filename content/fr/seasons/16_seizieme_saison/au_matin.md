@@ -8,29 +8,17 @@ tags = ["ombres et lumières", "2004", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Au matin voiles verts  
+Des arbres bercent branches.  
+Au matin, vois les vers  
+En des lumières franches.  
 
-Au matin voiles verts
+En mon coeur des photos  
+S'agglutinent, bavardes,  
+Et le jour des faux tôts  
+Libère ses échardes.  
 
-Des arbres bercent branches.
-
-Au matin, vois les vers
-
-En des lumières franches.
-
- \
-En mon coeur des photos
-
-S'agglutinent, bavardes,
-
-Et le jour des faux tôts
-
-Libère ses échardes.
-
- \
-Au matin je verrai
-
-L'eau brûler d'un calice,
-
-Eau, mat teint, jeu vert, rai
-
-Epoustouflent prémice.
+Au matin je verrai  
+L'eau brûler d'un calice,  
+Eau, mat teint, jeu vert, rai  
+Epoustouflent prémice.  

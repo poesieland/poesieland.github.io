@@ -8,29 +8,17 @@ tags = ["philosophie", "2025", "alexandrin"]
 verseLength = 12
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Effacés un par un comme livres d'images  
+Devenus froids au coeur, qu'on effeuillait pourtant,  
+Grandir est un défi, changer : mille voyages.  
+Retrouver souvenirs : on plonge à prix coûtant.  
 
-Effacés un par un comme livres d'images
+Et d'autres mieux que moi diront qu'ils se souviennent,  
+Et d'autres plus émus verseront des sanglots ;  
+Il faut un peu d'oubli pour briser les antiennes,  
+Pour défaire les noeuds et lâcher les ballots.  
 
-Devenus froids au coeur, qu'on effeuillait pourtant,
-
-Grandir est un défi, changer : mille voyages.
-
-Retrouver souvenirs : on plonge à prix coûtant.
-
- \
-Et d'autres mieux que moi diront qu'ils se souviennent,
-
-Et d'autres plus émus verseront des sanglots ;
-
-Il faut un peu d'oubli pour briser les antiennes,
-
-Pour défaire les noeuds et lâcher les ballots.
-
- \
-Mon rêve sans relief comme un faux camarade
-
-Couine comme un piano qui s'est désaccordé,
-
-Je cherche un idéal quand le monde est en rade
-
-Lorsque chante l'enfant que je viens d'aborder.
+Mon rêve sans relief comme un faux camarade  
+Couine comme un piano qui s'est désaccordé,  
+Je cherche un idéal quand le monde est en rade  
+Lorsque chante l'enfant que je viens d'aborder.  

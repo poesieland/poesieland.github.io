@@ -8,38 +8,22 @@ tags = [ "2005", "famille", "hexasyllabe", "philosophie", "refrain" ]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Tout l'amour d'une mère  
+Je l'entends dans ta voix,  
+La confiance sincère,  
+Ton coeur en ses envois.  
 
-Tout l'amour d'une mère
+Et si l'âme à recoudre  
+Vient quérir un pardon  
+Tu sauras tout absoudre,  
+Infinie, est-ce un don ?  
 
-Je l'entends dans ta voix,
+Tout l'amour d'une femme  
+Saurait reconvertir  
+Celui qui perd la flamme  
+Et se sentait partir.  
 
-La confiance sincère,
-
-Ton coeur en ses envois.
-
- \
-Et si l'âme à recoudre
-
-Vient quérir un pardon
-
-Tu sauras tout absoudre,
-
-Infinie, est-ce un don ?
-
- \
-Tout l'amour d'une femme
-
-Saurait reconvertir
-
-Celui qui perd la flamme
-
-Et se sentait partir.
-
- \
-Tout l'amour dans le monde,
-
-Impalpable, attachant,
-
-Qui d'un enfant féconde,
-
-C'est la vie en son chant.
+Tout l'amour dans le monde,  
+Impalpable, attachant,  
+Qui d'un enfant féconde,  
+C'est la vie en son chant.  

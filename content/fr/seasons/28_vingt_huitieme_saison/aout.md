@@ -30,46 +30,27 @@ wordcloud: |-
     mois août brûle intense
     mois août partance
 ---
-Le mois d'août centrifuge
+Le mois d'août centrifuge  
+Quand les soirs se font fous  
+Se fait aussi refuge  
+Quand les soirs se font doux.  
 
-Quand les soirs se font fous
+Le mois d'août est spectacles  
+Mûris à petits sauts  
+Aux vides réceptacles,  
+Abandonnées berceaux.  
 
-Se fait aussi refuge
+Ballots après semailles,  
+On a tout moissonné,  
+Riche de victuailles  
+Le mois d'août a donné.  
 
-Quand les soirs se font doux.
+A chaque coin vertige  
+De légumes, de fruits,  
+Le mois d'août forcit tige,  
+Doucement changent bruits.  
 
- \
-Le mois d'août est spectacles
-
-Mûris à petits sauts
-
-Aux vides réceptacles,
-
-Abandonnées berceaux.
-
- \
-Ballots après semailles,
-
-On a tout moissonné,
-
-Riche de victuailles
-
-Le mois d'août a donné.
-
- \
-A chaque coin vertige
-
-De légumes, de fruits,
-
-Le mois d'août forcit tige,
-
-Doucement changent bruits.
-
- \
-Le mois d'août brûle, intense,
-
-Déjà les ors rougis
-
-Du mois d'août en partance
-
-Ici, là, ressurgis.
+Le mois d'août brûle, intense,  
+Déjà les ors rougis  
+Du mois d'août en partance  
+Ici, là, ressurgis.  

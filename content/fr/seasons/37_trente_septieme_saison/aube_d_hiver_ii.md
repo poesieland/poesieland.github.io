@@ -24,19 +24,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'aube aquarelle
+L'aube aquarelle  
+Vient s'exhaler,  
+Dans l'hiver elle  
+Va s'en aller.  
 
-Vient s'exhaler,
-
-Dans l'hiver elle
-
-Va s'en aller.
-
- \
-Lueur candide
-
-Au jour passant,
-
-Matin placide
-
-D'hiver glaçant.
+Lueur candide  
+Au jour passant,  
+Matin placide  
+D'hiver glaçant.  

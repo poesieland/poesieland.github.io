@@ -9,32 +9,20 @@ acrostiche = "Du rêve au réel"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Du rêve au réel je l'écris,  
+Une musique, un mot, sourire  
+Rêves qui ne sauraient tout dire,  
+Enlevés d'un songe où je ris.  
 
-Du rêve au réel je l'écris,
+Vivre, mourir : quelques poèmes,  
+Et révéler ce fol destin.  
+Aube claire de ce matin  
+Unira les pages bohèmes.  
 
-Une musique, un mot, sourire
-
-Rêves qui ne sauraient tout dire,
-
-Enlevés d'un songe où je ris.
-
- \
-Vivre, mourir : quelques poèmes,
-
-Et révéler ce fol destin.
-
-Aube claire de ce matin
-
-Unira les pages bohèmes.
-
- \
-Réapprendrai-je le bonheur ?
-
-Et son accord fêlé résonne,
-
-En un oubli je lui pardonne,
-
-Livré, lu d'unique couleur.
+Réapprendrai-je le bonheur ?  
+Et son accord fêlé résonne,  
+En un oubli je lui pardonne,  
+Livré, lu d'unique couleur.  
 
 {{% callout style="primary" %}}
 Acrostiche : Du rêve au réel.

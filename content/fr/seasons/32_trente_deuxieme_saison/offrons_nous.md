@@ -23,28 +23,17 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "1er mai : Fête du Travail"
 ---
-Offre-moi du muguet
+Offre-moi du muguet  
+Et puis aussi des roses,  
+Je t'offre mon coeur gai,  
+De mille vers et proses.  
 
-Et puis aussi des roses,
+Offre-moi tes douleurs  
+En chansons incomprises,  
+Je t'offre mille fleurs,  
+Comme reines éprises.  
 
-Je t'offre mon coeur gai,
-
-De mille vers et proses.
-
- \
-Offre-moi tes douleurs
-
-En chansons incomprises,
-
-Je t'offre mille fleurs,
-
-Comme reines éprises.
-
- \
-Offrons-nous nos présents,
-
-Vrais diamants solitaires,
-
-Rêveurs omniprésents
-
-A nos bonheurs mystères.
+Offrons-nous nos présents,  
+Vrais diamants solitaires,  
+Rêveurs omniprésents  
+A nos bonheurs mystères.  

@@ -9,41 +9,25 @@ acrostiche = "J'ai perdu mon désir"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+J'ai perdu mon désir  
+Au-delà des mirages :  
+Insensibles images  
+Passent, disant : vieillir.  
 
-J'ai perdu mon désir
+Et la neige pardonne,  
+Riant à cœur ouvert :  
+Dans l'âme le pic-vert  
+Ultime qui résonne...  
 
-Au-delà des mirages :
+Mélodie où se tait  
+Oublié, champ stupide,  
+Nu, stérile, le vide  
+De ce que l'on n'a fait.  
 
-Insensibles images
-
-Passent, disant : vieillir.
-
- \
-Et la neige pardonne,
-
-Riant à cœur ouvert :
-
-Dans l'âme le pic-vert
-
-Ultime qui résonne...
-
- \
-Mélodie où se tait
-
-Oublié, champ stupide,
-
-Nu, stérile, le vide
-
-De ce que l'on n'a fait.
-
- \
-Et lointaine, s'esquive
-
-Silhouette en la nuit,
-
-Insensée, ou s'enfuit
-
-Rejoindre l'autre rive.
+Et lointaine, s'esquive  
+Silhouette en la nuit,  
+Insensée, ou s'enfuit  
+Rejoindre l'autre rive.  
 
 {{% callout style="primary" %}}
 Acrostiche : J'ai perdu mon désir.

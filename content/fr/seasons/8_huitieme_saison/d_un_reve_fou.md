@@ -9,26 +9,16 @@ acrostiche = "D'un rêve fou"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-D'un rêve fou je revois
-
-Unique pour moi ta voix
-
-Nouée à ton doux visage,
-
-Rire d'un promis voyage.
-
-Et de ton cœur les accents
-
-Vivront l'heure à pas pressants,
-
-Eternité qui s'égare.
-
-Folie en toi se prépare,
-
-Oubli des lois, des raisons,
-
-Unie à l'âme-saisons.
+D'un rêve fou je revois  
+Unique pour moi ta voix  
+Nouée à ton doux visage,  
+Rire d'un promis voyage.  
+Et de ton cœur les accents  
+Vivront l'heure à pas pressants,  
+Eternité qui s'égare.  
+Folie en toi se prépare,  
+Oubli des lois, des raisons,  
+Unie à l'âme-saisons.  
 
 {{% callout style="primary" %}}
 Acrostiche : D'un rêve fou.

@@ -24,37 +24,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Aujourd'hui c'est fini
+Aujourd'hui c'est fini  
+Sans bavure et sans tache,  
+D'un soupir infini  
+Ce coeur qui se détache ;  
 
-Sans bavure et sans tache,
+Et là, sans un sanglot  
+Abaisser la barrière  
+Et partir au galop  
+Vers l'ombre ou la lumière ;  
 
-D'un soupir infini
+L'amour qui fut vraiment :  
+J'ai traversé la terre !  
+Je pars en ce moment  
+Revenir solitaire.  
 
-Ce coeur qui se détache ;
-
- \
-Et là, sans un sanglot
-
-Abaisser la barrière
-
-Et partir au galop
-
-Vers l'ombre ou la lumière ;
-
- \
-L'amour qui fut vraiment :
-
-J'ai traversé la terre !
-
-Je pars en ce moment
-
-Revenir solitaire.
-
- \
-Aujourd'hui c'est demain
-
-Trouver plus de courage,
-
-Si je n'ai plus ta main :
-
-Notre amour fit naufrage.
+Aujourd'hui c'est demain  
+Trouver plus de courage,  
+Si je n'ai plus ta main :  
+Notre amour fit naufrage.  

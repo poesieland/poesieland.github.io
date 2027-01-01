@@ -9,32 +9,20 @@ acrostiche = "Je sais t'aimer"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Je sais t'aimer, bonheur,  
+En fraîcheur s'entrelace  
+Sous le soleil vivace  
+Au bel été du cœur.  
 
-Je sais t'aimer, bonheur,
+Il sait m'aimer, tendresse  
+Sous un palmier dormant,  
+Tropiques d'un instant,  
+Au loin le ciel, caresse.  
 
-En fraîcheur s'entrelace
-
-Sous le soleil vivace
-
-Au bel été du cœur.
-
- \
-Il sait m'aimer, tendresse
-
-Sous un palmier dormant,
-
-Tropiques d'un instant,
-
-Au loin le ciel, caresse.
-
- \
-Illuminée en paix :
-
-Midi très éphémère,
-
-Et ta blancheur m'est chère,
-
-Reviens donc à jamais !
+Illuminée en paix :  
+Midi très éphémère,  
+Et ta blancheur m'est chère,  
+Reviens donc à jamais !  
 
 {{% callout style="primary" %}}
 Acrostiche : Je sais t'aimer.

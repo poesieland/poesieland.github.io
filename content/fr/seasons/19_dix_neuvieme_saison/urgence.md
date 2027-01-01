@@ -17,38 +17,22 @@ info = "Métrique variable : 5, 2."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le temps qui nous reste  
+Glacis  
+Apposé d'un geste  
+Précis,  
 
-Le temps qui nous reste
+Monde au bord du gouffre  
+Béant,  
+L'un rit, l'autre souffre,  
+Séant ?  
 
-Glacis
+Une vraie urgence  
+Suspend  
+Le monde en balance,  
+Frappant !  
 
-Apposé d'un geste
-
-Précis,
-
- \
-Monde au bord du gouffre
-
-Béant,
-
-L'un rit, l'autre souffre,
-
-Séant ?
-
- \
-Une vraie urgence
-
-Suspend
-
-Le monde en balance,
-
-Frappant !
-
- \
-Le temps qui nous manque
-
-Sans fard,
-
-L'espoir reste en banque,
-
-Trop tard !
+Le temps qui nous manque  
+Sans fard,  
+L'espoir reste en banque,  
+Trop tard !  

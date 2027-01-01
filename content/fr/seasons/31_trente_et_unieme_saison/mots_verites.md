@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots limpides,
+Les mots limpides,  
+Les mots sans fard,  
+Les mots stupides,  
+Les mots trop tard.  
 
-Les mots sans fard,
+Les mots qui songent,  
+Les mots terriers,  
+Les mots mensonges,  
+Les mots guerriers.  
 
-Les mots stupides,
-
-Les mots trop tard.
-
- \
-Les mots qui songent,
-
-Les mots terriers,
-
-Les mots mensonges,
-
-Les mots guerriers.
-
- \
-Les mots colère,
-
-Mots irrités,
-
-Les mots galère,
-
-Mots-vérités.
+Les mots colère,  
+Mots irrités,  
+Les mots galère,  
+Mots-vérités.  

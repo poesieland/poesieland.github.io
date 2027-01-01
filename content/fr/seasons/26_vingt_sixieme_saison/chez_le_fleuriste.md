@@ -21,37 +21,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Venez tout doucement
+Venez tout doucement  
+Vous enquérir de rose :  
+Avez-vous quelque chose  
+De doux et de charmant ?  
 
-Vous enquérir de rose :
+Voici chez le fleuriste  
+Profusion de fleurs,  
+Ivresse des couleurs,  
+Le paradis existe !  
 
-Avez-vous quelque chose
+Petits ou grands bouquets,  
+Il faut choisir messages  
+Echevelés ou sages  
+En parfums tourniquets !  
 
-De doux et de charmant ?
-
- \
-Voici chez le fleuriste
-
-Profusion de fleurs,
-
-Ivresse des couleurs,
-
-Le paradis existe !
-
- \
-Petits ou grands bouquets,
-
-Il faut choisir messages
-
-Echevelés ou sages
-
-En parfums tourniquets !
-
- \
-De souvenirs un antre,
-
-Je reviendrai bientôt !
-
-Reviens, mais reviens tôt,
-
-Fleuris bonheurs au centre !
+De souvenirs un antre,  
+Je reviendrai bientôt !  
+Reviens, mais reviens tôt,  
+Fleuris bonheurs au centre !  

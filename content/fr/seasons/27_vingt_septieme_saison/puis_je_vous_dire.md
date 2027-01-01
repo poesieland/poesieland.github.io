@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Puis-je vous dire tu
+Puis-je vous dire tu  
+Quand dans le soir timide  
+Un bel oiseau s'est tu  
+Sur l'herbe verte, humide ?  
 
-Quand dans le soir timide
+Puis-je vous dire encor  
+Quand commence une aubade,  
+Demain nouvel accord  
+Et temps de sérénade.  
 
-Un bel oiseau s'est tu
-
-Sur l'herbe verte, humide ?
-
- \
-Puis-je vous dire encor
-
-Quand commence une aubade,
-
-Demain nouvel accord
-
-Et temps de sérénade.
-
- \
-Puis-je vous dire attends
-
-Que l'amour nous réveille,
-
-Jeunes comme au printemps :
-
-Murmure en sa merveille.
+Puis-je vous dire attends  
+Que l'amour nous réveille,  
+Jeunes comme au printemps :  
+Murmure en sa merveille.  

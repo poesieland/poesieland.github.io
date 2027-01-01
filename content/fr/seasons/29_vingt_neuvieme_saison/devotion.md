@@ -17,38 +17,22 @@ verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "2 novembre : Jour des morts" ]
 +++
+Au jour des morts  
+On se recueille ;  
+Qui t'accueille ?  
+Soyez forts !  
 
-Au jour des morts
+Brillante bille :  
+Un chapelet  
+S'il te plaît  
+En famille.  
 
-On se recueille ;
+Jour des défunts,  
+Peut-être un signe,  
+Reste digne,  
+Aux confins.  
 
-Qui t'accueille ?
-
-Soyez forts !
-
- \
-Brillante bille :
-
-Un chapelet
-
-S'il te plaît
-
-En famille.
-
- \
-Jour des défunts,
-
-Peut-être un signe,
-
-Reste digne,
-
-Aux confins.
-
- \
-Et s'ils n'attendent
-
-Que ton bonheur
-
-Dans ton coeur
-
-Ils t'entendent.
+Et s'ils n'attendent  
+Que ton bonheur  
+Dans ton coeur  
+Ils t'entendent.  

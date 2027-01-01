@@ -8,38 +8,22 @@ tags = ["nature", "2025", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Ils défleurissent  
+Les cerisiers,  
+Au soleil crissent  
+Les vieux rosiers.  
 
-Ils défleurissent
+Jolis pétales,  
+Flot capiteux,  
+Ils tombent pâles  
+Au sol, piteux.  
 
-Les cerisiers,
+Aux amours mortes  
+Blêmes raisons  
+Quand ils s'emportent  
+Aux horizons !  
 
-Au soleil crissent
-
-Les vieux rosiers.
-
- \
-Jolis pétales,
-
-Flot capiteux,
-
-Ils tombent pâles
-
-Au sol, piteux.
-
- \
-Aux amours mortes
-
-Blêmes raisons
-
-Quand ils s'emportent
-
-Aux horizons !
-
- \
-Volez, volages
-
-Au temps joyeux,
-
-Pétales sages,
-
-Volez aux cieux !
+Volez, volages  
+Au temps joyeux,  
+Pétales sages,  
+Volez aux cieux !  

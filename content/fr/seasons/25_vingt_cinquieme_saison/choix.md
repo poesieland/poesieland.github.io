@@ -9,31 +9,19 @@ info = ""
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Si découverte est hirondelle  
+Qui voit la mer puis le rocher  
+Quels jeux en valent la chandelle  
+Et dont on ne peut décrocher ?  
 
-Si découverte est hirondelle
+Si le génie est camisole  
+Comme Charles le goéland[^1]  
+La neurodivergence isole  
+Et c'est l'autre toujours trop lent !  
 
-Qui voit la mer puis le rocher
-
-Quels jeux en valent la chandelle
-
-Et dont on ne peut décrocher ?
-
- \
-Si le génie est camisole
-
-Comme Charles le goéland[^1]
-
-La neurodivergence isole
-
-Et c'est l'autre toujours trop lent !
-
- \
-Si c'est dans la nature humaine
-
-Que le bonheur tende son fil,
-
-Cèdera t-il ? Cela nous mène
-
-A tant de choix, ainsi soit-il !
+Si c'est dans la nature humaine  
+Que le bonheur tende son fil,  
+Cèdera t-il ? Cela nous mène  
+A tant de choix, ainsi soit-il !  
 
 [^1]: [L'albatros, de Charles Baudelaire](https://www.google.com/search?q=baudelaire+l%27albatros).

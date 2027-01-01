@@ -8,29 +8,17 @@ tags = ["philosophie", "2025", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Mon rêve était féru  
+De tant d'insouciance  
+Et tendait vers la science,  
+Connaissance chère eut  
 
-Mon rêve était féru
+Calmé qui se questionne  
+En regardant le ciel.  
+Toucher à l'essentiel :  
+Le doute perfectionne  
 
-De tant d'insouciance
-
-Et tendait vers la science,
-
-Connaissance chère eut
-
- \
-Calmé qui se questionne
-
-En regardant le ciel.
-
-Toucher à l'essentiel :
-
-Le doute perfectionne
-
- \
-Petit esprit humain.
-
-Que font les astronomes ?
-
-Haute comme trois pommes
-
-L'univers à ma main.
+Petit esprit humain.  
+Que font les astronomes ?  
+Haute comme trois pommes  
+L'univers à ma main.  

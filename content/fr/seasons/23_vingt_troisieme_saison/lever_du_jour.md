@@ -9,29 +9,17 @@ info = ""
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le jour se lève,  
+Il est glorieux,  
+Horizon-grève  
+Berce les yeux.  
 
-Le jour se lève,
+Le jour s'échappe,  
+Tendre lueur  
+Brise la chape  
+D'oubli tueur.  
 
-Il est glorieux,
-
-Horizon-grève
-
-Berce les yeux.
-
- \
-Le jour s'échappe,
-
-Tendre lueur
-
-Brise la chape
-
-D'oubli tueur.
-
- \
-Voici matines,
-
-Pastel placé,
-
-Douces patines
-
-Sans se lasser !
+Voici matines,  
+Pastel placé,  
+Douces patines  
+Sans se lasser !  

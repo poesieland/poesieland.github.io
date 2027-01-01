@@ -8,47 +8,27 @@ tags = ["philosophie", "2024", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Ô déraison,  
+Prier sans trêve  
+D'une oraison  
+Toujours trop brève.  
 
-Ô déraison,
+Sororité,  
+Lignée ancienne,  
+Rejoins rite et  
+Récite antienne.  
 
-Prier sans trêve
+En chaste habit  
+Belle est la nonne,  
+Au lent débit  
+Son chant résonne.  
 
-D'une oraison
+Pour ton accueil  
+Merci mon Père,  
+Si je suis nonne  
+C'est un repère  
 
-Toujours trop brève.
-
- \
-Sororité,
-
-Lignée ancienne,
-
-Rejoins rite et
-
-Récite antienne.
-
- \
-En chaste habit
-
-Belle est la nonne,
-
-Au lent débit
-
-Son chant résonne.
-
- \
-Pour ton accueil
-
-Merci mon Père,
-
-Si je suis nonne
-
-C'est un repère
-
- \
-Du temps présent.
-
-La pécheresse
-
-Au rets plaisant
-
-Priera sans cesse.
+Du temps présent.  
+La pécheresse  
+Au rets plaisant  
+Priera sans cesse.  

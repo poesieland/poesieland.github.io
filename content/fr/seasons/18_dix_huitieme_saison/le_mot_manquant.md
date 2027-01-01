@@ -9,66 +9,37 @@ info = ""
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Les mots bonbons  
+Qui s'acidulent,  
+D'abord si bons,  
+Soudain crapules !  
 
-Les mots bonbons
+Les mots furax,  
+Autant de flèches,  
+Les mots relax  
+Eteignent mèches.  
 
-Qui s'acidulent,
+Les mots trop blancs,  
+Les mots inertes,  
+Tremblés, tremblants,  
+Fracas et pertes.  
 
-D'abord si bons,
+Les mots du coeur,  
+Les mots bohèmes,  
+Les mots douceur,  
+Les mots poèmes !  
 
-Soudain crapules !
+Les mots d'un doigt  
+Pointé pour vivre,  
+Dire se doit,  
+Ce mot délivre !  
 
- \
-Les mots furax,
+Le mot pensif  
+Criait famine,  
+Le mot oisif  
+Soudain badine !  
 
-Autant de flèches,
-
-Les mots relax
-
-Eteignent mèches.
-
- \
-Les mots trop blancs,
-
-Les mots inertes,
-
-Tremblés, tremblants,
-
-Fracas et pertes.
-
- \
-Les mots du coeur,
-
-Les mots bohèmes,
-
-Les mots douceur,
-
-Les mots poèmes !
-
- \
-Les mots d'un doigt
-
-Pointé pour vivre,
-
-Dire se doit,
-
-Ce mot délivre !
-
- \
-Le mot pensif
-
-Criait famine,
-
-Le mot oisif
-
-Soudain badine !
-
- \
-Le mot manquant
-
-Chasse les gloses,
-
-Apaisé quand
-
-Les "merci" s'osent !
-
+Le mot manquant  
+Chasse les gloses,  
+Apaisé quand  
+Les "merci" s'osent !  

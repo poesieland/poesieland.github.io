@@ -9,41 +9,25 @@ acrostiche = "L'absence d'un cœur"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Les mots trop souvent dits  
+Attendaient autre chose,  
+Blessés par nos oublis,  
+Sans pardonner la rose  
 
-Les mots trop souvent dits
+Etreinte en son cœur vrai...  
+Nue, une âme s'envole  
+Comme on découvrirait  
+Essence de parole.  
 
-Attendaient autre chose,
+Dans un rêve sans ciel  
+Un mot ferme le livre,  
+Ne chante l'essentiel,  
+Car se tromper c'est vivre.  
 
-Blessés par nos oublis,
-
-Sans pardonner la rose
-
- \
-Etreinte en son cœur vrai...
-
-Nue, une âme s'envole
-
-Comme on découvrirait
-
-Essence de parole.
-
- \
-Dans un rêve sans ciel
-
-Un mot ferme le livre,
-
-Ne chante l'essentiel,
-
-Car se tromper c'est vivre.
-
- \
-Ô la nuit offre au cœur
-
-Esseulé son refuge ;
-
-Un mot t'attend, vainqueur,
-
-Rêve sans ciel, transfuge...
+Ô la nuit offre au cœur  
+Esseulé son refuge ;  
+Un mot t'attend, vainqueur,  
+Rêve sans ciel, transfuge...  
 
 {{% callout style="primary" %}}
 Acrostiche : L'absence d'un cœur.

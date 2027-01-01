@@ -24,37 +24,22 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: Pour célébrer décembre
 wordcloud: célébrer décembre
 ---
-L'hiver en demi-deuil
+L'hiver en demi-deuil  
+Viendra frapper la roche  
+Quand le ciel gris s'accroche  
+Puis tournoie en clin d'oeil.  
 
-Viendra frapper la roche
+L'hiver en demi-lune  
+Bercera de froideur  
+La nuit, tout de candeur  
+Crisse la feuille brune.  
 
-Quand le ciel gris s'accroche
+L'hiver à demi-mot  
+Pour célébrer décembre  
+Distille et se démembre :  
+Souvenirs de marmot.  
 
-Puis tournoie en clin d'oeil.
-
- \
-L'hiver en demi-lune
-
-Bercera de froideur
-
-La nuit, tout de candeur
-
-Crisse la feuille brune.
-
- \
-L'hiver à demi-mot
-
-Pour célébrer décembre
-
-Distille et se démembre :
-
-Souvenirs de marmot.
-
- \
-L'hiver en demi-teinte
-
-S'invite à petits pas,
-
-Ne reconnais-tu pas
-
-Ce fol grelot qui tinte ?
+L'hiver en demi-teinte  
+S'invite à petits pas,  
+Ne reconnais-tu pas  
+Ce fol grelot qui tinte ?  

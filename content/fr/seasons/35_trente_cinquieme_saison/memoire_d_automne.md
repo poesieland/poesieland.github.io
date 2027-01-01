@@ -23,55 +23,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Au soleil cru
+Au soleil cru  
+Le temps pardonne  
+Quand sec un ru  
+Soudain redonne !  
 
-Le temps pardonne
+Et comme avant  
+Les coeurs amassent,  
+Cueilleurs de vent ;  
+C'est toi qui passes.  
 
-Quand sec un ru
+Jamais banal  
+Au soleil tendre,  
+Presque automnal,  
+Soupir... Attendre...  
 
-Soudain redonne !
+C'est toi qui vois !  
+Ouvre l'armoire :  
+J'entends sa voix  
+En ma mémoire.  
 
- \
-Et comme avant
+Au soleil clair,  
+Rêve, paresse,  
+Tout est dans l'air,  
+Plus rien ne presse.  
 
-Les coeurs amassent,
-
-Cueilleurs de vent ;
-
-C'est toi qui passes.
-
- \
-Jamais banal
-
-Au soleil tendre,
-
-Presque automnal,
-
-Soupir... Attendre...
-
- \
-C'est toi qui vois !
-
-Ouvre l'armoire :
-
-J'entends sa voix
-
-En ma mémoire.
-
- \
-Au soleil clair,
-
-Rêve, paresse,
-
-Tout est dans l'air,
-
-Plus rien ne presse.
-
- \
-Laisse venir
-
-L'automne au masque,
-
-Pourquoi punir
-
-L'esprit fantasque ?
+Laisse venir  
+L'automne au masque,  
+Pourquoi punir  
+L'esprit fantasque ?  

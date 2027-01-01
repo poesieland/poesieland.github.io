@@ -8,38 +8,22 @@ tags = [ "1997", "hexasyllabe", "philosophie", "refrain" ]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Ce n'est qu'une chanson  
+Dans mon cœur qui stridule,  
+Comme oubli d'un soupçon  
+Sur le vent qui ridule.  
 
-Ce n'est qu'une chanson
+Ce n'est que le jour d'hier  
+Qui jette ses écailles,  
+Retourne en un éclair  
+Du présent les batailles.  
 
-Dans mon cœur qui stridule,
+Ce n'est qu'un alibi  
+Coupable de murmure,  
+Car dans un cagibi  
+Le mensonge rassure.  
 
-Comme oubli d'un soupçon
-
-Sur le vent qui ridule.
-
- \
-Ce n'est que le jour d'hier
-
-Qui jette ses écailles,
-
-Retourne en un éclair
-
-Du présent les batailles.
-
- \
-Ce n'est qu'un alibi
-
-Coupable de murmure,
-
-Car dans un cagibi
-
-Le mensonge rassure.
-
- \
-Ce n'est qu'un jugement :
-
-Celui de l'existence.
-
-C'est indéfiniment
-
-Perte de l'innocence.
+Ce n'est qu'un jugement :  
+Celui de l'existence.  
+C'est indéfiniment  
+Perte de l'innocence.  

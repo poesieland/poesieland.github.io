@@ -9,47 +9,27 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "24 et 25 décembre : (Réveillon de) Noël" ]
 +++
+De joie et d'espérance  
+Voici Noël vainqueur  
+Quand la bonté du coeur  
+Chasse l'aigre et le rance.  
 
-De joie et d'espérance
+De joie au firmament  
+S'élève la prière,  
+Un chant de la lumière  
+Consacre ce moment.  
 
-Voici Noël vainqueur
+De joie une promesse  
+D'aimer le monde entier,  
+De montrer le sentier  
+Jusqu'à la grande messe.  
 
-Quand la bonté du coeur
+Victuailles, chapons,  
+Noël est nourriture,  
+Notre ferveur est pure,  
+Résonnent les réponds !  
 
-Chasse l'aigre et le rance.
-
- \
-De joie au firmament
-
-S'élève la prière,
-
-Un chant de la lumière
-
-Consacre ce moment.
-
- \
-De joie une promesse
-
-D'aimer le monde entier,
-
-De montrer le sentier
-
-Jusqu'à la grande messe.
-
- \
-Victuailles, chapons,
-
-Noël est nourriture,
-
-Notre ferveur est pure,
-
-Résonnent les réponds !
-
- \
-Noël sonne clochette,
-
-Noël est plus vivant !
-
-Marchons vers un levant,
-
-Noël est joie et fête !
+Noël sonne clochette,  
+Noël est plus vivant !  
+Marchons vers un levant,  
+Noël est joie et fête !  

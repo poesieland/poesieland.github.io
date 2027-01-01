@@ -19,31 +19,20 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Va, quand le silence
+Va, quand le silence  
+S'étreindra, brillant  
+Au soir qui s'élance,  
+Se brise, saillant.  
 
-S'étreindra, brillant
+Va, quand l'ombre douce  
+Prendra presque corps,  
+Le vent qui te pousse  
+Lève ses accord.  
 
-Au soir qui s'élance,
-
-Se brise, saillant.
-
- \
-Va, quand l'ombre douce
-
-Prendra presque corps,
-
-Le vent qui te pousse
-
-Lève ses accord.
-
- \
-Va, soir solitaire,
-
-Instants fabuleux,
-
-Autour de la terre
-
-Roses chassent bleus.
+Va, soir solitaire,  
+Instants fabuleux,  
+Autour de la terre  
+Roses chassent bleus.  
 
 {{% callout style="primary" %}}
 Reprise modifiée du premier vers d'un [poème de la douzième saison](../12_douzieme_saison/va_in_pace) car je repensais à la chanson qui l'avait inspiré.

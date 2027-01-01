@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare aux chats qui dorment
+Gare aux chats qui dorment  
+Sur la couette, en long,  
+Sur le plaid, ballon,  
+De toutes les formes !  
 
-Sur la couette, en long,
+De parfaits pachas  
+Tranquilles se pieutent,  
+Tu passes ? Te zieutent,  
+Toujours gare aux chats !  
 
-Sur le plaid, ballon,
-
-De toutes les formes !
-
- \
-De parfaits pachas
-
-Tranquilles se pieutent,
-
-Tu passes ? Te zieutent,
-
-Toujours gare aux chats !
-
- \
-Gare aux chats en place
-
-Du sol au plafond,
-
-A chaque endroit font
-
-Sieste en leur palace !
+Gare aux chats en place  
+Du sol au plafond,  
+A chaque endroit font  
+Sieste en leur palace !  

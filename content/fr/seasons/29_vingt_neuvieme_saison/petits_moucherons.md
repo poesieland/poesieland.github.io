@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Petits moucherons d'automne
+Petits moucherons d'automne  
+Un jour calme, inattendus  
+S'envolent, qui s'en étonne,  
+Essaims soudain détendus !  
 
-Un jour calme, inattendus
+Tout petits, tout désinvoltes,  
+Moucherons, menu fretin,  
+Apparus, qui virevoltent,  
+Chatouillent comme satin !  
 
-S'envolent, qui s'en étonne,
-
-Essaims soudain détendus !
-
- \
-Tout petits, tout désinvoltes,
-
-Moucherons, menu fretin,
-
-Apparus, qui virevoltent,
-
-Chatouillent comme satin !
-
- \
-Petits moucherons volages,
-
-Un jour calme, tout clément,
-
-S'envolent vers les filages,
-
-Essaims, pour chaque gourmand !
+Petits moucherons volages,  
+Un jour calme, tout clément,  
+S'envolent vers les filages,  
+Essaims, pour chaque gourmand !  

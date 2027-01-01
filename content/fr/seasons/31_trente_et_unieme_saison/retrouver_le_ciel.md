@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Retrouver les bleus,
+Retrouver les bleus,  
+Immenses nuées,  
+Soupirs fabuleux,  
+Nuages, ruées.  
 
-Immenses nuées,
+Retrouver le gris,  
+Ondulant : moutonne  
+A pas de souris  
+Rappelant l'automne.  
 
-Soupirs fabuleux,
-
-Nuages, ruées.
-
- \
-Retrouver le gris,
-
-Ondulant : moutonne
-
-A pas de souris
-
-Rappelant l'automne.
-
- \
-En éclats braillards
-
-Retrouver ses charmes,
-
-Finis les brouillards,
-
-Les cieux se désarment.
+En éclats braillards  
+Retrouver ses charmes,  
+Finis les brouillards,  
+Les cieux se désarment.  

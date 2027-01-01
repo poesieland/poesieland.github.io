@@ -26,31 +26,20 @@ acrostiche: L'octobre sera
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'octobre fier qui doucement termine
+L'octobre fier qui doucement termine  
+Offre tableaux des soupirs effeuillés,  
+Cambré soudain d'un reflet qui culmine,  
+Tamise au jour ses soleils endeuillés.   
 
-Offre tableaux des soupirs effeuillés,
+Orée au coeur d'images ingénues  
+Balaie automne en décompte bruissant,  
+Rêveuses, oui, les ombres retenues  
+Entendent l'air du murmure puissant :  
 
-Cambré soudain d'un reflet qui culmine,
-
-Tamise au jour ses soleils endeuillés. 
-
- \
-Orée au coeur d'images ingénues
-
-Balaie automne en décompte bruissant,
-
-Rêveuses, oui, les ombres retenues
-
-Entendent l'air du murmure puissant :
-
- \
-Sera t-il vif d'une franche découpe
-
-Egale au fil d'un habile couteau ?
-
-Rosi, l'octobre a sorti la chaloupe,
-
-A son amarre, il dit : viens aussitôt.
+Sera t-il vif d'une franche découpe  
+Egale au fil d'un habile couteau ?  
+Rosi, l'octobre a sorti la chaloupe,  
+A son amarre, il dit : viens aussitôt.  
 
 {{% callout style="primary" %}}
 Acrostiche : L'octobre sera.

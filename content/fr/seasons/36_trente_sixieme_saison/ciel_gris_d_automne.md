@@ -23,19 +23,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel couleur de cendre
+Le ciel couleur de cendre  
+A l'automne si doux  
+Fond doucement, bisous  
+Pour lentement descendre  
 
-A l'automne si doux
-
-Fond doucement, bisous
-
-Pour lentement descendre
-
- \
-Sur le monde furtif
-
-En cascade de bruine.
-
-L'automne n'est pas ruine
-
-Mais fragile et captif.
+Sur le monde furtif  
+En cascade de bruine.  
+L'automne n'est pas ruine  
+Mais fragile et captif.  

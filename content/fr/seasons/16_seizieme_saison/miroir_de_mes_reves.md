@@ -10,41 +10,25 @@ verseLength = 8
 locations = ["Paris"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Miroir, aux cent visages, étoiles  
+Innocentes jetées d'un pont  
+Rieur, la Seine étend ses voiles.  
+Ombres, rives frôlées, harpon  
 
-Miroir, aux cent visages, étoiles
+Interdit de Bercy nocturne  
+Relancé plus tôt chaque soir.  
+Dans le métro moins taciturne,  
+Erre de païen ostensoir,  
 
-Innocentes jetées d'un pont
+Mon coeur vogue comme l'eau roule  
+Entiers des souvenirs brisés  
+Séparés par le temps, la foule.  
+Rêvez la mer, flots maîtrisés,  
 
-Rieur, la Seine étend ses voiles.
-
-Ombres, rives frôlées, harpon
-
- \
-Interdit de Bercy nocturne
-
-Relancé plus tôt chaque soir.
-
-Dans le métro moins taciturne,
-
-Erre de païen ostensoir,
-
- \
-Mon coeur vogue comme l'eau roule
-
-Entiers des souvenirs brisés
-
-Séparés par le temps, la foule.
-
-Rêvez la mer, flots maîtrisés,
-
- \
-Et citadins bercez grande île,
-
-Voici Paris, toute saison
-
-Espère un courant plus fertile
-
-Serti des chants de l'horizon.
+Et citadins bercez grande île,  
+Voici Paris, toute saison  
+Espère un courant plus fertile  
+Serti des chants de l'horizon.  
 
 {{% callout style="primary" %}}
 Acrostiche : Miroir de mes rêves.

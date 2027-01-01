@@ -20,46 +20,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots musiques
+Les mots musiques  
+Comme au piano,  
+Les mots magiques  
+Comme un anneau.  
 
-Comme au piano,
+Joyeuses rondes  
+Les mots cerceaux,  
+Refont le monde  
+Les mots berceaux.  
 
-Les mots magiques
+Les mots distillent  
+Désirs cachés,  
+Mots pacotilles  
+Roulent, lâchés.  
 
-Comme un anneau.
+Les mots sans maître,  
+Les mots sans dieu,  
+Vrais, pour renaître,  
+Vrais, en tout lieu.  
 
- \
-Joyeuses rondes
-
-Les mots cerceaux,
-
-Refont le monde
-
-Les mots berceaux.
-
- \
-Les mots distillent
-
-Désirs cachés,
-
-Mots pacotilles
-
-Roulent, lâchés.
-
- \
-Les mots sans maître,
-
-Les mots sans dieu,
-
-Vrais, pour renaître,
-
-Vrais, en tout lieu.
-
- \
-Les mots de l'âme,
-
-Rythmes et sons,
-
-Coeur qui s'enflamme,
-
-Mes mots chansons.
+Les mots de l'âme,  
+Rythmes et sons,  
+Coeur qui s'enflamme,  
+Mes mots chansons.  

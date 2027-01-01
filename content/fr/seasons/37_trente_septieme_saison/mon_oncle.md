@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Il adorait les paraboles,
+Il adorait les paraboles,  
+Pas celles qu'on met sur les toits,  
+Mais les histoires, les symboles  
+Et puis aussi son cher patois.  
 
-Pas celles qu'on met sur les toits,
+La bonne humeur toujours l'amène,  
+Voici mon oncle fin conteur,  
+A toute heure qui se démène  
+Car aussi fier agriculteur.  
 
-Mais les histoires, les symboles
-
-Et puis aussi son cher patois.
-
- \
-La bonne humeur toujours l'amène,
-
-Voici mon oncle fin conteur,
-
-A toute heure qui se démène
-
-Car aussi fier agriculteur.
-
- \
-Le petit veau naît à l'étable,
-
-Après les moissons, le méchoui,
-
-Famille, amis, si grande table !
-
-Un souvenir d'enfant réjoui.
+Le petit veau naît à l'étable,  
+Après les moissons, le méchoui,  
+Famille, amis, si grande table !  
+Un souvenir d'enfant réjoui.  

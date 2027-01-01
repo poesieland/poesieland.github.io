@@ -10,32 +10,20 @@ verseLength = 12
 locations = ["Où je nai pas été"]
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Très doux, ce bleu pays, et vert, et tout doré...  
+Oser, caresse au vent, chanter l'espace immense  
+Sur la plaine du ciel, où l'arbre dévoré  
+Crissant feuillage, a vu l'été qui sourit, danse.  
 
-Très doux, ce bleu pays, et vert, et tout doré...
+Aux vignes, aux oiseaux, aux précoces moissons,  
+N'ai-je que le regard d'un visiteur, passage ?  
+A ces jardins secrets, blessés de rais, et sons  
+Suaves dans le soir, garance un paysage  
 
-Oser, caresse au vent, chanter l'espace immense
-
-Sur la plaine du ciel, où l'arbre dévoré
-
-Crissant feuillage, a vu l'été qui sourit, danse.
-
- \
-Aux vignes, aux oiseaux, aux précoces moissons,
-
-N'ai-je que le regard d'un visiteur, passage ?
-
-A ces jardins secrets, blessés de rais, et sons
-
-Suaves dans le soir, garance un paysage
-
- \
-Offrira fête belle, et les verres remplis
-
-Germeront de discours, puis la nuit, lune, étoile,
-
-Naîtront d'une main libre ; collines en leurs plis
-
-Ouvrent l'éternel art de notes et de toile.
+Offrira fête belle, et les verres remplis  
+Germeront de discours, puis la nuit, lune, étoile,  
+Naîtront d'une main libre ; collines en leurs plis  
+Ouvrent l'éternel art de notes et de toile.  
 
 {{% callout style="primary" %}}
 Acrostiche : Toscana - Sogno.

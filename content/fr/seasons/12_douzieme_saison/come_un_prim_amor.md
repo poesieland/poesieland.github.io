@@ -10,37 +10,23 @@ acrostiche = "Come un prim'amor"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Ce fut comme un amour  
+Offert au jour le jour,  
+Mes rêves s'évadaient  
+Et les sens se perdaient...  
 
-Ce fut comme un amour
+Une ombre dans le vent  
+Née en un faux levant,  
 
-Offert au jour le jour,
+Passé sans sépulture  
+Reste comme un murmure  
+Insensible, ébloui,  
+Message évanoui...  
 
-Mes rêves s'évadaient
-
-Et les sens se perdaient...
-
- \
-Une ombre dans le vent
-
-Née en un faux levant,
-
- \
-Passé sans sépulture
-
-Reste comme un murmure
-
-Insensible, ébloui,
-
-Message évanoui...
-
- \
-Au-delà d'une image
-
-Mon rêve était présage,
-
-Ombre d'un temps ancien
-
-Retrouve, autre, le sien...
+Au-delà d'une image  
+Mon rêve était présage,  
+Ombre d'un temps ancien  
+Retrouve, autre, le sien...  
 
 {{% callout style="primary" %}}
 "Comme un premier amour" en italien.

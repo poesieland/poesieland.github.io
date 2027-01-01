@@ -23,31 +23,20 @@ doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: D'après la chanson "Encore un soir" (Céline Dion)
 ---
-Encore un jour,
+Encore un jour,  
+Encore une heure,  
+Chanter l'amour,  
+L'âme meilleure.  
 
-Encore une heure,
+Encore un soir,  
+Tendre veillée,  
+Reviens t'asseoir,  
+L'âme éveillée.  
 
-Chanter l'amour,
-
-L'âme meilleure.
-
- \
-Encore un soir,
-
-Tendre veillée,
-
-Reviens t'asseoir,
-
-L'âme éveillée.
-
- \
-Matins encor
-
-Tout côte-à-côte,
-
-L'âme en accord
-
-Chante sans faute.
+Matins encor  
+Tout côte-à-côte,  
+L'âme en accord  
+Chante sans faute.  
 
 {{% callout style="primary" %}}
 En pensant à [la chanson "Encore un soir"](https://fr.wikipedia.org/wiki/Encore_un_soir_(chanson)).

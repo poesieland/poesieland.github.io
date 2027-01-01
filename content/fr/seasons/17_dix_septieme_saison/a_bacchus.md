@@ -53,36 +53,23 @@ doubleAcrostiche: ""
 verseLength: 6
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Du peuple sans atour
+Du peuple sans atour  
+Ou bien fils de notable  
+Ah ! Roulons sous la table  
+D'ivresse sans détour.  
 
-Ou bien fils de notable
+Le véritable amour  
+N'est pas tellement stable  
+Ni très imaginable  
+Passé le point du jour.  
 
-Ah ! Roulons sous la table
+C'est la fête qui guide  
+Hors du cadre rigide,  
+Chamboule société.  
 
-D'ivresse sans détour.
-
- \
-Le véritable amour
-
-N'est pas tellement stable
-
-Ni très imaginable
-
-Passé le point du jour.
-
- \
-C'est la fête qui guide
-
-Hors du cadre rigide,
-
-Chamboule société.
-
- \
-L'excès de tous les vices
-
-Rassemble variété.
-
-A Bacchus obéissent !
+L'excès de tous les vices  
+Rassemble variété.  
+A Bacchus obéissent !  
 
 {{% callout style="primary" %}}
 Reprise d'un poème-chanson de 1994.

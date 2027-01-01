@@ -18,28 +18,18 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Dans un verger tremblant sous la neige de mai"
 wordcloud = "verger tremblant neige mai"
 +++
+Dans un verger tremblant sous la neige de mai,  
+A peine reconnu, le ciel que l'on aimait  
+Né du vent, de l'écume, effleure les prières  
+Sur la dune d'embruns éclatés de lumières...  
 
-Dans un verger tremblant sous la neige de mai,
+Une vague déferle et l'absence grandit,  
+Nouvelle veuve en bleu d'été qui se perdit...  
 
-A peine reconnu, le ciel que l'on aimait
-
-Né du vent, de l'écume, effleure les prières
-
-Sur la dune d'embruns éclatés de lumières...
-
- \
-Une vague déferle et l'absence grandit,
-
-Nouvelle veuve en bleu d'été qui se perdit...
-
- \
-Rivage évanescent de mille flocons pâles
-
-Eparpille l'image où pleuvent les pétales :
-
-Visage disparu, déchiré d'un marin,
-
-Entre les galets gris un murmure s'éteint.
+Rivage évanescent de mille flocons pâles  
+Eparpille l'image où pleuvent les pétales :  
+Visage disparu, déchiré d'un marin,  
+Entre les galets gris un murmure s'éteint.  
 
 {{% callout style="primary" %}}
 Acrostiche : Dans un rêve.

@@ -24,28 +24,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-C'est ton dernier été, voisin
+C'est ton dernier été, voisin  
+Lorsque s'empourprent les tomates,  
+Peut-être prometteur raisin ;  
+Et ces orages qui démâtent !  
 
-Lorsque s'empourprent les tomates,
+C'est mon dernier été, vraiment  
+Dans l'insouciance estudiantine,  
+Ici l'automne assurément  
+Sur mon rêve pose patine.  
 
-Peut-être prometteur raisin ;
-
-Et ces orages qui démâtent !
-
- \
-C'est mon dernier été, vraiment
-
-Dans l'insouciance estudiantine,
-
-Ici l'automne assurément
-
-Sur mon rêve pose patine.
-
- \
-Un battement de coeur humain
-
-Quand la saison se donne entière,
-
-Je viens te voir après-demain
-
-Au dernier rang du cimetière.
+Un battement de coeur humain  
+Quand la saison se donne entière,  
+Je viens te voir après-demain  
+Au dernier rang du cimetière.  

@@ -24,31 +24,20 @@ doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: D'après la chanson "Encore un soir" (Céline Dion)
 ---
-Encore un soir,
+Encore un soir,  
+Encore une heure,  
+Reviens t'asseoir  
+Comme on demeure.  
 
-Encore une heure,
+Encore un temps  
+Mon amour tendre  
+Jusqu'au printemps  
+Lointain t'attendre.  
 
-Reviens t'asseoir
-
-Comme on demeure.
-
- \
-Encore un temps
-
-Mon amour tendre
-
-Jusqu'au printemps
-
-Lointain t'attendre.
-
- \
-Encore adieux
-
-Bruts comme roches,
-
-Et loin des yeux
-
-Nos coeurs si proches.
+Encore adieux  
+Bruts comme roches,  
+Et loin des yeux  
+Nos coeurs si proches.  
 
 {{% callout style="primary" %}}
 En pensant encore à [la chanson "Encore un soir"](https://fr.wikipedia.org/wiki/Encore_un_soir_(chanson)).

@@ -21,55 +21,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-On les dit lentes
+On les dit lentes  
+Comme rocher,  
+Ce sont les plantes,  
+Sans les fâcher !  
 
-Comme rocher,
+Elles échangent  
+Sur le danger :  
+Comme ils me mangent,  
+Croquent d'un jet !  
 
-Ce sont les plantes,
+Mais si je brûle  
+Je ne peux fuir,  
+Le feu m'accule,  
+Je n'ai de cuir !  
 
-Sans les fâcher !
+Tous les désastres  
+Sont consignés  
+Aux troncs cadastres  
+Tout désignés !  
 
- \
-Elles échangent
+Briser la chaîne :  
+Plus d'aliment,  
+La mort est reine  
+De dénuement !  
 
-Sur le danger :
-
-Comme ils me mangent,
-
-Croquent d'un jet !
-
- \
-Mais si je brûle
-
-Je ne peux fuir,
-
-Le feu m'accule,
-
-Je n'ai de cuir !
-
- \
-Tous les désastres
-
-Sont consignés
-
-Aux troncs cadastres
-
-Tout désignés !
-
- \
-Briser la chaîne :
-
-Plus d'aliment,
-
-La mort est reine
-
-De dénuement !
-
- \
-Maigre récolte,
-
-Tout fou le camp,
-
-Votre révolte
-
-Commence quand ?
+Maigre récolte,  
+Tout fou le camp,  
+Votre révolte  
+Commence quand ?  

@@ -8,38 +8,22 @@ tags = ["nature", "2024", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Il va pleuvoir,  
+Le ciel moutonne,  
+Un oiseau noir  
+Lent tourbillonne.  
 
-Il va pleuvoir,
+Il va danser  
+Un parfum pâle,  
+Au soir pressé  
+Le ciel s'emballe.  
 
-Le ciel moutonne,
+J'aime tordus  
+Tous ces nuages  
+Un peu perdus,  
+Un peu volages.  
 
-Un oiseau noir
-
-Lent tourbillonne.
-
- \
-Il va danser
-
-Un parfum pâle,
-
-Au soir pressé
-
-Le ciel s'emballe.
-
- \
-J'aime tordus
-
-Tous ces nuages
-
-Un peu perdus,
-
-Un peu volages.
-
- \
-Il va mouiller
-
-Tout mon espace,
-
-Doux soir brouillé
-
-Quand l'onde passe.
+Il va mouiller  
+Tout mon espace,  
+Doux soir brouillé  
+Quand l'onde passe.  

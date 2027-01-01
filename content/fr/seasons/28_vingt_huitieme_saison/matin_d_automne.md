@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le matin plus frais
+Le matin plus frais  
+Timide chantonne,  
+Sur champs et forêts  
+C'est déjà l'automne.  
 
-Timide chantonne,
+Au sol démuni  
+Le pas plus ne sonne ;  
+Rêveur, infini,  
+Le matin frissonne.  
 
-Sur champs et forêts
-
-C'est déjà l'automne.
-
- \
-Au sol démuni
-
-Le pas plus ne sonne ;
-
-Rêveur, infini,
-
-Le matin frissonne.
-
- \
-Le soleil ténu
-
-M'éblouit, suppliques,
-
-Ce fol ingénu
-
-De rayons obliques !
+Le soleil ténu  
+M'éblouit, suppliques,  
+Ce fol ingénu  
+De rayons obliques !  

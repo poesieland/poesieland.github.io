@@ -8,29 +8,17 @@ tags = [ "2024", "dissyllabe", "saisons", "refrain" ]
 verseLength = 2
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Tant grise  
+Avant...  
+Sans brise  
+Ni vent  
 
-Tant grise
+Tant reine  
+Saison  
+De peine,  
+Raison ?  
 
-Avant...
-
-Sans brise
-
-Ni vent
-
- \
-Tant reine
-
-Saison
-
-De peine,
-
-Raison ?
-
- \
-Tant morne
-
-Ciel peint,
-
-L'encorne
-
-Sapin.
+Tant morne  
+Ciel peint,  
+L'encorne  
+Sapin.  

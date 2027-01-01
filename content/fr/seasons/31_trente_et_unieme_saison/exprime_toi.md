@@ -22,46 +22,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Jette un poème au vent
+Jette un poème au vent  
+Puis vois-le qui s'envole,  
+Jette un poème avant  
+Que se taise parole,  
 
-Puis vois-le qui s'envole,
+Jette un poème au coeur  
+Comme un bébé s'apaise ;  
+Un poème vainqueur  
+Libère ce qui pèse ;  
 
-Jette un poème avant
+Jette un poème à vif,  
+Jette un poème en vie,  
+Si tu vois un récif  
+Ne perds pas ton envie.  
 
-Que se taise parole,
+Jette un poème vrai,  
+Jette un poème étoile,  
+Le monde te croirait  
+Perdu sur une toile.  
 
- \
-Jette un poème au coeur
-
-Comme un bébé s'apaise ;
-
-Un poème vainqueur
-
-Libère ce qui pèse ;
-
- \
-Jette un poème à vif,
-
-Jette un poème en vie,
-
-Si tu vois un récif
-
-Ne perds pas ton envie.
-
- \
-Jette un poème vrai,
-
-Jette un poème étoile,
-
-Le monde te croirait
-
-Perdu sur une toile.
-
- \
-Jette un poème fleur
-
-Qui te suivra, qui sème,
-
-Jette amour et douleur
-
-Et sois-juste toi-même.
+Jette un poème fleur  
+Qui te suivra, qui sème,  
+Jette amour et douleur  
+Et sois-juste toi-même.  

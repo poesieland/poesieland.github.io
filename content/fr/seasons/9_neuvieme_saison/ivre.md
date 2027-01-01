@@ -9,14 +9,10 @@ acrostiche = "Ivre"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Ivre chanson chantée à chœur,
-
-Venue aimer, créer les mondes
-
-Ravis au suprême bonheur :
-
-Eternelles voix se répondent.
+Ivre chanson chantée à chœur,  
+Venue aimer, créer les mondes  
+Ravis au suprême bonheur :  
+Eternelles voix se répondent.  
 
 {{% callout style="primary" %}}
 Acrostiche : Ivre.

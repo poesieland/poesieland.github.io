@@ -9,50 +9,30 @@ acrostiche = "La vie est comme un manège"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La vie est comme un manège  
+Au gré d'un cœur amoureux  
+Vibrant de son fol arpège  
+Irradié de ses feux !  
 
-La vie est comme un manège
+Et berce sur ta monture  
+Sérénité du chemin :  
+Ta main fermement assure  
+Caresse du lendemain.  
 
-Au gré d'un cœur amoureux
+Ô ce souffle sait te dire  
+Même les petits bonheurs !  
+Murmure sage, délire,  
+En ses sentiments vainqueurs.  
 
-Vibrant de son fol arpège
+Un an s'amène, entrecroise  
+Nouveaux parfums, gestes, mots,  
+Mais ton rythme souple toise,  
+Accueille ses pas jumeaux.  
 
-Irradié de ses feux !
-
- \
-Et berce sur ta monture
-
-Sérénité du chemin :
-
-Ta main fermement assure
-
-Caresse du lendemain.
-
- \
-Ô ce souffle sait te dire
-
-Même les petits bonheurs !
-
-Murmure sage, délire,
-
-En ses sentiments vainqueurs.
-
- \
-Un an s'amène, entrecroise
-
-Nouveaux parfums, gestes, mots,
-
-Mais ton rythme souple toise,
-
-Accueille ses pas jumeaux.
-
- \
-N'oublie, encor, cavalière,
-
-Exploreuse d'avenir :
-
-Guide l'espoir, son mystère
-
-En manège-souvenir.
+N'oublie, encor, cavalière,  
+Exploreuse d'avenir :  
+Guide l'espoir, son mystère  
+En manège-souvenir.  
 
 {{% callout style="primary" %}}
 Acrostiche : La vie est comme un manège.

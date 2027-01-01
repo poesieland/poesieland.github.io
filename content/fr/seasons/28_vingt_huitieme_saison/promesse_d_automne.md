@@ -29,28 +29,17 @@ wordcloud: |-
     Voici septembre alliés
     Septembre concrétise rêves
 ---
-Voici le mois des écoliers,
+Voici le mois des écoliers,  
+Des chansons et des farandoles,  
+Voici septembre et ses alliés,  
+Mois des promesses qui décollent.  
 
-Des chansons et des farandoles,
+Crisse la craie au tableau noir,  
+Prends tes pinceaux et deviens maître !  
+Sois lumineux comme Renoir,  
+Ce mois est venu pour remettre  
 
-Voici septembre et ses alliés,
-
-Mois des promesses qui décollent.
-
- \
-Crisse la craie au tableau noir,
-
-Prends tes pinceaux et deviens maître !
-
-Sois lumineux comme Renoir,
-
-Ce mois est venu pour remettre
-
- \
-L'automne à sa place, au long cours
-
-Et quand se retirent les sèves
-
-Les rires sonnent dans les cours,
-
-Septembre concrétise rêves !
+L'automne à sa place, au long cours  
+Et quand se retirent les sèves  
+Les rires sonnent dans les cours,  
+Septembre concrétise rêves !  

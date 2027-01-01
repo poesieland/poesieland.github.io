@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Au sol bruissant
+Au sol bruissant  
+De feuilles brunes  
+Rêve puissant  
+Entre deux lunes.  
 
-De feuilles brunes
+Au sol mouillé  
+De pas qui chuinte  
+Rêve embrouillé  
+Doucement suinte.  
 
-Rêve puissant
-
-Entre deux lunes.
-
- \
-Au sol mouillé
-
-De pas qui chuinte
-
-Rêve embrouillé
-
-Doucement suinte.
-
- \
-Au sol doré
-
-Voici l'automne,
-
-Rêve adoré
-
-Tout doux chantonne.
+Au sol doré  
+Voici l'automne,  
+Rêve adoré  
+Tout doux chantonne.  

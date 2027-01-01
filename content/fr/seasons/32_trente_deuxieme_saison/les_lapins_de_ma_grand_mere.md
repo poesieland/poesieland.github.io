@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Ma grand-mère avait des lapins
+Ma grand-mère avait des lapins  
+Mais plus de poules, c'est étrange,  
+Peut-être qu'avec l'âge on change  
+Et qu'on n'est plus des galopins.  
 
-Mais plus de poules, c'est étrange,
+Grand-mère, qu'est-ce qui mijote ?  
+Après la messe, endimanchés,  
+Vers la cuisine un peu penchés :  
+Sur le four à bois, la cocotte.  
 
-Peut-être qu'avec l'âge on change
+Voici qu'on apportait le plat :  
+Cuisse, râble, tête, cervelle,  
+Grand-mère la gardait pour elle,  
+Aucune crainte en ce temps-là,  
 
-Et qu'on n'est plus des galopins.
-
- \
-Grand-mère, qu'est-ce qui mijote ?
-
-Après la messe, endimanchés,
-
-Vers la cuisine un peu penchés :
-
-Sur le four à bois, la cocotte.
-
- \
-Voici qu'on apportait le plat :
-
-Cuisse, râble, tête, cervelle,
-
-Grand-mère la gardait pour elle,
-
-Aucune crainte en ce temps-là,
-
- \
-On ne parlait de vache folle !
-
-Vides les clapiers sans écho,
-
-Grand-mère a posé son tricot ;
-
-L'ombre d'un lapin batifole.
+On ne parlait de vache folle !  
+Vides les clapiers sans écho,  
+Grand-mère a posé son tricot ;  
+L'ombre d'un lapin batifole.  

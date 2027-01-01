@@ -22,37 +22,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dis-moi, c'est quoi l'amour,
+Dis-moi, c'est quoi l'amour,  
+Deux coeurs qui se rapprochent,  
+Certains jours très glamour,  
+D'autres pleins de reproches ?  
 
-Deux coeurs qui se rapprochent,
+Dis-moi, c'est quoi le mal,  
+A coup de bec et griffe,  
+Un suprême animal  
+Ou stupide escogriffe ?  
 
-Certains jours très glamour,
+Dis-moi, c'est quoi le temps  
+Qui passe sans révolte,  
+Oublié le printemps  
+Quand l'été virevolte ?  
 
-D'autres pleins de reproches ?
-
- \
-Dis-moi, c'est quoi le mal,
-
-A coup de bec et griffe,
-
-Un suprême animal
-
-Ou stupide escogriffe ?
-
- \
-Dis-moi, c'est quoi le temps
-
-Qui passe sans révolte,
-
-Oublié le printemps
-
-Quand l'été virevolte ?
-
- \
-Dis-moi, mais juste à moi
-
-C'est quoi ton plus beau rêve ?
-
-Dis-moi vraiment l'émoi
-
-D'être vivant sans trêve.
+Dis-moi, mais juste à moi  
+C'est quoi ton plus beau rêve ?  
+Dis-moi vraiment l'émoi  
+D'être vivant sans trêve.  

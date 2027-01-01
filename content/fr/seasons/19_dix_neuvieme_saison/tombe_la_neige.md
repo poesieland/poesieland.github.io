@@ -8,29 +8,17 @@ tags = ["nature", "2024", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Regarde-la tomber,  
+La neige, elle est oisive,  
+Un creux puis un bombé  
+De sculpture lascive.  
 
-Regarde-la tomber,
+Quand tellement de blanc  
+Retient souffle, l'arôme  
+Disparaît dans l'allant  
+Intense, monochrome.  
 
-La neige, elle est oisive,
-
-Un creux puis un bombé
-
-De sculpture lascive.
-
- \
-Quand tellement de blanc
-
-Retient souffle, l'arôme
-
-Disparaît dans l'allant
-
-Intense, monochrome.
-
- \
-Hypnotiseurs les traits
-
-Remplissent florilège
-
-L'espace et ses attraits ;
-
-Tombe, tombe la neige !
+Hypnotiseurs les traits  
+Remplissent florilège  
+L'espace et ses attraits ;  
+Tombe, tombe la neige !  

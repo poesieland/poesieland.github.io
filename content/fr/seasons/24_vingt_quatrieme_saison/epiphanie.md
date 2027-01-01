@@ -16,29 +16,17 @@ verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "6 janvier : Épiphanie" ]
 +++
+Les rois mages sont passés  
+A notre table,  
+Leurs chemins étaient tracés  
+Jusqu'à l'étable !  
 
-Les rois mages sont passés
+On admire, on couvre d'or  
+L'enfant fragile  
+Qui murmure quand il dort :  
+Gens de la ville  
 
-A notre table,
-
-Leurs chemins étaient tracés
-
-Jusqu'à l'étable !
-
- \
-On admire, on couvre d'or
-
-L'enfant fragile
-
-Qui murmure quand il dort :
-
-Gens de la ville
-
- \
-Soyez humbles en vos coeurs
-
-Sur votre route,
-
-Rentrez chez vous en vainqueurs,
-
-Dieu vous écoute !
+Soyez humbles en vos coeurs  
+Sur votre route,  
+Rentrez chez vous en vainqueurs,  
+Dieu vous écoute !  

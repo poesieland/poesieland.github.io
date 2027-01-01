@@ -9,31 +9,19 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 pictures = [ "2025" ]
 +++
+Ils sont fantomatiques  
+Les arbres éthérés,  
+Les brumes sont tactiques  
+Aux lointains enterrés.  
 
-Ils sont fantomatiques
+Des ramures grotesques  
+Cinglent le promeneur  
+Aux fines arabesques  
+Quand l'hiver est meneur.  
 
-Les arbres éthérés,
+Camaïeux qui s'émoussent,  
+On en perd horizon,  
+Au ciel blanc des frimousses  
+Infimes, sans raison.  
 
-Les brumes sont tactiques
-
-Aux lointains enterrés.
-
- \
-Des ramures grotesques
-
-Cinglent le promeneur
-
-Aux fines arabesques
-
-Quand l'hiver est meneur.
-
- \
-Camaïeux qui s'émoussent,
-
-On en perd horizon,
-
-Au ciel blanc des frimousses
-
-Infimes, sans raison.
-
-{{< figure src="/images/paysage_hivernal_24_0.webp" title="2025" caption="Le 11 janvier">}}
+{{< figure src="/images/paysage_hivernal_24_0.webp" title="2025" caption="Le 11 janvier" >}}

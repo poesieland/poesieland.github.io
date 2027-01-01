@@ -9,14 +9,10 @@ acrostiche = "Mêlé"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
-
-Mêler le chant du violon
-
-Etreint de notes furtives,
-
-Le soir assagi, plus long
-
-Etendu sur les deux rives.
+Mêler le chant du violon  
+Etreint de notes furtives,  
+Le soir assagi, plus long  
+Etendu sur les deux rives.  
 
 {{% callout style="primary" %}}
 Acrostiche : Mêlé.

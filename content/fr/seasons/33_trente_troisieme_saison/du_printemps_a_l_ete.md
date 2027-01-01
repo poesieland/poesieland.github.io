@@ -21,47 +21,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le printemps rutilant
+Le printemps rutilant  
+S'achève quand les merles  
+Ne chantent plus, filant  
+Sur l'herbe aux mille perles  
 
-S'achève quand les merles
+Pour déterrer brillants  
+Et gras dans la lumière  
+Les lombrics vacillants :  
+Becquée en leur chaumière.  
 
-Ne chantent plus, filant
+Le souffle de l'été  
+De parfums qui me charment  
+Revient, sans s'agiter  
+Aux frondaisons qui s'arment.  
 
-Sur l'herbe aux mille perles
+Voici faîte des jours  
+Heureux quand tout babille,  
+Ici brûlants ajours  
+Et là le temps scintille :  
 
- \
-Pour déterrer brillants
-
-Et gras dans la lumière
-
-Les lombrics vacillants :
-
-Becquée en leur chaumière.
-
- \
-Le souffle de l'été
-
-De parfums qui me charment
-
-Revient, sans s'agiter
-
-Aux frondaisons qui s'arment.
-
- \
-Voici faîte des jours
-
-Heureux quand tout babille,
-
-Ici brûlants ajours
-
-Et là le temps scintille :
-
- \
-Présent, souvenirs, nus,
-
-Tous les jardins m'enchantent,
-
-Comme des fruits charnus,
-
-Printemps, été, qui chantent.
-
+Présent, souvenirs, nus,  
+Tous les jardins m'enchantent,  
+Comme des fruits charnus,  
+Printemps, été, qui chantent.  

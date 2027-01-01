@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Des framboisiers les cannes
+Des framboisiers les cannes  
+Ont déjà raccourci,  
+Et les heures ricanent,  
+Ton âme à leur merci.  
 
-Ont déjà raccourci,
+Le jour se met en grève,  
+L'automne d'un coup d'oeil  
+Pour fracasser ton rêve  
+Sera chagrin puis deuil.  
 
-Et les heures ricanent,
-
-Ton âme à leur merci.
-
- \
-Le jour se met en grève,
-
-L'automne d'un coup d'oeil
-
-Pour fracasser ton rêve
-
-Sera chagrin puis deuil.
-
- \
-Sous les feux de la rampe
-
-L'automne est un flatteur
-
-De couleurs en détrempe,
-
-Demain bonimenteur.
+Sous les feux de la rampe  
+L'automne est un flatteur  
+De couleurs en détrempe,  
+Demain bonimenteur.  

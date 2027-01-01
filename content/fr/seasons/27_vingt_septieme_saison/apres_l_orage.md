@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel se déchire
+Le ciel se déchire  
+En vagues de gris,  
+L'orage soupire,  
+Des lointains épris.  
 
-En vagues de gris,
+Comme des matines :  
+Esquisse au crayon,  
+Des ombres mutines...  
+Puis un doux rayon !  
 
-L'orage soupire,
-
-Des lointains épris.
-
- \
-Comme des matines :
-
-Esquisse au crayon,
-
-Des ombres mutines...
-
-Puis un doux rayon !
-
- \
-Le ciel et la terre
-
-Sont au diapason,
-
-L'orage adultère
-
-N'est plus de saison !
+Le ciel et la terre  
+Sont au diapason,  
+L'orage adultère  
+N'est plus de saison !  

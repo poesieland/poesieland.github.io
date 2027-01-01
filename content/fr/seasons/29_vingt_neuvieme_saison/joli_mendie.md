@@ -9,38 +9,22 @@ info = "Métrique variable : 4, 2."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Joli mendie  
+Tombé  
+D'un incendie  
+Flambé  
 
-Joli mendie
+Tout doux l'automne  
+Meilleur  
+Et s'il frissonne  
+Veilleur  
 
-Tombé
+Sans plus cadence  
+Au pas  
+Il livre danse,  
+Trépas,  
 
-D'un incendie
-
-Flambé
-
- \
-Tout doux l'automne
-
-Meilleur
-
-Et s'il frissonne
-
-Veilleur
-
- \
-Sans plus cadence
-
-Au pas
-
-Il livre danse,
-
-Trépas,
-
- \
-Bonimenteuse
-
-Prison
-
-Avant l'hideuse
-
-Saison.
+Bonimenteuse  
+Prison  
+Avant l'hideuse  
+Saison.  

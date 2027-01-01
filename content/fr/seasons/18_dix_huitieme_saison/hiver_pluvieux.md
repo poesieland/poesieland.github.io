@@ -20,59 +20,35 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Janvier est las d'attendre"
 wordcloud = "Janvier las attendre"
 +++
+Là-bas vois-tu le vent  
+Pousser chaque nuage  
+Pour former paysage  
+Inspiré comme avant.  
 
-Là-bas vois-tu le vent
+Là-bas vois-tu l'ondée  
+Aux perles de satin  
+Rire comme catin  
+À la franche coudée.  
 
-Pousser chaque nuage
+Là-bas vois-tu le temps   
+À son rêve impossible   
+Murmurer qu'impassible  
+Reviendra le printemps.  
 
-Pour former paysage
+Là-bas vois-tu la cendre  
+De nos regrets divers,  
+Si courts sont les hivers,  
+Janvier est las d'attendre.  
 
-Inspiré comme avant.
+Quand viendra le frisson,  
+Du froid, belle morsure,  
+Ciel bleu d'une échancrure,  
+Lumière à l'unisson !  
 
- \
-Là-bas vois-tu l'ondée
-
-Aux perles de satin
-
-Rire comme catin
-
-À la franche coudée.
-
- \
-Là-bas vois-tu le temps 
-
-À son rêve impossible 
-
-Murmurer qu'impassible
-
-Reviendra le printemps.
-
- \
-Là-bas vois-tu la cendre
-
-De nos regrets divers,
-
-Si courts sont les hivers,
-
-Janvier est las d'attendre.
-
- \
-Quand viendra le frisson,
-
-Du froid, belle morsure,
-
-Ciel bleu d'une échancrure,
-
-Lumière à l'unisson !
-
- \
-Ce sera mieux qu'autour
-
-Cette lente agonie,
-
-Humide hégémonie,
-
-Cesse, pluie ! A ton tour !
+Ce sera mieux qu'autour  
+Cette lente agonie,  
+Humide hégémonie,  
+Cesse, pluie ! A ton tour !  
 
 {{% callout style="primary" %}}
 En cette longue période hivernale douce et pluvieuse dont on voit enfin arriver le terme, une pensée de circonstance 🙂.

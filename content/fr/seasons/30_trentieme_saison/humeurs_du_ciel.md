@@ -19,19 +19,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel a sorti ses pastels
+Le ciel a sorti ses pastels  
+Pour dessiner jusqu'au repère :  
+Clarté, lumière font la paire,  
+Le matin dresse ses autels.  
 
-Pour dessiner jusqu'au repère :
-
-Clarté, lumière font la paire,
-
-Le matin dresse ses autels.
-
- \
-Pour les jours gris, drôles de charmes
-
-Le ciel a sorti son crayon
-
-Pour gribouiller brume, rayon,
-
-La couleur a rendu les armes.
+Pour les jours gris, drôles de charmes  
+Le ciel a sorti son crayon  
+Pour gribouiller brume, rayon,  
+La couleur a rendu les armes.  

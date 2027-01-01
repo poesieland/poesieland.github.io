@@ -27,55 +27,32 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Et ça n'en finit pas
+Et ça n'en finit pas  
+De sécheresse,  
+Lors, de vie à trépas  
+Passer il presse ;  
 
-De sécheresse,
+Et ça n'en finit plus  
+De tant d'attente,  
+Tous se terrent, reclus,  
+Plus nul ne chante ;  
 
-Lors, de vie à trépas
+Et ça n'en finirait,  
+Qui s'en étonne  
+Quand trop tard sera prêt  
+Le temps d'automne ;  
 
-Passer il presse ;
+Quand trop tard tout se meurt  
+A l'aube osée,  
+De rage et puis de peur,  
+Sans plus rosée ;  
 
- \
-Et ça n'en finit plus
+Quand trop tard aveuglé,  
+Vent de poussière,  
+Une vache a meuglé,  
+Pauvre prière ;  
 
-De tant d'attente,
-
-Tous se terrent, reclus,
-
-Plus nul ne chante ;
-
- \
-Et ça n'en finirait,
-
-Qui s'en étonne
-
-Quand trop tard sera prêt
-
-Le temps d'automne ;
-
- \
-Quand trop tard tout se meurt
-
-A l'aube osée,
-
-De rage et puis de peur,
-
-Sans plus rosée ;
-
- \
-Quand trop tard aveuglé,
-
-Vent de poussière,
-
-Une vache a meuglé,
-
-Pauvre prière ;
-
- \
-Et ça finira bien,
-
-Dis-moi, peut-être
-
-Quand ne restera rien
-
-Là, par renaître ?
+Et ça finira bien,  
+Dis-moi, peut-être  
+Quand ne restera rien  
+Là, par renaître ?  

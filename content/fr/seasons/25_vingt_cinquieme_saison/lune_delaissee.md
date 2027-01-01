@@ -8,47 +8,27 @@ tags = ["ombres et lumières", "2025", "dissyllabe"]
 verseLength = 2
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Au ciel  
+Potiche,  
+De miel  
+Pastiche  
 
-Au ciel
+Reluit  
+La lune,  
+Rê fuit  
+Sa brune  
 
-Potiche,
+Drapé  
+D'ombre ! Elle  
+Clapet  
+D'ombrelle  
 
-De miel
+Froide, ô  
+Descendre !  
+Landau  
+De cendre.  
 
-Pastiche
-
- \
-Reluit
-
-La lune,
-
-Rê fuit
-
-Sa brune
-
- \
-Drapé
-
-D'ombre ! Elle
-
-Clapet
-
-D'ombrelle
-
- \
-Froide, ô
-
-Descendre !
-
-Landau
-
-De cendre.
-
- \
-Semis
-
-Lunaire
-
-Promis :
-
-Lune erre.
+Semis  
+Lunaire  
+Promis :  
+Lune erre.  

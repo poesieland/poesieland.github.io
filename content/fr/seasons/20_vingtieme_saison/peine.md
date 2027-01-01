@@ -9,20 +9,12 @@ verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "21 juin : Solstice d'été et fête de la musique" ]
 +++
+Un ciel laiteux  
+Flatte ma peine,  
+L'été miteux  
+Déchoit la reine  
 
-Un ciel laiteux
-
-Flatte ma peine,
-
-L'été miteux
-
-Déchoit la reine
-
- \
-Tant à vau l'eau,
-
-Revient, retisse
-
-A son ballot.
-
-Triste solstice.
+Tant à vau l'eau,  
+Revient, retisse  
+A son ballot.  
+Triste solstice.  

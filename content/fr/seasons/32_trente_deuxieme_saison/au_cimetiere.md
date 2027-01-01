@@ -23,49 +23,30 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Au dernier rang du cimetière
+Au dernier rang du cimetière  
+Il n'est de tombe sous les fleurs  
+Ni de caveau dont la portière  
+Grince à l'automne aux vents siffleurs.  
 
-Il n'est de tombe sous les fleurs
+C'est un aplat de terre brune,  
+On dit que ce soir tout est prêt,  
+Quand brillera la pleine lune,  
+Gémissement se fait discret.  
 
-Ni de caveau dont la portière
+C'est un printemps mais la nuit froide  
+Raconte au marbre gris et blanc  
+L'éternité de brume roide  
+Comme se tord un récit lent.  
 
-Grince à l'automne aux vents siffleurs.
+Le fossoyeur prendra sa pelle  
+Glissant dans l'air ainsi qu'un foc,  
+L'aube rosit, le jour m'appelle,  
+Le sol s'ouvre sous chaque choc,  
 
- \
-C'est un aplat de terre brune,
-
-On dit que ce soir tout est prêt,
-
-Quand brillera la pleine lune,
-
-Gémissement se fait discret.
-
- \
-C'est un printemps mais la nuit froide
-
-Raconte au marbre gris et blanc
-
-L'éternité de brume roide
-
-Comme se tord un récit lent.
-
- \
-Le fossoyeur prendra sa pelle
-
-Glissant dans l'air ainsi qu'un foc,
-
-L'aube rosit, le jour m'appelle,
-
-Le sol s'ouvre sous chaque choc,
-
- \
-Et voici la forme finale,
-
-On pourra glisser le cercueil,
-
-Jeter fleurs, parole banale,
-
-Au dernier rang un jour de deuil.
+Et voici la forme finale,  
+On pourra glisser le cercueil,  
+Jeter fleurs, parole banale,  
+Au dernier rang un jour de deuil.  
 
 {{% callout style="primary" %}}
 Inspiré par [une vidéo de la série "Issue fatale" de MrDoudRocks](https://www.youtube.com/playlist?list=PL_-Y9MUW6-58yd1JvwEVs2DD8d-zGtY1j).

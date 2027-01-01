@@ -22,31 +22,20 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Au rendez-vous d'onze heures
+Au rendez-vous d'onze heures  
+J'irai, fatalité,  
+Et déjà mes yeux pleurent  
+Voyant réalité.  
 
-J'irai, fatalité,
+Le fameux créneau d'onze  
+Battements comme un coeur  
+Se distend comme bronze  
+Bleuit au temps vainqueur.  
 
-Et déjà mes yeux pleurent
-
-Voyant réalité.
-
- \
-Le fameux créneau d'onze
-
-Battements comme un coeur
-
-Se distend comme bronze
-
-Bleuit au temps vainqueur.
-
- \
-Je resterai sur terre,
-
-Souvenir d'un départ,
-
-La mort est solitaire,
-
-L'animal est sa part.
+Je resterai sur terre,  
+Souvenir d'un départ,  
+La mort est solitaire,  
+L'animal est sa part.  
 
 {{% callout style="primary" %}}
 Pensée à tous ceux qui ont dû accompagner leur animal...

@@ -9,37 +9,23 @@ acrostiche = "Image, un sens est"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Inoubliable image :  
+Mes mots sur cette page  
+Auront trop peu d'éclat,  
+Guidés vers ce jour-là  
+Encore intact en songe...  
 
-Inoubliable image :
+Un seul verset me plonge  
+Nue, à ce cœur si cher.  
 
-Mes mots sur cette page
+Sans contact de la chair  
+En-dehors de moi-même  
+Ne mens-je : si je t'aime  
+Surtout ne me crois pas !  
 
-Auront trop peu d'éclat,
-
-Guidés vers ce jour-là
-
-Encore intact en songe...
-
- \
-Un seul verset me plonge
-
-Nue, à ce cœur si cher.
-
- \
-Sans contact de la chair
-
-En-dehors de moi-même
-
-Ne mens-je : si je t'aime
-
-Surtout ne me crois pas !
-
- \
-Est-ce que le trépas
-
-Saura briser dans l'âme
-
-Toi l'homme, moi la femme ?
+Est-ce que le trépas  
+Saura briser dans l'âme  
+Toi l'homme, moi la femme ?  
 
 {{% callout style="primary" %}}
 Acrostiche : Image, un sens est.

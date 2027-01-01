@@ -9,29 +9,17 @@ verseLength = 9
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Grain de beauté sur le soleil..."
 +++
+*Grain de beauté sur le soleil...*  
+Ce jour est-il comme les autres ?  
+Planètes ! De Vénus apôtres,  
+Un jour à nul autre pareil.  
 
-*Grain de beauté sur le soleil...*
+Les ombres ce matin plus douces  
+Ont traversé tout l'univers,  
+Tous ces atomes à travers...  
+Les frontières se repoussent.  
 
-Ce jour est-il comme les autres ?
-
-Planètes ! De Vénus apôtres,
-
-Un jour à nul autre pareil.
-
- \
-Les ombres ce matin plus douces
-
-Ont traversé tout l'univers,
-
-Tous ces atomes à travers...
-
-Les frontières se repoussent.
-
- \
-L'immensité qui m'effraya
-
-Me laisse rêver d'autres mondes,
-
-Les astres murmurent leurs rondes
-
-Qu'un premier rayon déploya.
+L'immensité qui m'effraya  
+Me laisse rêver d'autres mondes,  
+Les astres murmurent leurs rondes  
+Qu'un premier rayon déploya.  

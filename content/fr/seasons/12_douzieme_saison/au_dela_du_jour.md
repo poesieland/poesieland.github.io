@@ -10,32 +10,20 @@ acrostiche = "Adios artisto"
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+A la lumière d'un visage  
+Dicté sous les doigts, le destin  
+Illumine un piano, matin  
+Omis s'envole en paysage  
 
-A la lumière d'un visage
+Sur les ombres des reflets blancs...  
+Au-delà du jour une offrande  
+Rime les notes pour qu'attende  
+Ténu concerto, ses élans  
 
-Dicté sous les doigts, le destin
-
-Illumine un piano, matin
-
-Omis s'envole en paysage
-
- \
-Sur les ombres des reflets blancs...
-
-Au-delà du jour une offrande
-
-Rime les notes pour qu'attende
-
-Ténu concerto, ses élans
-
- \
-Infléchissent la branche agile.
-
-Serein, le sens recomposé
-
-Trouve l'éclat, jardin rosé,
-
-Offert en musique fragile.
+Infléchissent la branche agile.  
+Serein, le sens recomposé  
+Trouve l'éclat, jardin rosé,  
+Offert en musique fragile.  
 
 {{% callout style="primary" %}}
 En mémoire de Joaquin Rodrigo, pianiste espagnol (1901-1999).

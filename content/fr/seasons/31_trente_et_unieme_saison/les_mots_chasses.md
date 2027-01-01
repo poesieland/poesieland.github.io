@@ -21,64 +21,37 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les mots coquilles,
+Les mots coquilles,  
+Les mots brisés,  
+Mots qui s'enquillent  
+Tout irisés.  
 
-Les mots brisés,
+Les mots palourdes,  
+Les mots ormeaux,  
+Qui font des bourdes  
+En maux jumeaux.  
 
-Mots qui s'enquillent
+En solitaire  
+Les mots marins  
+Vont toucher terre  
+De leurs refrains.  
 
-Tout irisés.
+Les mots-images  
+Tout en couleurs  
+Seront-ils sages ?  
+Montrent douleurs.  
 
- \
-Les mots palourdes,
+Les mots colère,  
+Les mots joyeux,  
+Les mots galère  
+Jetés aux cieux !  
 
-Les mots ormeaux,
+Les mots s'effacent  
+Tout fracassés,  
+Noirs, blancs, s'enlacent,  
+Les mots chassés.  
 
-Qui font des bourdes
-
-En maux jumeaux.
-
- \
-En solitaire
-
-Les mots marins
-
-Vont toucher terre
-
-De leurs refrains.
-
- \
-Les mots-images
-
-Tout en couleurs
-
-Seront-ils sages ?
-
-Montrent douleurs.
-
- \
-Les mots colère,
-
-Les mots joyeux,
-
-Les mots galère
-
-Jetés aux cieux !
-
- \
-Les mots s'effacent
-
-Tout fracassés,
-
-Noirs, blancs, s'enlacent,
-
-Les mots chassés.
-
- \
-Pauvre, bâclée,
-
-L'image a mis
-
-Belle raclée
-
-Aux mots promis.
+Pauvre, bâclée,  
+L'image a mis  
+Belle raclée  
+Aux mots promis.  

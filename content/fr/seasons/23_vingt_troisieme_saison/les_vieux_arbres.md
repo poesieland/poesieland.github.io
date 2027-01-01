@@ -16,29 +16,17 @@ info = ""
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Tous les vieux arbres ont des fleurs  
+Quand le printemps se renouvelle,  
+Pas tous ! Passés quelques malheurs  
+Et reste nu celui-ci, frêle !  
 
-Tous les vieux arbres ont des fleurs
+De voir grandir l'enfant joyeux  
+Tous les vieux arbres ont ce rêve ;  
+Les troncs noueux sont couverts d'yeux  
+Et sereine chante la sève.  
 
-Quand le printemps se renouvelle,
-
-Pas tous ! Passés quelques malheurs
-
-Et reste nu celui-ci, frêle !
-
- \
-De voir grandir l'enfant joyeux
-
-Tous les vieux arbres ont ce rêve ;
-
-Les troncs noueux sont couverts d'yeux
-
-Et sereine chante la sève.
-
- \
-Tous les vieux arbres ont des fruits
-
-Tout doucement qui rétrécissent,
-
-Ils comptent les jours et les nuits
-
-De leurs arbrisseaux qui forcissent.
+Tous les vieux arbres ont des fruits  
+Tout doucement qui rétrécissent,  
+Ils comptent les jours et les nuits  
+De leurs arbrisseaux qui forcissent.  

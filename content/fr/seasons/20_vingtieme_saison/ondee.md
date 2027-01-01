@@ -8,29 +8,17 @@ tags = ["nature", "2024", "hexasyllabe"]
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Il s'est mis à pleuvoir,  
+Une chute céleste  
+Du ciel vers tout le reste,  
+On pouvait le prévoir.  
 
-Il s'est mis à pleuvoir,
+J'étais à la fenêtre  
+Un dimanche peinard,  
+Un temps pour le veinard  
+Rêvassement champêtre.  
 
-Une chute céleste
-
-Du ciel vers tout le reste,
-
-On pouvait le prévoir.
-
- \
-J'étais à la fenêtre
-
-Un dimanche peinard,
-
-Un temps pour le veinard
-
-Rêvassement champêtre.
-
- \
-Pas d'arc-en-ciel pour moi
-
-Et tout de nouveau brille,
-
-Un nuage vacille,
-
-Un discret, simple émoi.
+Pas d'arc-en-ciel pour moi  
+Et tout de nouveau brille,  
+Un nuage vacille,  
+Un discret, simple émoi.  

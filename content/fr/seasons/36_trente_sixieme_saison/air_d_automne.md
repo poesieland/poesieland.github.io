@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Tout est roux,
+Tout est roux,  
+Et là, givre !  
+En froufrous  
+D'automne ivre !  
 
-Et là, givre !
+Satiété  
+Magistrale  
+En piété  
+Virginale !  
 
-En froufrous
-
-D'automne ivre !
-
- \
-Satiété
-
-Magistrale
-
-En piété
-
-Virginale !
-
- \
-Sol bruissant,
-
-Promenade,
-
-Quand, puissant,
-
-L'air s'évade.
+Sol bruissant,  
+Promenade,  
+Quand, puissant,  
+L'air s'évade.  

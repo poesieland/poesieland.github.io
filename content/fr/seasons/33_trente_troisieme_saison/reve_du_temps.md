@@ -21,30 +21,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le temps me rattrape,
+Le temps me rattrape,  
+Je suis son jouet,  
+Chaque jour me frappe,  
+Vif, de son fouet.  
 
-Je suis son jouet,
+Si jeunesse prime,  
+Toi, boomer... ok ;  
+Au temps qui s'imprime,  
+Las, qui reste à quai ?  
 
-Chaque jour me frappe,
-
-Vif, de son fouet.
-
- \
-Si jeunesse prime,
-
-Toi, boomer... ok ;
-
-Au temps qui s'imprime,
-
-Las, qui reste à quai ?
-
- \
-Mon reflet me toise,
-
-Vif, à mi-chemin[^1],
-
-Le rêve entrecroise
-
-Le temps de demain.
+Mon reflet me toise,  
+Vif, à mi-chemin[^1],  
+Le rêve entrecroise  
+Le temps de demain.  
 
 [^1]: Clin d'oeil à la [prochaine](../34_trente_quatrieme_saison/) Saison.

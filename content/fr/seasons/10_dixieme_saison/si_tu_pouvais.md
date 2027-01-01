@@ -10,38 +10,22 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Ami, le jour de mai / Annonce notre fête"
 wordcloud = "Ami jour mai annonce fête"
 +++
+Si tu pouvais me dire  
+Des mots plus amoureux,  
+Des mots moins malheureux,  
+Si tu pouvais sourire !  
 
-Si tu pouvais me dire
+Ô voudrais-tu m'aimer  
+Comme le temps qui passe ?  
+Le jour, la nuit, l'espace  
+Offrent leur cœur charmé.  
 
-Des mots plus amoureux,
+Mais tel est ton silence  
+Que se brise ma voix  
+Car je n'ai pas le choix  
+D'écarter ton absence.  
 
-Des mots moins malheureux,
-
-Si tu pouvais sourire !
-
- \
-Ô voudrais-tu m'aimer
-
-Comme le temps qui passe ?
-
-Le jour, la nuit, l'espace
-
-Offrent leur cœur charmé.
-
- \
-Mais tel est ton silence
-
-Que se brise ma voix
-
-Car je n'ai pas le choix
-
-D'écarter ton absence.
-
- \
-Ami, le jour de mai
-
-Annonce notre fête :
-
-Je t'aime, je répète,
-
-Ce jour je t'aimerai !
+Ami, le jour de mai  
+Annonce notre fête :  
+Je t'aime, je répète,  
+Ce jour je t'aimerai !  

@@ -8,29 +8,17 @@ tags = ["ombres et lumières", "2024", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+La vitre m'isole :  
+Visuels solos,  
+Le soleil à flots  
+Forme camisole.  
 
-La vitre m'isole :
+Un rêve tout plat :  
+J'aimais, j'imagine  
+Nature frangine  
+Mais ne vois qu'éclat.  
 
-Visuels solos,
-
-Le soleil à flots
-
-Forme camisole.
-
- \
-Un rêve tout plat :
-
-J'aimais, j'imagine
-
-Nature frangine
-
-Mais ne vois qu'éclat.
-
- \
-Pas de souffle tendre,
-
-Un vide frugal
-
-Exhibe Chagall :
-
-Je sors, sans attendre !
+Pas de souffle tendre,  
+Un vide frugal  
+Exhibe Chagall :  
+Je sors, sans attendre !  

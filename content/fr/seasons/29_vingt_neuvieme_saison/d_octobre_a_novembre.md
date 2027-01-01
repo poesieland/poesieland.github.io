@@ -31,37 +31,22 @@ wordcloud: |-
 symbolicDays:
     - "31 octobre : Halloween / Samain"
 ---
-Demain tout pourrira
+Demain tout pourrira  
+Et sur et sous la terre,  
+L'automne fou rira,  
+Drôle, éventé mystère.  
 
-Et sur et sous la terre,
+La sombre trinité  
+Scelle lèvres d'octobre,  
+Un cri précipité  
+Mange la couleur, sobre.  
 
-L'automne fou rira,
+D'Halloween les festins  
+Se veulent plus macabres,  
+Aux modernes fortins  
+De frayeurs qui se cabrent.  
 
-Drôle, éventé mystère.
-
- \
-La sombre trinité
-
-Scelle lèvres d'octobre,
-
-Un cri précipité
-
-Mange la couleur, sobre.
-
- \
-D'Halloween les festins
-
-Se veulent plus macabres,
-
-Aux modernes fortins
-
-De frayeurs qui se cabrent.
-
- \
-De tous les saints, des morts,
-
-Deux jours dans leur alcôve,
-
-Novembre sans remords
-
-Assied son esprit chauve.
+De tous les saints, des morts,  
+Deux jours dans leur alcôve,  
+Novembre sans remords  
+Assied son esprit chauve.  

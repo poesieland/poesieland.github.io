@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Avant que l'aube neuve morde
+Avant que l'aube neuve morde  
+Le ciel de son esprit changeant  
+Un rêve bleu saute à la corde  
+Bercé d'un chant d'oiseau régent.  
 
-Le ciel de son esprit changeant
+Avant que l'aube ne survienne  
+Soleil ne sait plus se cacher,  
+Un frisson doux quoi qu'il advienne,  
+Une caresse au frais toucher.  
 
-Un rêve bleu saute à la corde
-
-Bercé d'un chant d'oiseau régent.
-
- \
-Avant que l'aube ne survienne
-
-Soleil ne sait plus se cacher,
-
-Un frisson doux quoi qu'il advienne,
-
-Une caresse au frais toucher.
-
- \
-Avant que l'aube ne bascule
-
-Et que le monde rengorgé
-
-Ne piaille, bonheur minuscule,
-
-Trop de choses auront changé.
+Avant que l'aube ne bascule  
+Et que le monde rengorgé  
+Ne piaille, bonheur minuscule,  
+Trop de choses auront changé.  

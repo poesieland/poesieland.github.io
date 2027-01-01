@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Coupe et je repousse,
+Coupe et je repousse,  
+Brûle et je verdis,  
+Par fougère, mousse,  
+Ces mots sont redits !  
 
-Brûle et je verdis,
+Coupe et puis m'implore  
+De repousser droit  
+Car de toute flore  
+Tu t'es fait le roi !  
 
-Par fougère, mousse,
-
-Ces mots sont redits !
-
- \
-Coupe et puis m'implore
-
-De repousser droit
-
-Car de toute flore
-
-Tu t'es fait le roi !
-
- \
-Ma douleur est vive,
-
-Aujourd'hui, climat,
-
-Que je te survive,
-
-Tel est ton karma !
+Ma douleur est vive,  
+Aujourd'hui, climat,  
+Que je te survive,  
+Tel est ton karma !  

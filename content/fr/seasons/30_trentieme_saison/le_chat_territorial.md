@@ -10,31 +10,19 @@ pictures = ["2022"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat qui marque  
+Jardins et maison,  
+L'odeur se remarque,  
+Partout, à foison !  
 
-Gare au chat qui marque
+C'est son territoire,  
+Il est impulsif,  
+Ne sera victoire  
+D'aucun répulsif !  
 
-Jardins et maison,
-
-L'odeur se remarque,
-
-Partout, à foison !
-
- \
-C'est son territoire,
-
-Il est impulsif,
-
-Ne sera victoire
-
-D'aucun répulsif !
-
- \
-Gare au chat qui clame
-
-Qu'on ne vient chez lui,
-
-Quel stress et quel drame,
-
-Et le chat poursuit !
+Gare au chat qui clame  
+Qu'on ne vient chez lui,  
+Quel stress et quel drame,  
+Et le chat poursuit !  
 
 {{< figure src="/images/le_chat_territorial_30_0.jpg" title="2022" caption="Fripouille en juillet, du temps où il ne se faisait pas rétamer par les jeunes matous du quartier comme maintenant" >}}

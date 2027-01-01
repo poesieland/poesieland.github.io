@@ -9,59 +9,35 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 info = "Petit clin d'oeil au roman *L'écume des jours*."
 +++
+On dit qu'une offensive  
+Se prépare toujours,  
+Tactique décisive,  
+Sacrifice des jours.  
 
-On dit qu'une offensive
+Mais tu ne peux rien dire  
+Contre force d'amour,  
+Le meilleur et le pire,  
+La colère et l'humour.  
 
-Se prépare toujours,
+C'est incommensurable  
+Un immense credo,  
+La vie est véritable,  
+Oublié son fardeau.  
 
-Tactique décisive,
+Je ne suis plus qu'humaine :  
+Regarde dans mes yeux  
+Où le chemin nous mène  
+Lorsque nous serons vieux.  
 
-Sacrifice des jours.
+Quand de nos jours l'écume  
+Rejoindra l'océan  
+Un incendie enfume  
+Le coeur et le séant.  
 
- \
-Mais tu ne peux rien dire
-
-Contre force d'amour,
-
-Le meilleur et le pire,
-
-La colère et l'humour.
-
- \
-C'est incommensurable
-
-Un immense credo,
-
-La vie est véritable,
-
-Oublié son fardeau.
-
- \
-Je ne suis plus qu'humaine :
-
-Regarde dans mes yeux
-
-Où le chemin nous mène
-
-Lorsque nous serons vieux.
-
- \
-Quand de nos jours l'écume
-
-Rejoindra l'océan
-
-Un incendie enfume
-
-Le coeur et le séant.
-
- \
-La force qui nous presse
-
-Rend plus vifs nos instants :
-
-On dit qu'un amour cesse
-
-Avec la fin des temps.
+La force qui nous presse  
+Rend plus vifs nos instants :  
+On dit qu'un amour cesse  
+Avec la fin des temps.  
 
 {{% callout style="primary" %}}
 Petit clin d'oeil au roman *L'écume des jours*.

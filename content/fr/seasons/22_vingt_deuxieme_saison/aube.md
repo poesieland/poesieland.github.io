@@ -8,47 +8,27 @@ tags = ["ombres et lumières", "2024", "tétrasyllabe"]
 verseLength = 4
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+L'aube incendie  
+L'horizon roux  
+Qui se dédie  
+Briseur d'écrous !  
 
-L'aube incendie
+Courbant l'échine  
+L'arbre, reflet  
+D'encre de Chine  
+Se camouflait.  
 
-L'horizon roux
+L'aube flexible  
+Touche en plein coeur,  
+Frappe sa cible  
+Au jour vainqueur !  
 
-Qui se dédie
+L'éclat culbute  
+Drôle, puissant,  
+A la minute  
+Rire naissant !  
 
-Briseur d'écrous !
-
- \
-Courbant l'échine
-
-L'arbre, reflet
-
-D'encre de Chine
-
-Se camouflait.
-
- \
-L'aube flexible
-
-Touche en plein coeur,
-
-Frappe sa cible
-
-Au jour vainqueur !
-
- \
-L'éclat culbute
-
-Drôle, puissant,
-
-A la minute
-
-Rire naissant !
-
- \
-Quand l'aube est reine
-
-D'un air défiant
-
-Plus rien ne freine
-
-Le jour confiant !
+Quand l'aube est reine  
+D'un air défiant  
+Plus rien ne freine  
+Le jour confiant !  

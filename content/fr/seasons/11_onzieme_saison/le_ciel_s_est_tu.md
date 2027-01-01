@@ -9,32 +9,20 @@ acrostiche = "Le ciel s'est tu"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Le ciel au temps défunt  
+Etrange toile pâle :  
+Chaque nuage exhale  
+Intime un bref parfum.  
 
-Le ciel au temps défunt
+Et dans la nuit qui s'orne  
+L'envoûtement carmin  
+Serre un rêve à demain  
+Eveillant la licorne  
 
-Etrange toile pâle :
-
-Chaque nuage exhale
-
-Intime un bref parfum.
-
- \
-Et dans la nuit qui s'orne
-
-L'envoûtement carmin
-
-Serre un rêve à demain
-
-Eveillant la licorne
-
- \
-Souple, cabrée, un chœur
-
-Tissé d'ors en paillettes
-
-Tresse alors silhouettes...
-
-Un autre chant, douceur.
+Souple, cabrée, un chœur  
+Tissé d'ors en paillettes  
+Tresse alors silhouettes...  
+Un autre chant, douceur.  
 
 {{% callout style="primary" %}}
 Acrostiche : Le ciel s'est tu.

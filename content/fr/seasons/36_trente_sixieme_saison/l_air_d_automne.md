@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le ciel est bleu si clair,
+Le ciel est bleu si clair,  
+La lumière m'empoigne,  
+D'une chanson qui soigne  
+L'automne dit son air.  
 
-La lumière m'empoigne,
+La feuille s'amourache  
+Du sol rendu glissant ;  
+Soleil... Regard plissant,  
+L'air d'automne m'arrache  
 
-D'une chanson qui soigne
-
-L'automne dit son air.
-
- \
-La feuille s'amourache
-
-Du sol rendu glissant ;
-
-Soleil... Regard plissant,
-
-L'air d'automne m'arrache
-
- \
-Un soupir passager.
-
-C'est un air qui chantonne,
-
-Cadeau du coeur, l'automne,
-
-C'est un air si léger.
+Un soupir passager.  
+C'est un air qui chantonne,  
+Cadeau du coeur, l'automne,  
+C'est un air si léger.  

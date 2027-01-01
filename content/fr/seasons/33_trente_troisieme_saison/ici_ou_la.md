@@ -23,37 +23,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Je suis mosellane,
+Je suis mosellane,  
+Mais j'ai tôt quitté,  
+Rêve d'enfant flâne,  
+Campagne, cité.  
 
-Mais j'ai tôt quitté,
+Verte ma Lorraine,  
+Vert mon Charleroi,  
+Un sourire traîne,  
+Comme un choix du roi.  
 
-Rêve d'enfant flâne,
+Sans compromis, vivre  
+Ici, je suis là,  
+Rêve vrai s'enivre  
+D'un plus bel éclat.  
 
-Campagne, cité.
-
- \
-Verte ma Lorraine,
-
-Vert mon Charleroi,
-
-Un sourire traîne,
-
-Comme un choix du roi.
-
- \
-Sans compromis, vivre
-
-Ici, je suis là,
-
-Rêve vrai s'enivre
-
-D'un plus bel éclat.
-
- \
-Deux régions anciennes,
-
-Chacune au défi,
-
-Enfant, tes antiennes,
-
-Le rêve suffit.
+Deux régions anciennes,  
+Chacune au défi,  
+Enfant, tes antiennes,  
+Le rêve suffit.  

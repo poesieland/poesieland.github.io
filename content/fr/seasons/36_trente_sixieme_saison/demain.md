@@ -25,46 +25,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Demain tu seras vieux,
+Demain tu seras vieux,  
+Demain je serai vieille,  
+Comme infinis les cieux  
+Ereintèrent l'abeille ;  
 
-Demain je serai vieille,
+Demain nous serons là  
+Le dos un peu plus courbe,  
+Au monde que voilà  
+Notre coeur n'est pas fourbe ;  
 
-Comme infinis les cieux
+La peau peut se tacher  
+D'une ombre qui se grise,  
+Le monde se fâcher,  
+Demain n'a pas de prise.  
 
-Ereintèrent l'abeille ;
+Demain sera rêveur  
+Du poids de chaque année,  
+Demain sera braveur  
+De la saison tannée.  
 
- \
-Demain nous serons là
-
-Le dos un peu plus courbe,
-
-Au monde que voilà
-
-Notre coeur n'est pas fourbe ;
-
- \
-La peau peut se tacher
-
-D'une ombre qui se grise,
-
-Le monde se fâcher,
-
-Demain n'a pas de prise.
-
- \
-Demain sera rêveur
-
-Du poids de chaque année,
-
-Demain sera braveur
-
-De la saison tannée.
-
- \
-Demain tu seras gris,
-
-Demain je serai blanche,
-
-Tendrement tu souris
-
-D'un amour qui ne flanche.
+Demain tu seras gris,  
+Demain je serai blanche,  
+Tendrement tu souris  
+D'un amour qui ne flanche.  

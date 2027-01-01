@@ -25,46 +25,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Coupe et je repousse,
+Coupe et je repousse,  
+Brûle et je verdis,  
+Mais aujourd'hui, pouce !  
+Je n'en peux plus, dis !  
 
-Brûle et je verdis,
+Ils ne sont pas drôles,  
+Etés infinis !  
+Les survivants piaulent  
+Chétifs dans leurs nids.  
 
-Mais aujourd'hui, pouce !
+Quand soudain s'apprête  
+Monstre furibond  
+De flammes-tempête  
+Revenu d'un bond !  
 
-Je n'en peux plus, dis !
+Place sera nette  
+De cris isolés,  
+Lugubre planète,  
+Déserts désolés.  
 
- \
-Ils ne sont pas drôles,
-
-Etés infinis !
-
-Les survivants piaulent
-
-Chétifs dans leurs nids.
-
- \
-Quand soudain s'apprête
-
-Monstre furibond
-
-De flammes-tempête
-
-Revenu d'un bond !
-
- \
-Place sera nette
-
-De cris isolés,
-
-Lugubre planète,
-
-Déserts désolés.
-
- \
-Coupe, pleure et rage,
-
-C'est toi le nigaud !
-
-Brûle, en ce ravage
-
-L'humain saligaud !
+Coupe, pleure et rage,  
+C'est toi le nigaud !  
+Brûle, en ce ravage  
+L'humain saligaud !  

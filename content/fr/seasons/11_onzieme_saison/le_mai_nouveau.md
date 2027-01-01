@@ -20,32 +20,20 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Le mai nouveau"
 wordcloud = "mai nouveau mois naissance"
 +++
+Le vent s'évade  
+En clairs refrains  
+Met dans tes grains  
+Albe, chamade.  
 
-Le vent s'évade
+Ivres brins blancs  
+Nés dans la mousse  
+Offrez frimousse  
+Unis, tremblants.  
 
-En clairs refrains
-
-Met dans tes grains
-
-Albe, chamade.
-
- \
-Ivres brins blancs
-
-Nés dans la mousse
-
-Offrez frimousse
-
-Unis, tremblants.
-
- \
-Votre présence
-
-En un cristal
-
-Aime, floral
-
-Un mois : naissance.
+Votre présence  
+En un cristal  
+Aime, floral  
+Un mois : naissance.  
 
 {{% callout style="primary" %}}
 Acrostiche : Le mai nouveau.

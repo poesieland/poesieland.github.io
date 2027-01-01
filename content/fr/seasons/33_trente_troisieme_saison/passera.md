@@ -25,28 +25,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Le jour passera, lent,
+Le jour passera, lent,  
+De ses heures nombreuses,  
+Sous un soleil cinglant,  
+Lumières généreuses.  
 
-De ses heures nombreuses,
+Le jour passera, clair,  
+Puis la nuit sera folle,  
+Chanson d'été dans l'air,  
+Se ferme chaque école.  
 
-Sous un soleil cinglant,
-
-Lumières généreuses.
-
- \
-Le jour passera, clair,
-
-Puis la nuit sera folle,
-
-Chanson d'été dans l'air,
-
-Se ferme chaque école.
-
- \
-Comme un prince cossu
-
-C'est juin qui s'agenouille,
-
-Au sablier bossu,
-
-Fileur à sa quenouille.
+Comme un prince cossu  
+C'est juin qui s'agenouille,  
+Au sablier bossu,  
+Fileur à sa quenouille.  

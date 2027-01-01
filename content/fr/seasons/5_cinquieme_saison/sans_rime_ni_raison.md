@@ -9,41 +9,25 @@ acrostiche = "Sans rime ni raison"
 verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Sans rime ni raison  
+Ai-je perdu la tête,  
+Navire qui cliquette  
+Sans aucun horizon ?  
 
-Sans rime ni raison
+Réprime ton sourire :  
+Il n'est que ma douleur,  
+Murmure au fond du cœur,  
+Enfermée en délire.  
 
-Ai-je perdu la tête,
+Nouvel et fol hiver  
+Incendié de mes larmes,  
+Rêves comme autant d'armes :  
+A ce jeu chacun perd.  
 
-Navire qui cliquette
-
-Sans aucun horizon ?
-
- \
-Réprime ton sourire :
-
-Il n'est que ma douleur,
-
-Murmure au fond du cœur,
-
-Enfermée en délire.
-
- \
-Nouvel et fol hiver
-
-Incendié de mes larmes,
-
-Rêves comme autant d'armes :
-
-A ce jeu chacun perd.
-
- \
-Inoubliable asile
-
-Scellé comme un couvain :
-
-Offrir un lendemain
-
-Nu pour l'âme fragile.
+Inoubliable asile  
+Scellé comme un couvain :  
+Offrir un lendemain  
+Nu pour l'âme fragile.  
 
 {{% callout style="primary" %}}
 Acrostiche : Sans rime ni raison.

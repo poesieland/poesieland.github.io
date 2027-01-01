@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Gare au chat qui traîne
+Gare au chat qui traîne  
+Son air ingénu,  
+Pour le roi, la reine,  
+L'automne est venu.  
 
-Son air ingénu,
+Gare au chat qui chasse  
+Et qui revient fier,  
+L'automne est sa place,  
+Mieux que l'été d'hier.  
 
-Pour le roi, la reine,
-
-L'automne est venu.
-
- \
-Gare au chat qui chasse
-
-Et qui revient fier,
-
-L'automne est sa place,
-
-Mieux que l'été d'hier.
-
- \
-Gare au chat gai, libre
-
-Même un jour banal,
-
-Temps à l'équilibre
-
-Du chat automnal.
+Gare au chat gai, libre  
+Même un jour banal,  
+Temps à l'équilibre  
+Du chat automnal.  

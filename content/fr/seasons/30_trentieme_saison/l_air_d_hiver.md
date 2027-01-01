@@ -19,46 +19,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Offensive,
+Offensive,  
+Jours d'hivers,  
+Tentatives,  
+Faits divers.  
 
-Jours d'hivers,
+En colloques  
+Au perchoir  
+Comme loques  
+Pourraient choir  
 
-Tentatives,
+Oiseaux, feuilles...  
+L'hiver rit,  
+Jours t'accueillent  
+Sans un cri.  
 
-Faits divers.
+Désagrège  
+Firmament  
+Vers la neige,  
+Lentement.  
 
- \
-En colloques
-
-Au perchoir
-
-Comme loques
-
-Pourraient choir
-
- \
-Oiseaux, feuilles...
-
-L'hiver rit,
-
-Jours t'accueillent
-
-Sans un cri.
-
- \
-Désagrège
-
-Firmament
-
-Vers la neige,
-
-Lentement.
-
- \
-Il s'échappe,
-
-Mue, effroi,
-
-L'hiver, chape
-
-D'air si froid.
+Il s'échappe,  
+Mue, effroi,  
+L'hiver, chape  
+D'air si froid.  

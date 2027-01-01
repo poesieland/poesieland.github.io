@@ -19,19 +19,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Fils, ta vie a plus de valeur
+Fils, ta vie a plus de valeur  
+Qu'un idéal : paix dans le monde  
+Et l'on me dit que cette horreur  
+Est à nos portes, guerre immonde !  
 
-Qu'un idéal : paix dans le monde
-
-Et l'on me dit que cette horreur
-
-Est à nos portes, guerre immonde !
-
- \
-Tu ne seras chair à canon,
-
-Mon précieux fils aux yeux qui brillent,
-
-La conscription ? Je dis non !
-
-Ah, que n'ai-je bercé de filles !
+Tu ne seras chair à canon,  
+Mon précieux fils aux yeux qui brillent,  
+La conscription ? Je dis non !  
+Ah, que n'ai-je bercé de filles !  

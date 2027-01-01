@@ -9,41 +9,25 @@ acrostiche = "Ô printemps si beau"
 verseLength = 10
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Ô doux printemps aux magiques senteurs !  
+Parfum nacré d'une aube musicale !  
+Richesse douce en vagues de couleurs,  
+Intimité d'une saison lustrale !  
 
-Ô doux printemps aux magiques senteurs !
+Nue est mon âme, et devant l'univers  
+Tais mes chagrins en nouvelles romances :  
+Embrasse-moi de tes feuillages verts,  
+Mords-en ma lèvre en tes fleurs d'espérances !  
 
-Parfum nacré d'une aube musicale !
+Pleures-tu, l'arbre où vagissent amours ?  
+Sourire tendre aux estampes plissées :  
+Sur la nervure un berceau pour toujours  
+Illuminer les perles d'eau glissées !  
 
-Richesse douce en vagues de couleurs,
-
-Intimité d'une saison lustrale !
-
- \
-Nue est mon âme, et devant l'univers
-
-Tais mes chagrins en nouvelles romances :
-
-Embrasse-moi de tes feuillages verts,
-
-Mords-en ma lèvre en tes fleurs d'espérances !
-
- \
-Pleures-tu, l'arbre où vagissent amours ?
-
-Sourire tendre aux estampes plissées :
-
-Sur la nervure un berceau pour toujours
-
-Illuminer les perles d'eau glissées !
-
- \
-Bel empereur au ballet souverain,
-
-Entends-tu donc l'harmonie immortelle,
-
-Ardente au creux du soir dans son refrain :
-
-Un souffle d'ange endort la jouvencelle !
+Bel empereur au ballet souverain,  
+Entends-tu donc l'harmonie immortelle,  
+Ardente au creux du soir dans son refrain :  
+Un souffle d'ange endort la jouvencelle !  
 
 {{% callout style="primary" %}}
 Acrostiche : Ô printemps si beau.

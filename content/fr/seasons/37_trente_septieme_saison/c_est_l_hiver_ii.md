@@ -23,30 +23,19 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-C'est l'hiver qui rumine
+C'est l'hiver qui rumine  
+Au ciel gris et frileux,  
+Il a drôle de mine,  
+Aurais-je dit galeux[^1]?  
 
-Au ciel gris et frileux,
+C'est l'hiver qui soupire  
+Et qui perd ses accords,  
+Le jour court est le pire  
+Comme on démembre un corps.  
 
-Il a drôle de mine,
-
-Aurais-je dit galeux[^1]?
-
- \
-C'est l'hiver qui soupire
-
-Et qui perd ses accords,
-
-Le jour court est le pire
-
-Comme on démembre un corps.
-
- \
-C'est l'hiver, un jour, neige ?
-
-Les murmures perclus
-
-Grincent lorsque s'abrège
-
-Un dimanche reclus.
+C'est l'hiver, un jour, neige ?  
+Les murmures perclus  
+Grincent lorsque s'abrège  
+Un dimanche reclus.  
 
 [^1]: Clin d'oeil à [ce poème](../24_vingt_quatrieme_saison/voici_janvier) de la vingt-quatrième Saison.

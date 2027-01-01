@@ -8,38 +8,22 @@ tags = ["ombres et lumières", "1998", "octosyllabe"]
 verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Lune, disque sur ciel pâli  
+Ton œil unique m'interpelle,  
+Que scrute-t-il, cet impoli,  
+De quelle image se rappelle ?  
 
-Lune, disque sur ciel pâli
+Lune, dis-moi, sous ton manteau  
+Quel songe berces-tu d'hermine  
+Au monde entier sur le coteau,  
+La mer nocturne et citadine ?  
 
-Ton œil unique m'interpelle,
+Lune, juges-tu nos amours  
+Tardives : les tiennes sont mortes,  
+D'une comptine sans atours  
+Quand des cœurs s'entrouvrent les portes ?  
 
-Que scrute-t-il, cet impoli,
-
-De quelle image se rappelle ?
-
- \
-Lune, dis-moi, sous ton manteau
-
-Quel songe berces-tu d'hermine
-
-Au monde entier sur le coteau,
-
-La mer nocturne et citadine ?
-
- \
-Lune, juges-tu nos amours
-
-Tardives : les tiennes sont mortes,
-
-D'une comptine sans atours
-
-Quand des cœurs s'entrouvrent les portes ?
-
- \
-Lune, le rêve écervelé
-
-Crispe-t-il ta face charnue
-
-Quand ton regard ensorcelé
-
-Ravit notre âme dans la nue ?...
+Lune, le rêve écervelé  
+Crispe-t-il ta face charnue  
+Quand ton regard ensorcelé  
+Ravit notre âme dans la nue ?...  

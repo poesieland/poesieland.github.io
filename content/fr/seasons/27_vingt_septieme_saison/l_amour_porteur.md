@@ -9,47 +9,27 @@ info = "Métrique variable : 2, 6."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+C'est toi  
+Que dans mon coeur je porte,  
+Un toit...  
+Même les murs, la porte,  
 
-C'est toi
+Maison  
+De notre amour immense,  
+Raison  
+De vivre sans démence,  
 
-Que dans mon coeur je porte,
+Amour  
+Mon amour t'accompagne,  
+Humour,  
+Rire battent campagne...  
 
-Un toit...
+Vibrant  
+L'amour semble fragile,  
+Il rend  
+L'histoire belle, agile ;  
 
-Même les murs, la porte,
-
- \
-Maison
-
-De notre amour immense,
-
-Raison
-
-De vivre sans démence,
-
- \
-Amour
-
-Mon amour t'accompagne,
-
-Humour,
-
-Rire battent campagne...
-
- \
-Vibrant
-
-L'amour semble fragile,
-
-Il rend
-
-L'histoire belle, agile ;
-
- \
-Voilà,
-
-Du bout du coeur dessine,
-
-C'est là
-
-Que t'aimer prend racine !
+Voilà,  
+Du bout du coeur dessine,  
+C'est là  
+Que t'aimer prend racine !  

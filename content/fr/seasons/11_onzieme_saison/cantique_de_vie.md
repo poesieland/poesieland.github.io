@@ -10,50 +10,30 @@ acrostiche = "Il tuo cantico da la vita"
 verseLength = 7
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Invite prémonitoire :  
+Les silencieux battements  
+Tracent sourire, l'histoire  
+Un songe des firmaments.  
 
-Invite prémonitoire :
+Ô l'ombre sur le rivage  
+Cache l'âme de nos Dieux ;  
+Attirée en son sillage  
+Nouvel essor mélodieux.  
 
-Les silencieux battements
+Tiendrai-je le sens du monde  
+Innocent comme le cœur ?  
+Croire que la paix féconde  
+Originel, le bonheur.  
 
-Tracent sourire, l'histoire
+Dis-moi les mots d'un cantique  
+Assemblés comme des mains  
+L'intérieur regard mystique  
+Aux fleurs souffle lendemains.  
 
-Un songe des firmaments.
-
- \
-Ô l'ombre sur le rivage
-
-Cache l'âme de nos Dieux ;
-
-Attirée en son sillage
-
-Nouvel essor mélodieux.
-
- \
-Tiendrai-je le sens du monde
-
-Innocent comme le cœur ?
-
-Croire que la paix féconde
-
-Originel, le bonheur.
-
- \
-Dis-moi les mots d'un cantique
-
-Assemblés comme des mains
-
-L'intérieur regard mystique
-
-Aux fleurs souffle lendemains.
-
- \
-Vers quel horizon champêtre
-
-Initié, m'emmènes-tu ?
-
-Ton cœur bat, le mien peut-être
-
-A la fontaine se tut.
+Vers quel horizon champêtre  
+Initié, m'emmènes-tu ?  
+Ton cœur bat, le mien peut-être  
+A la fontaine se tut.  
 
 {{% callout style="primary" %}}
 "Ton cantique donne la vie" en italien.

@@ -20,46 +20,27 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-_Je te rends ton amour_
+_Je te rends ton amour_  
+Comme devant notaire,  
+Froidement, sans humour,  
+Tes pleurs, tu peux les taire !  
 
-Comme devant notaire,
+Je te rends ton passé,  
+Je te rends ta croyance,  
+Ton geste a fracassé  
+Tous nos jours de brillance.  
 
-Froidement, sans humour,
+Je te rends tourbillon  
+D'un amour sans plus charme,  
+Asséché mon sillon  
+Car je n'ai plus de larme.  
 
-Tes pleurs, tu peux les taire !
+Et sans facilité  
+Je ne veux plus d'excuse,  
+Quelle imbécilité,  
+L'indécision t'accuse.  
 
- \
-Je te rends ton passé,
-
-Je te rends ta croyance,
-
-Ton geste a fracassé
-
-Tous nos jours de brillance.
-
- \
-Je te rends tourbillon
-
-D'un amour sans plus charme,
-
-Asséché mon sillon
-
-Car je n'ai plus de larme.
-
- \
-Et sans facilité
-
-Je ne veux plus d'excuse,
-
-Quelle imbécilité,
-
-L'indécision t'accuse.
-
- \
-Rendons-nous comme on perd
-
-Le sang d'une blessure
-
-Face au destin qui sert
-
-L'amer goût de rupture.
+Rendons-nous comme on perd  
+Le sang d'une blessure  
+Face au destin qui sert  
+L'amer goût de rupture.  

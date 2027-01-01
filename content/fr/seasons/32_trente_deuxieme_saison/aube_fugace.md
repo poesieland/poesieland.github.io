@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Aube muraille
+Aube muraille  
+De rêves bleus,  
+Rire canaille  
+Et fabuleux.  
 
-De rêves bleus,
+Aube fugace  
+Au jour déjà  
+Comme un espace  
+Se défigea.  
 
-Rire canaille
-
-Et fabuleux.
-
- \
-Aube fugace
-
-Au jour déjà
-
-Comme un espace
-
-Se défigea.
-
- \
-Ecoute encore
-
-Un souvenir,
-
-Demain l'aurore
-
-Peut revenir.
+Ecoute encore  
+Un souvenir,  
+Demain l'aurore  
+Peut revenir.  

@@ -26,28 +26,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Maman, quand reviendra la neige ?
+Maman, quand reviendra la neige ?  
+Lorsque le ciel est blanc, sans bord,  
+Je veux mettre mon bonnet beige  
+Et mes gants pour jouer d'abord !  
 
-Lorsque le ciel est blanc, sans bord,
+Maman, tire-moi sur la luge !  
+Qu'il glisse vite, ce patin !  
+On rentre ! De flocons déluge,  
+Lueurs du soir tout de satin.  
 
-Je veux mettre mon bonnet beige
-
-Et mes gants pour jouer d'abord !
-
- \
-Maman, tire-moi sur la luge !
-
-Qu'il glisse vite, ce patin !
-
-On rentre ! De flocons déluge,
-
-Lueurs du soir tout de satin.
-
- \
-Maman, dis, la paix dans le monde,
-
-Ce n'est que mon rêve aveuglant ?
-
-Faisons un voeu : la neige fonde,
-
-La bonté prenne son élan !
+Maman, dis, la paix dans le monde,  
+Ce n'est que mon rêve aveuglant ?  
+Faisons un voeu : la neige fonde,  
+La bonté prenne son élan !  

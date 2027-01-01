@@ -19,28 +19,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Ils marchent de travers,
+Ils marchent de travers,  
+Joyeux, moqueurs, les crabes  
+Comme princes arabes  
+Qui prennent à revers.  
 
-Joyeux, moqueurs, les crabes
+Pour qui donc ils en pincent  
+Juchés au cocotier ?  
+Chaque fruit mûr, entier,  
+Brisé de lourdes pinces.  
 
-Comme princes arabes
-
-Qui prennent à revers.
-
- \
-Pour qui donc ils en pincent
-
-Juchés au cocotier ?
-
-Chaque fruit mûr, entier,
-
-Brisé de lourdes pinces.
-
- \
-Et soudain repoussoir
-
-Voici le roi du sable,
-
-Son nom, pris, ineffable
-
-Pour conjurer le soir.
+Et soudain repoussoir  
+Voici le roi du sable,  
+Son nom, pris, ineffable  
+Pour conjurer le soir.  

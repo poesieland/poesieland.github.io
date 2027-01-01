@@ -23,28 +23,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Tous les vieux arbres ont des fleurs
+Tous les vieux arbres ont des fleurs  
+En pétales tremblants qui tombent  
+Quand les enfant batifoleurs  
+A cache-cache entre les tombes  
 
-En pétales tremblants qui tombent
+Font silence dans le printemps :  
+La famille est venue entière  
+Se recueillir quelques instants,  
+Au dernier rang du cimetière.  
 
-Quand les enfant batifoleurs
-
-A cache-cache entre les tombes
-
- \
-Font silence dans le printemps :
-
-La famille est venue entière
-
-Se recueillir quelques instants,
-
-Au dernier rang du cimetière.
-
- \
-Je garderai ce souvenir
-
-Un peu tremblant comme on hésite ;
-
-Les arbres verront revenir
-
-L'été pour une autre visite.
+Je garderai ce souvenir  
+Un peu tremblant comme on hésite ;  
+Les arbres verront revenir  
+L'été pour une autre visite.  

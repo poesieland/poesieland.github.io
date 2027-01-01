@@ -21,28 +21,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dans mes souvenirs bleus
+Dans mes souvenirs bleus  
+Comme lointaines cimes  
+Les destins fabuleux  
+S'entrecroisent, s'animent.  
 
-Comme lointaines cimes
+Le chevalier d'argent,  
+La princesse mystère,  
+Quand un peu d'entregent  
+Fait paradis sur terre.  
 
-Les destins fabuleux
-
-S'entrecroisent, s'animent.
-
- \
-Le chevalier d'argent,
-
-La princesse mystère,
-
-Quand un peu d'entregent
-
-Fait paradis sur terre.
-
- \
-Un doux soir de printemps
-
-S'allume au réverbère,
-
-Je ne sais si j'attends :
-
-Un rêve sans verbe erre.
+Un doux soir de printemps  
+S'allume au réverbère,  
+Je ne sais si j'attends :  
+Un rêve sans verbe erre.  

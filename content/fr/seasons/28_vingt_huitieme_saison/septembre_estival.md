@@ -25,37 +25,22 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: Vois lueur / De septembre
 wordcloud: Vois lueur septembre
 ---
-Estival
+Estival  
+Dernier sacre,  
+Carnaval,  
+Simulacre.  
 
-Dernier sacre,
+Décadent  
+C'est l'automne  
+Pas mordant  
+Qui s'étonne.  
 
-Carnaval,
+Vois lueur  
+De septembre,  
+Le tueur  
+Aux yeux d'ambre.  
 
-Simulacre.
-
- \
-Décadent
-
-C'est l'automne
-
-Pas mordant
-
-Qui s'étonne.
-
- \
-Vois lueur
-
-De septembre,
-
-Le tueur
-
-Aux yeux d'ambre.
-
- \
-Esquivé
-
-Précipice,
-
-Arrivé :
-
-L'été glisse.
+Esquivé  
+Précipice,  
+Arrivé :  
+L'été glisse.  

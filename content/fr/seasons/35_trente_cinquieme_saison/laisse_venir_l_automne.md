@@ -27,28 +27,17 @@ LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 symbolicDays:
     - "Vers le 22 septembre : Équinoxe d'automne"
 ---
-Laisse venir l'automne
+Laisse venir l'automne  
+Avec ses matins blonds  
+Car l'été s'encartonne  
+Pour tourner les talons.  
 
-Avec ses matins blonds
+Laisse venir septembre  
+Rieur et chamarré  
+Comme un chat qui se cambre  
+Avant de démarrer.  
 
-Car l'été s'encartonne
-
-Pour tourner les talons.
-
- \
-Laisse venir septembre
-
-Rieur et chamarré
-
-Comme un chat qui se cambre
-
-Avant de démarrer.
-
- \
-L'équinoxe immobile
-
-Dictera le présent,
-
-Tourbillon malhabile
-
-De l'automne plaisant.
+L'équinoxe immobile  
+Dictera le présent,  
+Tourbillon malhabile  
+De l'automne plaisant.  

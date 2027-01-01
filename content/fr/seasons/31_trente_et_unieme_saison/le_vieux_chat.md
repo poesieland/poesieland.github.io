@@ -9,29 +9,17 @@ description = "Gare au 🐈 **vieilli** / Qui sans crier gare"
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Gare au chat vieilli  
+Qui sans crier gare  
+A soudain failli,  
+Qui miaule et s'égare.  
 
-Gare au chat vieilli
+Un grand escalier :  
+Tout là-haut me porte !  
+Et de ce cellier  
+Ouvre-moi la porte !  
 
-Qui sans crier gare
-
-A soudain failli,
-
-Qui miaule et s'égare.
-
- \
-Un grand escalier :
-
-Tout là-haut me porte !
-
-Et de ce cellier
-
-Ouvre-moi la porte !
-
- \
-Gare au jour lointain :
-
-Ta neuvième vie ?
-
-Le chat, vieux pantin
-
-Qui dort, sans envie.
+Gare au jour lointain :  
+Ta neuvième vie ?  
+Le chat, vieux pantin  
+Qui dort, sans envie.  

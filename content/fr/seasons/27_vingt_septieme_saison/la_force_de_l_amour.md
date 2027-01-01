@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Aimer comme on s'élance
+Aimer comme on s'élance  
+En danger, sans filet,  
+Puis tout mettre en balance  
+Comme un coup de balai.  
 
-En danger, sans filet,
+Renverser les montagnes,  
+En gravir les sentiers ;  
+Nos âmes sont compagnes :  
+Aimer, d'amour entier.  
 
-Puis tout mettre en balance
+Aimer à toute force  
+Dans la joie et l'humour,  
+Révéler sous l'écorce,  
+Aimer d'un pur amour.  
 
-Comme un coup de balai.
-
- \
-Renverser les montagnes,
-
-En gravir les sentiers ;
-
-Nos âmes sont compagnes :
-
-Aimer, d'amour entier.
-
- \
-Aimer à toute force
-
-Dans la joie et l'humour,
-
-Révéler sous l'écorce,
-
-Aimer d'un pur amour.
-
- \
-Briser chaque barrière
-
-D'un amour absolu,
-
-Sans regard en arrière
-
-Aimer comme on voulut.
+Briser chaque barrière  
+D'un amour absolu,  
+Sans regard en arrière  
+Aimer comme on voulut.  

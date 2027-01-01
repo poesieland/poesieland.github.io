@@ -9,74 +9,42 @@ info = "Métrique variable : 4, 2."
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Un arbre noir  
+Protège  
+Rêve en peignoir  
+De neige.  
 
-Un arbre noir
+Humeur d'hiver  
+Funèbre  
+Comme le vert  
+Se zèbre.  
 
-Protège
+Un arbre brun  
+Soupire,  
+Le ciel d'airain  
+Respire.  
 
-Rêve en peignoir
+Tout bas le glas  
+Résonne,  
+Traître verglas  
+Grisonne.  
 
-De neige.
+Un arbre attend  
+L'orée  
+Du jour qui tend,  
+Dorée.  
 
- \
-Humeur d'hiver
+Aux souffles frais  
+Lumière  
+Et rêves vrais,  
+Prière.  
 
-Funèbre
+Un arbre a dit :  
+Déchaîne !  
+Printemps prédit  
+Sa reine.  
 
-Comme le vert
-
-Se zèbre.
-
- \
-Un arbre brun
-
-Soupire,
-
-Le ciel d'airain
-
-Respire.
-
- \
-Tout bas le glas
-
-Résonne,
-
-Traître verglas
-
-Grisonne.
-
- \
-Un arbre attend
-
-L'orée
-
-Du jour qui tend,
-
-Dorée.
-
- \
-Aux souffles frais
-
-Lumière
-
-Et rêves vrais,
-
-Prière.
-
- \
-Un arbre a dit :
-
-Déchaîne !
-
-Printemps prédit
-
-Sa reine.
-
- \
-Un arbre à vif
-
-Dévoile
-
-Rêve chétif
-
-Sans voile.
+Un arbre à vif  
+Dévoile  
+Rêve chétif  
+Sans voile.  

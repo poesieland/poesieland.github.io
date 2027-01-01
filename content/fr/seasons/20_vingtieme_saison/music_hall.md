@@ -8,29 +8,17 @@ tags = ["attitudes", "2024", "pentasyllabe"]
 verseLength = 5
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Chante, chante, chante  
+Bonheur d'exister,  
+Ce tempo m'enchante,  
+L'air semble insister.  
 
-Chante, chante, chante
+Danse, danse, danse  
+Strass familier,  
+C'est ton existence  
+Croche au pilier.  
 
-Bonheur d'exister,
-
-Ce tempo m'enchante,
-
-L'air semble insister.
-
- \
-Danse, danse, danse
-
-Strass familier,
-
-C'est ton existence
-
-Croche au pilier.
-
- \
-Lumière, scène,
-
-Paillettes... envois !
-
-Du spectacle reine,
-
-Ô charmes, émois !
+Lumière, scène,  
+Paillettes... envois !  
+Du spectacle reine,  
+Ô charmes, émois !  

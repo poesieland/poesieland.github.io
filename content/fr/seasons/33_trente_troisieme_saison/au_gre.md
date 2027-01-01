@@ -24,37 +24,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Jette un poème au gré du vent
+Jette un poème au gré du vent  
+Comme se perd une parole,  
+Jette un poème au temps d'avant  
+Quand restait verte l'herbe folle !  
 
-Comme se perd une parole,
+Jette un poème en son bonheur,  
+Jette un poème en babillage,  
+Jette un poème à tout honneur,  
+Au souvenir, enfantillage !  
 
-Jette un poème au temps d'avant
+Jette un poème au rêve clair,  
+Jette un poème à ta mémoire,  
+Trouve l'enfant dans un éclair,  
+Jette un poème en son grimoire !  
 
-Quand restait verte l'herbe folle !
-
- \
-Jette un poème en son bonheur,
-
-Jette un poème en babillage,
-
-Jette un poème à tout honneur,
-
-Au souvenir, enfantillage !
-
- \
-Jette un poème au rêve clair,
-
-Jette un poème à ta mémoire,
-
-Trouve l'enfant dans un éclair,
-
-Jette un poème en son grimoire !
-
- \
-Jette un poème à l'arrivant
-
-Qui sera frappé de lumière,
-
-Jette un poème si vivant
-
-Du landau jusqu'au cimetière !
+Jette un poème à l'arrivant  
+Qui sera frappé de lumière,  
+Jette un poème si vivant  
+Du landau jusqu'au cimetière !  

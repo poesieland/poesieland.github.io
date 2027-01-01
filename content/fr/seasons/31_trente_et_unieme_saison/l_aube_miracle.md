@@ -20,28 +20,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-L'aube miracle,
+L'aube miracle,  
+Ode au soleil  
+Comme un oracle  
+Ressent l'éveil.  
 
-Ode au soleil
+L'aube guerrière,  
+Potron-minet  
+Ressent prière,  
+Illumine, et  
 
-Comme un oracle
-
-Ressent l'éveil.
-
- \
-L'aube guerrière,
-
-Potron-minet
-
-Ressent prière,
-
-Illumine, et
-
- \
-Tant de brillance
-
-Brûle les yeux :
-
-L'aube, saillance
-
-Du merveilleux.
+Tant de brillance  
+Brûle les yeux :  
+L'aube, saillance  
+Du merveilleux.  

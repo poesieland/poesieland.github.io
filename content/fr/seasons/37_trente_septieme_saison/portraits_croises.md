@@ -22,28 +22,17 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Petite fille hypocrite,
+Petite fille hypocrite,  
+Petit garçon turbulent,  
+Bande dessinée écrite  
+Case après case, c'est lent.  
 
-Petit garçon turbulent,
+Il rêve qu'il se marie,  
+Rire clair à l'autre bout,  
+Elle, encore, colorie,  
+Assise ici, là debout.  
 
-Bande dessinée écrite
-
-Case après case, c'est lent.
-
- \
-Il rêve qu'il se marie,
-
-Rire clair à l'autre bout,
-
-Elle, encore, colorie,
-
-Assise ici, là debout.
-
- \
-Petite fille songeuse,
-
-La grande école elle attend,
-
-Petit garçon l'âme heureuse
-
-Au lendemain ne prétend.
+Petite fille songeuse,  
+La grande école elle attend,  
+Petit garçon l'âme heureuse  
+Au lendemain ne prétend.  

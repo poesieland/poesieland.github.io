@@ -20,37 +20,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Les arbres berceaux
+Les arbres berceaux  
+Forment des nacelles,  
+En demis cerceaux  
+Leurs ombres sont belles.  
 
-Forment des nacelles,
+Les arbres bavards  
+Partagent leur songe,  
+Ils ne sont vantards,  
+Jamais un mensonge.  
 
-En demis cerceaux
+Les arbres, valeur !  
+Le soleil écrase  
+Doux parfum de fleur ;  
+L'ombre lui fait vase.  
 
-Leurs ombres sont belles.
-
- \
-Les arbres bavards
-
-Partagent leur songe,
-
-Ils ne sont vantards,
-
-Jamais un mensonge.
-
- \
-Les arbres, valeur !
-
-Le soleil écrase
-
-Doux parfum de fleur ;
-
-L'ombre lui fait vase.
-
- \
-Un arbre est vivant,
-
-Ecoute-le ! Puis ce
-
-Murmure en rêvant
-
-Tout doucement bruisse.
+Un arbre est vivant,  
+Ecoute-le ! Puis ce  
+Murmure en rêvant  
+Tout doucement bruisse.  

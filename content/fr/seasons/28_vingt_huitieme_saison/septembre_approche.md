@@ -26,28 +26,17 @@ wordcloud: |-
     Septembre approche éclat
     Septembre gai chamarré
 ---
-Septembre approche et son éclat
+Septembre approche et son éclat  
+Particulier a tout son charme  
+Comme le ciel quitte aplat  
+Vers des gris doux légers et parme.  
 
-Particulier a tout son charme
+Les jours s'accélèrent, relief  
+Etrange, olfactif et tactile,  
+Nouvelle rentrée en son fief,  
+Mon souvenir est versatile.  
 
-Comme le ciel quitte aplat
-
-Vers des gris doux légers et parme.
-
- \
-Les jours s'accélèrent, relief
-
-Etrange, olfactif et tactile,
-
-Nouvelle rentrée en son fief,
-
-Mon souvenir est versatile.
-
- \
-Le vortex a redémarré,
-
-Singulièrement uniforme
-
-Septembre est gai, tout chamarré :
-
-Les nouveaux projets prendront forme.
+Le vortex a redémarré,  
+Singulièrement uniforme  
+Septembre est gai, tout chamarré :  
+Les nouveaux projets prendront forme.  

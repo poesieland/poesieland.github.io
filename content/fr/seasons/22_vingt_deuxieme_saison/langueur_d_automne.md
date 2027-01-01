@@ -9,29 +9,17 @@ verseLength = 8
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "Vers le 22 septembre : Équinoxe d'automne" ]
 +++
+Il se rapproche, l'équinoxe,  
+Le jour cavale avant la nuit,  
+Voici la langueur et l'ennui  
+Tristes et gais, quel paradoxe !  
 
-Il se rapproche, l'équinoxe,
+Il est rêveur, tout arboré,  
+L'automne est bienvenu, qui dicte  
+Ses couleurs avant la vindicte  
+De l'hiver, cet autre adoré.  
 
-Le jour cavale avant la nuit,
-
-Voici la langueur et l'ennui
-
-Tristes et gais, quel paradoxe !
-
- \
-Il est rêveur, tout arboré,
-
-L'automne est bienvenu, qui dicte
-
-Ses couleurs avant la vindicte
-
-De l'hiver, cet autre adoré.
-
- \
-Explosent, soupirent en masse
-
-Des reliques aux tons vibrants,
-
-L'automne livre déchirants
-
-Les secrets que son coeur amasse.
+Explosent, soupirent en masse  
+Des reliques aux tons vibrants,  
+L'automne livre déchirants  
+Les secrets que son coeur amasse.  

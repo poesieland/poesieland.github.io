@@ -21,37 +21,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Ma tante avait des sansevières,
+Ma tante avait des sansevières,  
+Un jardin d'hiver gai, rempli,  
+Un lignage de femmes fières  
+De leurs foyers nets, sans un pli.  
 
-Un jardin d'hiver gai, rempli,
+Ils te griffent si tu les touches :  
+Ma tante avait toujours des chats ;  
+Sauf une vieille tous farouches,  
+Sur les lits, les fauteuils, pachas !  
 
-Un lignage de femmes fières
+L'été nous faisions des grillades,  
+Doux souvenirs de bons vivants,  
+Le soleil lançait des oeillades  
+Aux bois tout à côté, rêvants.  
 
-De leurs foyers nets, sans un pli.
-
- \
-Ils te griffent si tu les touches :
-
-Ma tante avait toujours des chats ;
-
-Sauf une vieille tous farouches,
-
-Sur les lits, les fauteuils, pachas !
-
- \
-L'été nous faisions des grillades,
-
-Doux souvenirs de bons vivants,
-
-Le soleil lançait des oeillades
-
-Aux bois tout à côté, rêvants.
-
- \
-Pulls crochetés à courte manche,
-
-Comme grand-mère un tablier,
-
-Ma tante sourit, c'est dimanche,
-
-Familial, comment l'oublier ?
+Pulls crochetés à courte manche,  
+Comme grand-mère un tablier,  
+Ma tante sourit, c'est dimanche,  
+Familial, comment l'oublier ?  

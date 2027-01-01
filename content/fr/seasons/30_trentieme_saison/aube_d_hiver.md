@@ -21,19 +21,12 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-De minute en minute
+De minute en minute  
+Les cieux rosissent, beaux  
+Comme un joueur de flûte  
+Charme rats et cabots.  
 
-Les cieux rosissent, beaux
-
-Comme un joueur de flûte
-
-Charme rats et cabots.
-
- \
-Volute qui scintille
-
-Aux espaces glacés
-
-L'aube d'hiver distille
-
-Souffles parfaits, placés.
+Volute qui scintille  
+Aux espaces glacés  
+L'aube d'hiver distille  
+Souffles parfaits, placés.  

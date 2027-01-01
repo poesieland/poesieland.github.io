@@ -21,23 +21,12 @@ doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 description: "Forme modifiée de : l'essentiel est invisible pour les yeux"
 ---
-Même si l'amour rend aveugle
+Même si l'amour rend aveugle  
+Il chasse au loin les faux amis,  
+Il est comme le veau qui meugle,  
+Abandonné, sans compromis.  
 
-Il chasse au loin les faux amis,
-
-Il est comme le veau qui meugle,
-
-Abandonné, sans compromis.
-
- \
-Et d'une flèche imprédictible
-
-Qui visera septième ciel
-
-Il dit qu'aux yeux est invisible
-
-Ce que le coeur voit : l'essentiel.
-
-{{% callout style="primary" %}}
-Pour faire suite à [On ne voit bien qu'avec le coeur](../24_vingt_quatrieme_saison/l_amour_parfait), la suite de la citation : *l'essentiel est invisible pour les yeux*.
-{{% /callout %}}
+Et d'une flèche imprédictible  
+Qui visera septième ciel  
+Il dit qu'aux yeux est invisible  
+Ce que le coeur voit : l'essentiel.  

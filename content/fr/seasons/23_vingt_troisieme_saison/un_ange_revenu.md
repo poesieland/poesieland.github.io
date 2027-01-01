@@ -10,32 +10,20 @@ verseLength = 6
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 symbolicDays = [ "24 et 25 décembre : (Réveillon de) Noël" ]
 +++
+Un ange est revenu,  
+Nimbé, magnificence  
+Annoncer l'imminence  
+Nouvelle, un rêve nu  
 
-Un ange est revenu,
+Gai, qui reprendra forme,  
+Est-ce toi, Gabriel ?  
+Reliant terre au ciel  
+Et sa parole informe :  
 
-Nimbé, magnificence
-
-Annoncer l'imminence
-
-Nouvelle, un rêve nu
-
- \
-Gai, qui reprendra forme,
-
-Est-ce toi, Gabriel ?
-
-Reliant terre au ciel
-
-Et sa parole informe :
-
- \
-Voici le temps d'un roi
-
-Epris de sacrifice
-
-Naïf alors que glisse
-
-Un monde en désarroi.
+Voici le temps d'un roi  
+Epris de sacrifice  
+Naïf alors que glisse  
+Un monde en désarroi.  
 
 {{% callout style="primary" %}}
 Acrostiche : Un ange revenu.

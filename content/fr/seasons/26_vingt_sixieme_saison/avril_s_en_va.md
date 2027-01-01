@@ -19,29 +19,17 @@ LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 description = "Avril s'en va puis mai séduit"
 wordcloud = "Avril va mai séduit"
 +++
+C'est bientôt mon anniversaire,  
+Oui, je suis née avant l'été,  
+Oublieuse, mon coeur se serre,  
+Heureuse, je l'ai bien été !  
 
-C'est bientôt mon anniversaire,
+Je peux crier que je suis libre,  
+Douces ramures de velours !  
+Une jeunesse à l'équilibre  
+Avant que bruissent des nids lourds !  
 
-Oui, je suis née avant l'été,
-
-Oublieuse, mon coeur se serre,
-
-Heureuse, je l'ai bien été !
-
- \
-Je peux crier que je suis libre,
-
-Douces ramures de velours !
-
-Une jeunesse à l'équilibre
-
-Avant que bruissent des nids lourds !
-
- \
-Voici les plus beaux mois qui pèsent
-
-Si peu, le printemps mûr s'enfuit,
-
-On va bientôt cueillir les fraises,
-
-Avril s'en va puis mai séduit !
+Voici les plus beaux mois qui pèsent  
+Si peu, le printemps mûr s'enfuit,  
+On va bientôt cueillir les fraises,  
+Avril s'en va puis mai séduit !  

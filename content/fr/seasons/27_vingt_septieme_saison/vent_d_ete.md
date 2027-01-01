@@ -19,37 +19,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-C'est le vent
+C'est le vent  
+Dans les branches  
+Et bravant  
+L'été tranchent  
 
-Dans les branches
+Les soupirs  
+Qui s'envolent  
+En zéphyrs  
+Sans paroles.  
 
-Et bravant
+Tambourin  
+Sans mesure,  
+Vert écrin  
+D'âme mûre,  
 
-L'été tranchent
-
- \
-Les soupirs
-
-Qui s'envolent
-
-En zéphyrs
-
-Sans paroles.
-
- \
-Tambourin
-
-Sans mesure,
-
-Vert écrin
-
-D'âme mûre,
-
- \
-C'est l'été
-
-Qui frissonne,
-
-Tout bleuté
-
-Le vent sonne.
+C'est l'été  
+Qui frissonne,  
+Tout bleuté  
+Le vent sonne.  

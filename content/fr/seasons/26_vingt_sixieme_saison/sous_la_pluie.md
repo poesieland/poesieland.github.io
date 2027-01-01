@@ -9,29 +9,17 @@ info = "Métrique variable : 2, 4"
 verseLength = -1
 LastModifierDisplayName = "Barbara Post - Licence CC BY-NC-ND 4.0"
 +++
+Comme ivre  
+J'irai chanter,  
+Viens, libre,  
+Viens, sois tenté !  
 
-Comme ivre
+Quand l'onde  
+Nous reviendra  
+Le monde  
+S'en souviendra !  
 
-J'irai chanter,
-
-Viens, libre,
-
-Viens, sois tenté !
-
- \
-Quand l'onde
-
-Nous reviendra
-
-Le monde
-
-S'en souviendra !
-
- \
-Quand passe
-
-La pluie enfin
-
-L'angoisse
-
-Peut prendre fin !
+Quand passe  
+La pluie enfin  
+L'angoisse  
+Peut prendre fin !  

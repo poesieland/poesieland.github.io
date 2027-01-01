@@ -21,37 +21,22 @@ acrostiche: ""
 doubleAcrostiche: ""
 LastModifierDisplayName: Barbara Post - Licence CC BY-NC-ND 4.0
 ---
-Dépression
+Dépression  
+De tempête,  
+Sans passion  
+Tout s'arrête.  
 
-De tempête,
+Un cortex,  
+Un navire,  
+Un vortex,  
+Tout chavire.  
 
-Sans passion
+Si mon heur  
+Est grisaille,  
+Lent, flâneur,  
+Sans bataille.  
 
-Tout s'arrête.
-
- \
-Un cortex,
-
-Un navire,
-
-Un vortex,
-
-Tout chavire.
-
- \
-Si mon heur
-
-Est grisaille,
-
-Lent, flâneur,
-
-Sans bataille.
-
- \
-Puis céans
-
-Nuits amères
-
-Les néants
-
-S'énumèrent.
+Puis céans  
+Nuits amères  
+Les néants  
+S'énumèrent.  
